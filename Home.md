@@ -45,7 +45,7 @@
       <a href="https://yuuvis.io/how-to/delete#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument" target="_blank">link document</a> / 
       <a href="https://yuuvis.io/how-to/delete#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments" target="_blank">compound document</a>)
    </li> 	
-   <li><a href="https://yuuvis.io/how-to/rendition" target="_blank"><b>Rendition Requests ...</b></a>
+   <li><a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank"><b>Rendition Requests ...</b></a>
    (<a href="https://yuuvis.io/how-to/rendition" target="_blank">file types</a> / <a href="https://yuuvis.io/how-to/rendition#title-heading" target="_blank">extraction service</a>)</li>
    <li><a href="https://yuuvis.io/how-to/schema" target="_blank"><b>Schema Definition ...</b></a> 
    (<a href="https://yuuvis.io/how-to/schema#SchemaDefinition-Endpoints" target="_blank">retrieve, validate and update endpoints</a> /
