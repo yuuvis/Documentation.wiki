@@ -11,7 +11,7 @@
 + Retrieve the History Entries of a Document ... <br>(structure / retrieving entries / entry types)
 + Update Documents ... <br>(index data / content / versioning)
 + Delete Documents ... <br>(document / version / link document / compound document)
-+ Rendition Requests ... <br>(file types / extraction service)
++ [Rendition Requests ...](https://github.com/yuuvis/Documentation/wiki/Rendition-requests)<br>(file types / extraction service)
 + Schema Definition ... <br>(retrieve, validate and update endpoints / structure)
 
 ***
