@@ -16,7 +16,6 @@
                 <li><a href='#SchemaDefinition-UpdateSchema'>Update your Schema</a></li>
             </ul>
         </div>
-
         <h3 id="SchemaDefinition-RetrievingtheSchema">Retrieve your Schema</h3>
         <p>You can retrieve your schema by sending a GET request to the URL <code>/admin/schema</code> (<a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/get-admin-schema?" target="_blank">"Get the raw tenant schema"</a> endpoint). This schema contains your tenant-specific, user-defined object types, properties, and so on. It does not contain any system types, meaning you can upload it as it is without the system behaving differently afterwards. Only the version number of the schema and the modification date would change. Underneath the tenant-specific schema lies a preconfigured global schema which can not be be altered. To retrieve a complete schema consisting of the global schema and the additions specific to the tenant of the user that requests it, use <code>/dms/schema</code> (<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-schema-native?" target="_blank">"Get the applied tenant schema"</a> endpoint).</p>
 
@@ -30,7 +29,6 @@
 		.get()
 		.build();</pre>
             </div>
-
         </div>
         <p>The OkHttpClient instance makes it easy to write the schema to a file.</p>
         <div style="border-width: 1px;">
@@ -42,7 +40,6 @@
     fos.write(bytes);
 }</pre>
             </div>
-
         </div>
         <h3 id="SchemaDefinition-ValidateSchema">Validate your Schema</h3>
         <p>You use a POST request for the URL <code>/admin/schema/validate</code> to verify that your modified schema is valid (<a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/post-admin-schema-validate?" target="_blank">"Validate a schema"</a> endpoint). This requires an XML schema; in the example, under the path <code>./schemaToValidate.xml</code>. The schema is sent as a multipart in the body of the request.</p>
@@ -50,12 +47,10 @@
             <div style="border-bottom-width: 1px;"><b>Validating a Schema</b></div>
             <div class="codeContent panelContent pdl">
                 <pre>String filename = &quot;./schemaToValidate.xml&quot;;
-
 RequestBody requestBody = new MultipartBody.Builder()
         .setType(MultipartBody.FORM)
         .addFormDataPart(&quot;file&quot;, &quot;schema.xml&quot;, RequestBody.create(MediaType.parse(&quot;application/xml; charset=utf-8&quot;), new File(filename)))
         .build();
-
 Request validateSchemaRequest = new Request.Builder()
 	.header(&quot;Ocp-Apim-Subscription-Key&quot;, key)
         .url(baseUrl + &quot;/admin/schema/validate&quot;)
@@ -64,7 +59,6 @@ Request validateSchemaRequest = new Request.Builder()
             </div>
         </div>
         <p>The response to this request contains an HTTP status code and the validation result in JSON format. You can simply output this to the console after the request was called using an OkHttpClient instance.</p>
-
         <div style="border-width: 1px;">
             <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;">
                 <b>Console Output of the Validation Result</b>
@@ -76,7 +70,6 @@ String validationResponseAsString = validationResponse.body().string();
 System.out.println(validationResponseAsString);</pre>
             </div>
         </div>
-
         <p>In the case of a valid schema, the response contains the HTTP status code 200 and the validation result is an empty list, meaning it does not contain any validation errors.</p>
         <div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
             <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Result of a Successful Validation </b></div>
@@ -97,11 +90,9 @@ System.out.println(validationResponseAsString);</pre>
 }</pre>
             </div>
         </div>
-
         <h3 id="SchemaDefinition-UpdateSchema">Update your Schema</h3>
         <p>To bring in your schema modifications update your tenant-specific schema using the <a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/post-admin-schema?" target="_blank">"Update the tenant schema"</a> endpoint. This endpoint validates your schema first, before it is updated.
             <p>
-
                 <hr>
                 <h2 id="SchemaDefinition-Structure">Schema Structure</h2>
                 <div>
@@ -114,7 +105,7 @@ System.out.println(validationResponseAsString);</pre>
                                 <li><a href='#SchemaDefinition-DecimalPropertyDefinitions'>Decimal Property Definitions</a></li>
                                 <li><a href='#SchemaDefinition-StringPropertyDefinitions'>String Property Definitions</a></li>
                                 <li><a href='#SchemaDefinition-TablePropertyDefinitions'>Table Property Definitions</a></li>
-                            </ul>
+                           </ul>
                         </li>
                         <li><a href='#SchemaDefinition-ObjectTypeDefinitions'>Object Type Definitions</a>
                             <ul>
@@ -126,7 +117,6 @@ System.out.println(validationResponseAsString);</pre>
                         <li><a href='#SchemaDefinition-SystemProperties'>System Properties</a></li>
                     </ul>
                 </div>
-
                 <p>An object must have one and only one object type. The object type classifies the object and defines the properties that the object must have or is allowed to have (properties may be optional). The schema defines a set of object types and a set of properties. There are furthermore some metadata like 'version' or 'lastModificationDate ', whose values are provided by the system.</p>
                 <div style="border-width: 1px;">
                     <div style="border-bottom-width: 1px;">
@@ -177,12 +167,10 @@ System.out.println(validationResponseAsString);</pre>
                 <p>By default the maximum number of property definitions in a tenant-specific schema is 20. A system integrator can change this limit via the parameter <code>schema.tenant.properties.limit</code> in the system service. If you want to increase this limit it is recommended to increase the maximum number of fields in your elasticsearch index as well.
                     <br/>
                 </p>
-
                 <h3 id="SchemaDefinition-Typ-Ids">Typ-Ids</h3>
                 <p>In every property definition and every object type definition the attribute <em>id</em> is required. It is used to identify the object type or property. An id is a string of at most 63 characters and must match the regular expression<b>([a-zA-Z][a-zA-Z0-9]*:)?[a-zA-Z][a-zA-Z0-9]*</b>.</p>
                 <p>Type-ids are also used as the name of the type, e.g. in query operations. Hence, it is recommended to choose meaningful values for type-ids.</p>
                 <p>The part before the ':' is the prefix. In tenant-specific types the prefix is always &quot;ten&quot;+&lt;tenant name&gt;. Almost always you can omit the prefix when designing a schema or importing objects or creating search queries. The prefix is added automatically.</p>
-
                 <h3 id="SchemaDefinition-PropertyDefinitions">Property Definitions</h3>
                 <p>All property definitions have the following attributes.</p>
                 <div>
@@ -261,9 +249,7 @@ System.out.println(validationResponseAsString);</pre>
                         </tbody>
                     </table>
                 </div>
-
                 <p>Depending on the property-type a property can have specific attributes.</p>
-
                 <h4 id="SchemaDefinition-IntegerPropertyDefinitions">Integer Property Definitions</h4>
                 <div>
                     <table border="1" cellspacing="50" cellpadding="50">
@@ -289,7 +275,6 @@ System.out.println(validationResponseAsString);</pre>
                         </tbody>
                     </table>
                 </div>
-
                 <h4 id="SchemaDefinition-DateTimePropertyDefinitions">DateTime Property Definitions</h4>
                 <div>
                     <table border="1" cellspacing="50" cellpadding="50">
@@ -309,8 +294,7 @@ System.out.println(validationResponseAsString);</pre>
                         </tbody>
                     </table>
                 </div>
-
-                <h4 id="SchemaDefinition-DecimalPropertyDefinitions">Decimal Property Definitions</h4>
+       <h4 id="SchemaDefinition-DecimalPropertyDefinitions">Decimal Property Definitions</h4>
                 <p>Decimal properties support values of 64-bit precision (IEEE 754).
                     <br/>
                 </p>
@@ -338,7 +322,6 @@ System.out.println(validationResponseAsString);</pre>
                         </tbody>
                     </table>
                 </div>
-
                 <h4 id="SchemaDefinition-StringPropertyDefinitions">String Property Definitions</h4>
                 <div>
                     <table border="1" cellspacing="50" cellpadding="50">
@@ -364,7 +347,6 @@ System.out.println(validationResponseAsString);</pre>
                         </tbody>
                     </table>
                 </div>
-
                 <h4 id="SchemaDefinition-TablePropertyDefinitions">Table Property Definitions</h4>
                 <p>The column types of a table property are defined by a list of property definitions inside the table property definition. Each column property definition has its own attributes, such as <em>required</em> or <em>default value</em>. The values are applied to each row entry. The <em>cardinality</em> of a column property definition must be <em>single</em>.</p>
                 <p>Table properties differ depending on the value of the property <em>queryable</em>. If queryable is <em>false</em>, the table must not appear in &quot;where&quot; clauses in search queries. However, you can still find objects using full-text conditions on values stored in the table (query keyword 'CONTAINS'). If <em>queryable</em> is <em>true</em>, you can apply more precise search queries to the table, but you will need more disk space to store objects.</p><pre>The number of rows and columns of a table property definition is limited to a maximum of 512 columns and 1024 rows.</pre>
@@ -479,7 +461,6 @@ System.out.println(validationResponseAsString);</pre>
                     </table>
                 </div>
                 <p>A tenant-specific object type can have references to both tenant-specific and global properties.</p>
-
                 <h4 id="SchemaDefinition-DocumentObjectTypeDefinitions">Document Object Type Definitions</h4>
                 <p>Document object types are the elementary object types. To store objects with content, the object's type must be a document type.
                     <br/>
@@ -536,7 +517,6 @@ System.out.println(validationResponseAsString);</pre>
                 <p>
                     <br/>
                 </p>
-
                 <h4 id="SchemaDefinition-FolderObjectTypeDefinitions">Folder Object Type Definitions</h4>
                 <p>Folder objects cannot have content. Fileable objects can be assigned to a folder object. Then the folder object is the parent of the fileable objects and the fileable objects are the children of the folder object. The properties of a folder can be marked to be <em>queryableOnChildren</em>. That means, you can use these properties in search queries on child objects. For more details take a look at the search documentation. The attribute <em>queryableOnChildren</em> is an attribute of property references, not of properties. If different folder types reference the same property, <em>queryableOnChildren</em> can have different values in each property reference. The default value of <em>queryableOnChildren</em> is <em>false</em>.</p>
                 <div style="border-width: 1px;">
@@ -547,7 +527,6 @@ System.out.println(validationResponseAsString);</pre>
                         <pre>&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v4.0/" 
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
         xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v4.0/ dmsCloud-schema.xsd"&gt;
-
         &lt;propertyStringDefinition&gt;
             &lt;id&gt;str1&lt;/id&gt;
             &lt;propertyType&gt;string&lt;/propertyType&gt;
@@ -566,7 +545,6 @@ System.out.println(validationResponseAsString);</pre>
 		&lt;cardinality&gt;single&lt;/cardinality&gt;
 		&lt;required&gt;true&lt;/required&gt;
 	&lt;/propertyStringDefinition&gt;
-
         &lt;typeDocumentDefinition&gt;
             &lt;id&gt;documentType1&lt;/id&gt;
             &lt;baseId&gt;enaio:document&lt;/baseId&gt;
@@ -574,7 +552,6 @@ System.out.println(validationResponseAsString);</pre>
             &lt;contentStreamAllowed&gt;required&lt;/contentStreamAllowed&gt;
 	    &lt;fileable&gt;true&lt;/fileable&gt;
         &lt;/typeDocumentDefinition&gt;
-
     	&lt;typeFolderDefinition&gt;
     	    &lt;id&gt;folderA&lt;/id&gt;
             &lt;baseId&gt;enaio:folder&lt;/baseId&gt;
@@ -591,7 +568,6 @@ System.out.println(validationResponseAsString);</pre>
 &lt;/schema&gt;</pre>
                     </div>
                 </div>
-
                 <h4 id="SchemaDefinition-SecondaryObjectTypeDefinitions">Secondary Object Type Definitions</h4>
                 <p>Secondary object types are abstract. This means that secondary object types cannot be instantiated. Secondary object types allow you to design a more complex schema. In a way the concept of secondary object types is similar to the concept of inheritance.</p>
                 <p>Secondary object types can be used to group properties and then assign these property groups to other object types. Like other object types, a secondary object type can have references to properties. Document object types can in turn reference secondary object types, which gives them their properties.</p>
@@ -605,7 +581,6 @@ System.out.println(validationResponseAsString);</pre>
                         <pre>&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v4.0/" 
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
         xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v4.0/ dmsCloud-schema.xsd"&gt;
-
         &lt;propertyStringDefinition&gt;
             &lt;id&gt;str1&lt;/id&gt;
             &lt;propertyType&gt;string&lt;/propertyType&gt;
@@ -624,7 +599,6 @@ System.out.println(validationResponseAsString);</pre>
             &lt;cardinality&gt;single&lt;/cardinality&gt;
             &lt;required&gt;true&lt;/required&gt;
         &lt;/propertyStringDefinition&gt;
-
         &lt;typeDocumentDefinition&gt;
             &lt;id&gt;documentType1&lt;/id&gt;
             &lt;baseId&gt;enaio:document&lt;/baseId&gt;
@@ -632,7 +606,6 @@ System.out.println(validationResponseAsString);</pre>
             &lt;contentStreamAllowed&gt;required&lt;/contentStreamAllowed&gt;
             &lt;secondaryObjectTypeId&gt;secondaryA&lt;/secondaryObjectTypeId&gt;
         &lt;/typeDocumentDefinition&gt;
-
         &lt;typeSecondaryDefinition&gt;
             &lt;id&gt;secondaryA&lt;/id&gt;
             &lt;baseId&gt;enaio:secondary&lt;/baseId&gt;
@@ -689,6 +662,5 @@ System.out.println(validationResponseAsString);</pre>
 }</pre>
                     </div>
                 </div>
-
                 <h3 id="SchemaDefinition-SystemProperties">System Properties</h3>
                 <p>In addition to the properties assigned to the object types in the schema, each object type has a set of system properties (e.g. <em>enaio:objectId</em>, <em>enaio:createdBy</em>, <em>enaio:creationDate</em>). The values of system properties are set by the system.</p>
