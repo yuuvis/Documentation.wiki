@@ -1,7 +1,7 @@
 **Getting started ...**
 
 + [How to Sign Up for the Dev Platform ...](https://github.com/yuuvis/Documentation/wiki/Sign-Up)
-+ [Quick Start: API Intro Guide ...](XXX)
++ [Quick Start: API Intro Guide ...](https://github.com/yuuvis/Documentation/wiki/Quick-start)
 
 ***
 
