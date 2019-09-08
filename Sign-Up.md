@@ -15,3 +15,4 @@
 </ol>
 <h2>Getting started ....</h2>
 <p>XXXXXXX</p>
+<p>![Testing Inga](https://github.com/yuuvis/Documentation/blob/master/confirmation_shade.png)</p>
