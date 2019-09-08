@@ -47,9 +47,9 @@
    </li> 	
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank"><b>Rendition Requests ...</b></a>
    (<a href="https://yuuvis.io/how-to/rendition" target="_blank">file types</a> / <a href="https://yuuvis.io/how-to/rendition#title-heading" target="_blank">extraction service</a>)</li>
-   <li><a href="https://yuuvis.io/how-to/schema" target="_blank"><b>Schema Definition ...</b></a> 
-   (<a href="https://yuuvis.io/how-to/schema#SchemaDefinition-Endpoints" target="_blank">retrieve, validate and update endpoints</a> /
-         <a href="https://yuuvis.io/how-to/schema#SchemaDefinition-Structure" target="_blank">structure</a>)
+   <li><a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank"><b>Schema Definition ...</b></a> 
+   (<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition#SchemaDefinition-Endpoints" target="_blank">retrieve, validate and update endpoints</a> /
+         <a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition#SchemaDefinition-Structure" target="_blank">structure</a>)
    </li>
       
    <!-- <li><a href="https://yuuvis.io/how-to/rendition" target="_blank">What are Rendition Requests?</a></li> -->
