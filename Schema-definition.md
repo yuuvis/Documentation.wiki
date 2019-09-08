@@ -18,7 +18,6 @@
         </div>
         <h3 id="SchemaDefinition-RetrievingtheSchema">Retrieve your Schema</h3>
         <p>You can retrieve your schema by sending a GET request to the URL <code>/admin/schema</code> (<a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/get-admin-schema?" target="_blank">"Get the raw tenant schema"</a> endpoint). This schema contains your tenant-specific, user-defined object types, properties, and so on. It does not contain any system types, meaning you can upload it as it is without the system behaving differently afterwards. Only the version number of the schema and the modification date would change. Underneath the tenant-specific schema lies a preconfigured global schema which can not be be altered. To retrieve a complete schema consisting of the global schema and the additions specific to the tenant of the user that requests it, use <code>/dms/schema</code> (<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-schema-native?" target="_blank">"Get the applied tenant schema"</a> endpoint).</p>
-
         <div style="border-width: 1px;">
             <div style="border-bottom-width: 1px;">
                 <b>Retrieving the Schema</b></div>
@@ -441,7 +440,6 @@ System.out.println(validationResponseAsString);</pre>
                                         <li><code>enaio:document</code></li>
                                         <li><code>enaio:folder</code>
                                             <br/>
-
                                         </li>
                                         <li><code>enaio:secondary</code>
                                             <br/>
@@ -491,7 +489,6 @@ System.out.println(validationResponseAsString);</pre>
                                         <li><code>allowed</code><em> (default)
                             <br/>
                             </em>
-
                                         </li>
                                     </ul>
                                 </td>
