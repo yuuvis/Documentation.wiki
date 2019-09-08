@@ -5,4 +5,6 @@
 
     [Quick Start: API Intro Guide ...](XXX)
 
+***
+
 [Glossary](https://github.com/yuuvis/Documentation/wiki/Glossary)
