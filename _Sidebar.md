@@ -12,7 +12,7 @@
 + Update Documents ... <br>(index data / content / versioning)
 + Delete Documents ... <br>(document / version / link document / compound document)
 + [Rendition Requests ...](https://github.com/yuuvis/Documentation/wiki/Rendition-requests)<br>(file types / extraction service)
-+ Schema Definition ... <br>(retrieve, validate and update endpoints / structure)
++ [Schema Definition ...](https://github.com/yuuvis/Documentation/wiki/Schema-definition)<br>(retrieve, validate and update endpoints / structure)
 
 ***
 
