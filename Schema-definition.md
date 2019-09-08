@@ -1,7 +1,6 @@
 <h1>Schema definition ...</h1>
 <p>Your personal, tenant-specific schema, consists of unchangeable system properties, and the global schema. It determines the attributes and properties that objects must or may have. This basic information provides details about the general structure of the schema. Note that the mentioned expect a schema in XML format.
     <p>
-
         <div>
             <ul>
                 <li><a href='#SchemaDefinition-Endpoints'>Endpoint Overview</a></li>
