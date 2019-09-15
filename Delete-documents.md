@@ -1,4 +1,4 @@
-<h1>Delete Documents ...</h1>
+<h1>How to Delete Documents ...</h1>
 <p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdDelete?' target="_blank">yuuvis API, DELETE operation</a>)</p>
 <p>This "How to" describes how to delete documents using yuuvis<sup>®</sup> API. This action requires basic knowledge of <a href="https://yuuvis.io/how-to/import">import and store documents</a> using the yuuvis<sup>®</sup> API.</p>
     <div>
