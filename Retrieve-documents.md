@@ -1,4 +1,4 @@
-<h1>Retrieve Documents ...</h1>
+<h1>How to Retrieve Documents ...</h1>
 <p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-file?' target="_blank">yuuvis API, GET document content by ID</a>)</p>
 <p>This "How to" describes various ways to retrieve documents (objects) using the yuuvis<sup>®</sup> API. Note that to be able to access documents (objects), they must already be imported and stored in the system (<a href="https://yuuvis.io/how-to/import" target="_blank">Import and Store Documents (Objects)...</a>).</p>
 <div>
