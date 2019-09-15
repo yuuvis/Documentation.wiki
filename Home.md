@@ -47,7 +47,7 @@
    (<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition#SchemaDefinition-Endpoints" target="_blank">retrieve, validate and update endpoints</a> /
          <a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition#SchemaDefinition-Structure" target="_blank">structure</a>)
    </li>      
-   <!-- <li><a href="https://yuuvis.io/how-to/rendition" target="_blank">What are Rendition Requests?</a></li> -->
+   <!-- <li><a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank">What are Rendition Requests?</a></li> -->
    <!-- <li><a href="https://yuuvis.io/how-to/CMIS" target="_blank">CMIS-Based Query Language ...</a></li> -->
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Glossary" target="_blank"><b>Glossary ...</b></a></li>
 </ol>
