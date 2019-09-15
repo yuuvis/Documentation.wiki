@@ -1,0 +1,163 @@
+<h1>Import and Store Documents ...</h1>
+<p>(<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">yuuvis API, POST store one or more documents</a>)</p>
+<p>This "How to" describes how to import and store documents (objects) using the yuuvis<sup>®</sup> API.
+</p>
+<div>
+    <b><p id="DeletingDocumentsviaCoreAPI-Requirements">Getting Ready</p></b>
+    <ul>
+        <li>Do you have your <a href="https://yuuvis.io/how-to/buildtool" target="_blank">Build tool</a>?</li>
+        <li>Have you configured your client for <a href="https://yuuvis.io/how-to/requests" target="_blank">HTTP requests</a>?</li>
+		<li>Do you have permission to read and delete documents (objects)? Check your subscription.</li>
+		<!-- <li>We currently work on a complete code sample in our Git repository ...</li> -->
+		<li>Check out our <a class="external-link" href="https://github.com/yuuvis" rel="nofollow" target="_blank">Git repository</a>.</li>
+    </ul>
+</div>
+
+<div>
+    <b><p id="ImportingDocumentsviaCoreAPI-TableofContents">Table of Contents</p></b>
+        <div>
+            <ul>
+                    <li>
+                    <a href='#ImportingDocumentsviaCoreAPI-ImportaSingleDocument'>Importing and Storing a Single Document</a>
+                    <ul>
+                        <li><a href='#ImportingDocumentsviaCoreAPI-Request'>Request</a></li>
+                        <li><a href='#ImportingDocumentsviaCoreAPI-Response'>Response</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href='#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode'>Importing and Storing Multiple Documents in Batch Mode</a>
+                    <ul>
+                        <li><a href='#ImportingDocumentsviaCoreAPI-Request.1'>Request</a></li>
+                        <li><a href='#ImportingDocumentsviaCoreAPI-Response.1'>Response</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+<h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document</h2>
+<p>To import and store a document (object), you must have at least the index data ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is mandatory, optional or not allowed).</p>
+<p>Format for the index data file:</p>
+<div style="border-width: 1px;">
+    <div style="border-bottom-width: 1px;"><b>metaData.json</b></div>
+    <div>
+        <pre>{
+    &quot;objects&quot;: [{
+        &quot;properties&quot;: {
+            &quot;enaio:objectTypeId&quot;: {
+                &quot;value&quot;: &quot;document&quot;
+            },
+            &quot;Name&quot;: {
+                &quot;value&quot;: &quot;test import&quot;
+            }
+        },
+        &quot;contentStreams&quot;: [{
+            &quot;cid&quot;: &quot;cid_63apple&quot;
+        }]
+    }]
+}</pre>
+    </div>
+</div>
+<p>In this example, the schema contains an object type <code>document</code> with the <code>Name</code> property, which may or must have content. <br>The content is referenced in the <code>contentStreams</code> object by specifying a <code>cid</code> (multipart content ID). In the example, the <code>cid</code> references a multipart content with content ID <code>cid_63apple</code>.</p>
+<p>A content file can be in different file formats. We recommend to specify the format correctly in the index data and in the multipart request. If the content type is not specified, it is automatically determined during the content analysis. If the content type determination is not clear or the content analysis is switched off, the content type <code>application/octet-stream</code> is used.</p>
+<p>In the example we have chosen a text file (content-Type: <code>text/plain</code>).</p>
+<h3 id="ImportingDocumentsviaCoreAPI-Request">Request</h3>
+<p>To import and store a document (object) in the system, you send a POST request to the URL <code>/dms/objects</code> with a multipart body consisting of index data and, if applicable, a content file to be stored (<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a> endpoint). To construct such a request, use a <code>MultipartBody.Builder()</code>, which allows you to build the request body from several FORM parts as follows.</p>
+<div style="border-width: 1px;">
+    <div style="border-bottom-width: 1px;"><b>Building the Multipart Body with OkHttp3</b></div>
+    <div>
+        <pre>RequestBody requestBody = new MultipartBody.Builder()
+        .setType(MultipartBody.FORM)
+        .addFormDataPart(&quot;data&quot;, &quot;metaData.json&quot;,
+			RequestBody.create(MediaType.parse(&quot;application/json; charset=utf-8&quot;), 
+				new File(&quot;./src/main/resources/metaData.json&quot;)))
+        .addFormDataPart(&quot;cid_63apple&quot;, &quot;test.txt&quot;,
+        	RequestBody.create(MediaType.parse(&quot;text/plain; charset=utf-8&quot;),
+               	new File(&quot;./src/main/resources/test.txt&quot;)))
+        .build();</pre>
+    </div>
+</div>
+<p>Use a <code>Request.Builder()</code> to create a request object with the multipart body, headers, and the URL. <br> The header <em>Ocp-Apim-Subscription-Key</em> is necessary because it contains the user information to access the endpoint.
+</p>
+<div style="border-width: 1px;">
+    <div style="border-bottom-width: 1px;"><b>Building a POST Request for an Import</b></div>
+    <div>
+        <pre>Request request = new Request.Builder()
+        .header(&quot;Ocp-Apim-Subscription-Key&quot;, key)
+        .url(baseUrl + &quot;/dms/objects&quot;)
+        .post(requestBody)
+        .build();</pre>
+    </div>
+</div>
+<h3 id="ImportingDocumentsviaCoreAPI-Response">Response</h3>
+<p>To display the response of the yuuvis<sup>®</sup> API to the console, create an associated response object when the request is executed. Please note that an IOException can be thrown by the OkHttpClient when creating the response object.</p>
+<div style="border-width: 1px;">
+    <div style="border-bottom-width: 1px;"><b>Handling any IOException</b></div>
+    <div>
+        <pre>try{	
+	Response response = client.newCall(request).execute();
+	System.out.println(response.body().string());	//print to console
+} catch (IOException e) {
+	e.printStackTrace();
+}</pre>
+    </div>
+</div>
+<h2 id="ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">Importing and Storing Multiple Documents in Batch Mode</h2>
+<p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a>. <br>Instead of a single object, the <code>objects</code> list consists of several index data records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated index data record in the <code>contentStreams</code> list, which allows index data to be uniquely assigned to content.</p>
+<div style="border-width: 1px;">
+    <div style="border-bottom-width: 1px;"><b>metaDataBatch.json</b></div>
+    <div>
+        <pre>{
+    &quot;objects&quot;: [{
+        &quot;properties&quot;: {
+            &quot;enaio:objectTypeId&quot;: {
+                &quot;value&quot;: &quot;document&quot;
+            },
+            &quot;Name&quot;: {
+                &quot;value&quot;: &quot;test import object 1&quot;
+            }
+        },
+        &quot;contentStreams&quot;: [{
+            &quot;cid&quot;: &quot;cid_63apple&quot;
+        }]
+    },
+    {
+      &quot;properties&quot;: {
+            &quot;enaio:objectTypeId&quot;: {
+                &quot;value&quot;: &quot;document&quot;
+            },
+            &quot;Name&quot;: {
+                &quot;value&quot;: &quot;test import object 2&quot;
+            }
+        },
+        &quot;contentStreams&quot;: [{
+            &quot;cid&quot;: &quot;cid_64apple&quot;
+        }]
+    }]
+}</pre>
+    </div>
+</div>
+<h3 id="ImportingDocumentsviaCoreAPI-Request.1">Request</h3>
+<p>In the multipart body, you create a separate FormDataPart for the content of each object, whose first parameter is the content ID (<code>cid</code>).</p>
+<div style="border-width: 1px;">
+    <div style="border-bottom-width: 1px;"><b>Building a POST Request for a Batch Import</b></div>
+    <div>
+        <pre>RequestBody batchImportRequestBody = new MultipartBody
+        .Builder()
+        .setType(MultipartBody.FORM)
+        .addFormDataPart(&quot;data&quot;,
+        	&quot;metaDataBatch.json&quot;,
+           	RequestBody.create(MediaType.parse(&quot;application/json; charset=utf-8&quot;),
+				new File(&quot;./src/main/resources/metaDataBatch.json&quot;)))
+        .addFormDataPart(&quot;cid_63apple&quot;,
+        	&quot;test1.txt&quot;,
+           	RequestBody.create(MediaType.parse(&quot;text/plain; charset=utf-8&quot;),
+				new File(&quot;./src/main/resources/test1.txt&quot;)))
+        .addFormDataPart(&quot;cid_64apple&quot;,
+			&quot;test2.txt&quot;,
+			RequestBody.create(MediaType.parse(&quot;text/plain; charset=utf-8&quot;),
+				new File(&quot;./src/main/resources/test2.txt&quot;)))
+  		.build();</pre>
+    </div>
+</div>
+<p>The assembly of the request object is identical to the normal import.</p>
+<h3 id="ImportingDocumentsviaCoreAPI-Response.1">Response</h3>
+<p>If successful, the response object contains a multi-element <code>objects</code> list that contains the index data records of all documents (objects) imported in this batch import.</p>
