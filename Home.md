@@ -30,10 +30,10 @@
       <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument" target="_blank">retrieving entries</a> / 
       <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?" target="_blank">entry types</a>)
    </li>
-   <li><a href="https://yuuvis.io/how-to/update" target="_blank"><b>Update Documents ...</b></a> 
-      (<a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-UpdateMetadata" target="_blank">index data</a> / 
-      <a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-UpdateContent" target="_blank">content</a> / 
-      <a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">versioning</a>)
+   <li><a href="https://github.com/yuuvis/Documentation/wiki/Update-documents" target="_blank"><b>Update Documents ...</b></a> 
+      (<a href="https://github.com/yuuvis/Documentation/wiki/Update-documents#UpdatingDocumentsviaCoreAPI-UpdateMetadata" target="_blank">index data</a> / 
+      <a href="https://github.com/yuuvis/Documentation/wiki/Update-documents#UpdatingDocumentsviaCoreAPI-UpdateContent" target="_blank">content</a> / 
+      <a href="https://github.com/yuuvis/Documentation/wiki/Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">versioning</a>)
    </li>
    <li><a href="https://yuuvis.io/how-to/delete" target="_blank"><b>Delete Documents ...</b></a> 
       (<a href="https://yuuvis.io/how-to/delete#DeletingDocumentsviaCoreAPI-DeleteaDocument" target="_blank">document</a> / 
