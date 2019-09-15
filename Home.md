@@ -22,7 +22,7 @@
       <li><a href="https://yuuvis.io/how-to/import/compound" target="_blank">Compound Documents ...</a></li>
    </ul>
    -->
-   <li><a href="https://yuuvis.io/how-to/retrieve" target="_blank"><b>Retrieve Documents ...</b></a> 
+   <li><a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents" target="_blank"><b>Retrieve Documents ...</b></a> 
       (<a href="https://yuuvis.io/how-to/retrieve#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID" target="_blank">via ObjectID</a> / <a href="https://yuuvis.io/how-to/retrieve#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint" target="_blank">search endpoint</a> using <a href="https://yuuvis.io/how-to/CMIS" target="_blank">query language</a>)
    </li>
    <li><a href="https://yuuvis.io/how-to/retrieve_hist" target="_blank"><b>Retrieve the History Entries of a Document ...</b></a> 
