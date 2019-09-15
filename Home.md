@@ -35,11 +35,11 @@
       <a href="https://github.com/yuuvis/Documentation/wiki/Update-documents#UpdatingDocumentsviaCoreAPI-UpdateContent" target="_blank">content</a> / 
       <a href="https://github.com/yuuvis/Documentation/wiki/Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">versioning</a>)
    </li>
-   <li><a href="https://yuuvis.io/how-to/delete" target="_blank"><b>Delete Documents ...</b></a> 
-      (<a href="https://yuuvis.io/how-to/delete#DeletingDocumentsviaCoreAPI-DeleteaDocument" target="_blank">document</a> / 
-      <a href="https://yuuvis.io/how-to/delete#DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument" target="_blank">version</a> / 
-      <a href="https://yuuvis.io/how-to/delete#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument" target="_blank">link document</a> / 
-      <a href="https://yuuvis.io/how-to/delete#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments" target="_blank">compound document</a>)
+   <li><a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents" target="_blank"><b>Delete Documents ...</b></a> 
+      (<a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaDocument" target="_blank">document</a> / 
+      <a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument" target="_blank">version</a> / 
+      <a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument" target="_blank">link document</a> / 
+      <a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments" target="_blank">compound document</a>)
    </li> 	
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank"><b>Rendition Requests ...</b></a>
    (<a href="https://yuuvis.io/how-to/rendition" target="_blank">file types</a> / <a href="https://yuuvis.io/how-to/rendition#title-heading" target="_blank">extraction service</a>)</li>
