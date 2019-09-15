@@ -23,7 +23,7 @@
    </ul>
    -->
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents" target="_blank"><b>Retrieve Documents ...</b></a> 
-      (<a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID" target="_blank">via ObjectID</a> / <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint" target="_blank">search endpoint</a> using <a href="https://yuuvis.io/how-to/CMIS" target="_blank">query language</a>)
+      (<a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID" target="_blank">via ObjectID</a> / <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint" target="_blank">search endpoint</a> using <a href="https://github.com/yuuvis/Documentation/wiki/Query-language" target="_blank">query language</a>)
    </li>
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries" target="_blank"><b>Retrieve the History Entries of a Document ...</b></a> 
       (<a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry" target="_blank">structure</a> / 
@@ -48,7 +48,7 @@
          <a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition#SchemaDefinition-Structure" target="_blank">structure</a>)
    </li>      
    <!-- <li><a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank">What are Rendition Requests?</a></li> -->
-   <!-- <li><a href="https://yuuvis.io/how-to/CMIS" target="_blank">CMIS-Based Query Language ...</a></li> -->
+   <!-- <li><a href="https://github.com/yuuvis/Documentation/wiki/Query-language" target="_blank">CMIS-Based Query Language ...</a></li> -->
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Glossary" target="_blank"><b>Glossary ...</b></a></li>
 </ol>
 <!-- <h2>Getting ready ....</h2> -->
