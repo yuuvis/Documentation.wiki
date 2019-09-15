@@ -1,6 +1,6 @@
 <h1>What are Rendition Requests?</h1>
 <p>yuuvis® API offers methods to generate renditions from uploaded documents (objects). With the methods available, you can render native files into PDFs, PNG thumbnails, plain text, or receive a summary of an object’s rendition information.</p>
-<h2 id="RendtitionHowDoesItWork>How does it work?</h2>
+<h2 id="RendtitionHowDoesItWork">How does it work?</h2>
 <p>With yuuvis® API, you have different methods to get a rendition or rendition information via an document’s object ID.</p>
 <ul>
 <li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-pdf" target="_blank">Get PDF rendition</a>" endpoint (GET …/pdf) | 
@@ -8,8 +8,7 @@
 <p>This request returns a PDF rendition of the content of the object that matches the object ID you specified in the request.</br>
     <b>Note:</b> The returned PDF document cannot be displayed within the Azure portal. Please use another tool, such as Postman, to download the PDF rendition file.</p></li>
 <li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-slide" target="_blank">Get image rendition</a>" endpoint (GET …/slide) | 
-    <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-slide-version" target="_blank">Get image rendition (specified version)</a>" endpoint (GET …/versions/…/slide)
-</p>
+    <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-slide-version" target="_blank">Get image rendition (specified version)</a>" endpoint (GET …/versions/…/slide)</p>
 <p>This request returns a PNG rendition of the first page of the content of the object that matches the object ID you specified in the request. This PNG file is a small preview of the document. Its maximum dimensions are 256x256.</p></li>
 <li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-text" target="_blank">Get text rendition</a>" endpoint (GET …/text) | 
     "<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-text-version" target="_blank">Get text rendition (specified version)</a>" endpoint (GET …/versions/…/text)
