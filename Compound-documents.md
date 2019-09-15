@@ -1,4 +1,4 @@
-<h1>Compound Documents ...</h1>
+<h1>How to deal with Compound Documents ...</h1>
 <p>This tutorial is about compound documents and how they are supported by the yuuvis® API.</p>
 <div>
     <div>
