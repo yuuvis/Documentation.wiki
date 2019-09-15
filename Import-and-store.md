@@ -1,4 +1,4 @@
-<h1>Import and Store Documents ...</h1>
+<h1>How to Import and Store Documents ...</h1>
 <p>(<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">yuuvis API, POST store one or more documents</a>)</p>
 <p>This "How to" describes how to import and store documents (objects) using the yuuvis<sup>®</sup> API.
 </p>
