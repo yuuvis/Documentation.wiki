@@ -15,7 +15,7 @@
    <!-- 
    <li><a href="https://yuuvis.io/how-to/login" target="_blank">Login to the yuuvis<sup>®</sup> API</a></li>-->
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Import-and-store" target="_blank"><b>Import and Store Documents ...</b></a> 
-      (<a href="https://yuuvis.io/how-to/import#ImportingDocumentsviaCoreAPI-ImportaSingleDocument" target="_blank">single</a> / <a href="https://yuuvis.io/how-to/import#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode" target="_blank">multiple</a>)
+      (<a href="https://github.com/yuuvis/Documentation/wiki/Import-and-store#ImportingDocumentsviaCoreAPI-ImportaSingleDocument" target="_blank">single</a> / <a href="https://github.com/yuuvis/Documentation/wiki/Import-and-store#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode" target="_blank">multiple</a>)
    </li>
    <!--
    <ul>
