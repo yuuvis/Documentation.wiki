@@ -19,7 +19,7 @@
    </li>
    <!--
    <ul>
-      <li><a href="https://yuuvis.io/how-to/import/compound" target="_blank">Compound Documents ...</a></li>
+      <li><a href="https://github.com/yuuvis/Documentation/wiki/Compound-documents" target="_blank">Compound Documents ...</a></li>
    </ul>
    -->
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents" target="_blank"><b>Retrieve Documents ...</b></a> 
