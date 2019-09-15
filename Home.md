@@ -42,7 +42,7 @@
       <a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments" target="_blank">compound document</a>)
    </li> 	
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank"><b>Rendition Requests ...</b></a>
-   (<a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank">file types</a> / <a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests#title-heading" target="_blank">extraction service</a>)</li>
+   (<a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests#FileTypes" target="_blank">file types</a> / <a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests#title-heading" target="_blank">extraction service</a>)</li>
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank"><b>Schema Definition ...</b></a> 
    (<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition#SchemaDefinition-Endpoints" target="_blank">retrieve, validate and update endpoints</a> /
          <a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition#SchemaDefinition-Structure" target="_blank">structure</a>)
