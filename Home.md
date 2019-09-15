@@ -23,12 +23,12 @@
    </ul>
    -->
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents" target="_blank"><b>Retrieve Documents ...</b></a> 
-      (<a href="https://yuuvis.io/how-to/retrieve#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID" target="_blank">via ObjectID</a> / <a href="https://yuuvis.io/how-to/retrieve#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint" target="_blank">search endpoint</a> using <a href="https://yuuvis.io/how-to/CMIS" target="_blank">query language</a>)
+      (<a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID" target="_blank">via ObjectID</a> / <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint" target="_blank">search endpoint</a> using <a href="https://yuuvis.io/how-to/CMIS" target="_blank">query language</a>)
    </li>
    <li><a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries" target="_blank"><b>Retrieve the History Entries of a Document ...</b></a> 
-      (<a href="https://yuuvis.io/how-to/retrieve_hist#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry" target="_blank">structure</a> / 
-      <a href="https://yuuvis.io/how-to/retrieve_hist#RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument" target="_blank">retrieving entries</a> / 
-      <a href="https://yuuvis.io/how-to/retrieve_hist#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?" target="_blank">entry types</a>)
+      (<a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry" target="_blank">structure</a> / 
+      <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument" target="_blank">retrieving entries</a> / 
+      <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?" target="_blank">entry types</a>)
    </li>
    <li><a href="https://yuuvis.io/how-to/update" target="_blank"><b>Update Documents ...</b></a> 
       (<a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-UpdateMetadata" target="_blank">index data</a> / 
