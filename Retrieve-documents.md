@@ -20,9 +20,9 @@
 </div>
 <h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID">Retrieving Documents via Object ID</h2>
 <p>The direct access to a document (object) takes place via its unique identifier - the <i>objectId</i>.</p> 
-<p>To retrieve the current version of the document's index data in JSON format, you send a GET request to the URL <code>/dms/objects/{objectId}</code> (<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdGet?' target="_blank">Get document index data by ID</a> endpoint).</p>
+<p>To retrieve the current version of the document's metadata in JSON format, you send a GET request to the URL <code>/dms/objects/{objectId}</code> (<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdGet?' target="_blank">Get document metadata by ID</a> endpoint).</p>
 <div style="border-width: 1px;">
-    <div style="border-bottom-width: 1px;"><b>Retrieving Current Index Data</b></div>
+    <div style="border-bottom-width: 1px;"><b>Retrieving Current metadata</b></div>
     <div>
         <pre>String objectId = &quot;1234567890&quot;; //example-objectId
 Request metadataRequest = new Request.Builder()
@@ -45,7 +45,7 @@ String metadataResponseString = metadataResponse.body().string();</pre>
     </div>
 </div>
 <!-- Is this important to mention - the endpoints are not available in our endpoint list  - see also Versioning | Updating Documents by ID -->
-<p>If you want to request a specific version of the document, the endpoint to be called for the documents' index data change to <code>/dms/objects/{objectId}/versions/{versionNr}</code> and for the documents' content to <code>/dms/objects/{objectId}/versions/{versionNr}/contents/file</code>. Please refer to <a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">"Updating Documents .... | Versioning"</a>
+<p>If you want to request a specific version of the document, the endpoint to be called for the documents' metadata change to <code>/dms/objects/{objectId}/versions/{versionNr}</code> and for the documents' content to <code>/dms/objects/{objectId}/versions/{versionNr}/contents/file</code>. Please refer to <a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">"Updating Documents .... | Versioning"</a>
 <h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">Retrieving Documents via Search Endpoint</h2>
 <p>The yuuvis<sup>®</sup> API provides a search endpoint (<code>/dms/objects/search</code>, <a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsSearchPost?' target="_blank">"Search documents by search query"</a> endpoint) that can process search queries written in the proprietary <a href="https://yuuvis.io/how-to/CMIS" rel="nofollow" target="_blank">CMIS-Based Query Language</a>. The search query is sent to the search endpoint in JSON format in the body of a POST request.</p>
 <div style="border-width: 1px;">
@@ -95,4 +95,4 @@ Response attributeSearchResponse = client.newCall(attributeSearchRequest).execut
 System.out.println(attributeSearchResponse.body().string());</pre>
     </div>
 </div>
-<p>The expected response is a list of documents (objects) with index data matching the search query, which can also be an empty list.</p>
+<p>The expected response is a list of documents (objects) with metadata matching the search query, which can also be an empty list.</p>
