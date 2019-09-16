@@ -1,5 +1,5 @@
 <h1>Glossary ...</h1>
-<p><font size="6">[<a href='#C'>C</a>]  [<a href='#D'>D</a>]  [<a href='#E'>E</a>]  [<a href='#H'>H</a>]  [<a href='#I'>I</a>]  [<a href='#M'>M</a>]  [<a href='#R'>R</a>]  [<a href='#S'>S</a>]  [<a href='#T'>T</a>]</font></p>
+<p><font size="6">[<a href='#C'>C</a>]  [<a href='#D'>D</a>]  [<a href='#E'>E</a>]  [<a href='#H'>H</a>] [<a href='#M'>M</a>] [<a href='#R'>R</a>]  [<a href='#S'>S</a>]  [<a href='#T'>T</a>]</font></p>
 <hr>
 <h2 id="C">C</h2>
 <ul>
@@ -11,7 +11,7 @@
 	</br>
 	<li>
         <div><b>Compound document</b></div>
-        <div>Compound documents are combinations of the binary coding of several individual documents, which can be translated back into the individual documents by means of the intervals (ranges) in which the binary content of individual documents can be found. Compound documents consist of content and index data, just like any other document (object) in the system.</br>
+        <div>Compound documents are combinations of the binary coding of several individual documents, which can be translated back into the individual documents by means of the intervals (ranges) in which the binary content of individual documents can be found. Compound documents consist of content and metadata, just like any other document (object) in the system.</br>
 		<!-- >> <a href="https://yuuvis.io/how-to/import/compound" target="_blank">"How to ... | Compound Documents ..."</a> -->
 		</div>
     </li>
@@ -19,7 +19,7 @@
 	<li>
         <div><b>Content digest</b></div>
         <div>When a document is stored a content digest is generated automatically (<a href="https://tools.ietf.org/html/rfc6234" target="_blank">Secure Hash Algorithm, SHA256</a>).
-        This digest is returned as a hex-encoded value and is stored together with the index data of the document. The digest is the only sure way of identifying that object.
+        This digest is returned as a hex-encoded value and is stored together with the metadata of the document. The digest is the only sure way of identifying that object.
         The hex-encoded value allows you to verify that e.g. the document remained unchanged.
 		</br>>> <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsActionsValidateDigestByObjectIdGet?" target="_blank">"Endpoint | Validate content digest by ID ..."</a></div>
     </li>
@@ -30,7 +30,7 @@
 <ul>
     <li>
         <div id="Document"><b>Document (object)</b></div>
-        <div>Business objects of a type that generally contain a document file in addition to its index data (metadata).
+        <div>Business objects of a type that generally contain a document file in addition to its metadata.
             <br>Document files can be text documents, e-mails, image files, video, etc.
 			</br>>> <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"Endpoint | Store one or more documents ..."</a></div>
     </li>
@@ -58,23 +58,12 @@
 </ul>
 
 <hr>
-<h2 id="I">I</h2>
-<ul>
-    <li>
-        <div id="IndexData"><b>Index data</b></div>
-        <div>Index data describes the specific properties of a <a href='#Document'>business object</a>. These properties can be used as search parameters to find business objects in the system. 
-		</br>>> <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdGet?" target="_blank">"Endpoint | Get document index data by ID"</a></div>		
-    </li>
-</ul>
-
-<hr>
 <h2 id="M">M</h2>
 <ul>
     <li>
         <div><b>Metadata</b></div>
-        <div>In yuuvis<sup>®</sup>, metadata are object properties that are determined by the system, e. g., the creator or creation time of an object. 
-		</br>In a more general meaning, metadata are properties of document files, e. g., the sender and recipient of an email, and can be used as <a href='#IndexData'>index data</a> for <a href='#Document'>business object</a> via extraction.
-        </div>
+        <div>In yuuvis<sup>®</sup>, metadata are either object properties that are determined by the system, e. g., the creator or creation time of an object or describe the specific properties of a <a href='#Document'>business object</a>, e. g., the sender and recipient of an email. These properties can be used as search parameters to find business objects in the system.</div>
+</br>>> <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdGet?" target="_blank">"Endpoint | Get document metadata by ID"</a></div>
     </li>
     </br>
     <li>
