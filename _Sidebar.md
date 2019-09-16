@@ -10,13 +10,13 @@
 ***
 
 **How to ...**
-+ Import and Store Documents ... <br>(single / multiple)
-+ Retrieve Documents ... <br>(via ObjectID / search endpoint using query language)
-+ Retrieve the History Entries of a Document ... <br>(structure / retrieving entries / entry types)
-+ Update Documents ... <br>(index data / content / versioning)
-+ Delete Documents ... <br>(document / version / link document / compound document)
-+ [Rendition Requests ...](https://github.com/yuuvis/Documentation/wiki/Rendition-requests)<br>(file types / extraction service)
-+ [Schema Definition ...](https://github.com/yuuvis/Documentation/wiki/Schema-definition)<br>(retrieve, validate and update endpoints / structure)
++ [Import and Store Documents ...](https://github.com/yuuvis/Documentation/wiki/Import-and-store) <br>
++ [Retrieve Documents ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-documents) <br>
++ [Retrieve the History Entries of a Document ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries) <br>
++ [Update Documents ...](https://github.com/yuuvis/Documentation/wiki/Update-documents) <br>
++ [Delete Documents ...](https://github.com/yuuvis/Documentation/wiki/Delete-documents) <br>
++ [Rendition Requests ...](https://github.com/yuuvis/Documentation/wiki/Rendition-requests)<br>
++ [Schema Definition ...](https://github.com/yuuvis/Documentation/wiki/Schema-definition)<br>
 
 ***
 
