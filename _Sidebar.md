@@ -10,7 +10,7 @@
 ***
 
 **How to ...**
-+ [Import and Store Documents ...](https://github.com/yuuvis/Documentation/wiki/Import-and-store) <br>
++ [Import/Store Documents ...](https://github.com/yuuvis/Documentation/wiki/Import-and-store) <br>
 + [Retrieve Documents ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-documents) <br>
 + [Retrieve the History Entries of a Document ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries) <br>
 + [Update Documents ...](https://github.com/yuuvis/Documentation/wiki/Update-documents) <br>
