@@ -15,12 +15,12 @@
 
 ***
 **How to ...**
-+ [Import/Store Documents ...](https://github.com/yuuvis/Documentation/wiki/Import-and-store) <br>
-+ [Retrieve Documents ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-documents) <br>
++ [Import/Store ...](https://github.com/yuuvis/Documentation/wiki/Import-and-store) <br>
++ [Retrieve ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-documents) <br>
     + [Query Language ...](https://github.com/yuuvis/Documentation/wiki/Query-language)<br>
-+ [Retrieve the History Entries of a Document ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries) <br>
-+ [Update Documents ...](https://github.com/yuuvis/Documentation/wiki/Update-documents) <br>
-+ [Delete Documents ...](https://github.com/yuuvis/Documentation/wiki/Delete-documents) <br>
++ [Retrieve the History Entries ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries) <br>
++ [Update ...](https://github.com/yuuvis/Documentation/wiki/Update-documents) <br>
++ [Delete ...](https://github.com/yuuvis/Documentation/wiki/Delete-documents) <br>
 + [Rendition Requests ...](https://github.com/yuuvis/Documentation/wiki/Rendition-requests)<br>
 + [Schema Definition ...](https://github.com/yuuvis/Documentation/wiki/Schema-definition)<br>
 ***
