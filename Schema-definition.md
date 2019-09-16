@@ -622,7 +622,7 @@ System.out.println(validationResponseAsString);</pre>
                 <p>In the metadata of a document you can not see anymore, if a property is referenced directly or indirectly in the schema. All properties are plain in the <em>properties</em>-list. For example, the metadata of a document of <em>documentType1</em> may look like this:</p>
                 <div style="border-width: 1px;">
                     <div style="border-bottom-width: 1px;">
-                        <b>Index data of a document of type documentType1</b>
+                        <b>Metadata of a document of type documentType1</b>
                     </div>
                     <div>
                         <pre>{
