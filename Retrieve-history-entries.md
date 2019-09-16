@@ -101,18 +101,18 @@ System.out.println(response.body().string());</pre>
 <p>For the various actions, such as import, retrieve, update, and delete, there are the following history entries:</p>
 <p><strong>Import</strong></p>
 <ul>
-    <li>CREATE_METADATA (only index data imported)</li>
-    <li>CREATE_METADATA_WITH_CONTENT (index data and content simultaneously imported)</li>
+    <li>CREATE_METADATA (only metadata imported)</li>
+    <li>CREATE_METADATA_WITH_CONTENT (metadata and content simultaneously imported)</li>
 </ul>
 <p><strong>Retrieve</strong></p>
 <ul>
     <li>GET_CONTENT (only content file retrieved)</li>
-    <li>GET_METADATA (only index data retrieved)</li>
+    <li>GET_METADATA (only metadata retrieved)</li>
     <li>GET_PDF_RENDITION (only PDF rendition of the content file retrieved)</li>
 </ul>
 <p><strong>Update</strong></p>
 <ul>
-    <li>UPDATE_METADATA (index data updated)</li>
+    <li>UPDATE_METADATA (metadata updated)</li>
     <li>UPDATE_CONTENT (content file updated)</li>
 </ul>
 <p><strong>Delete</strong></p>
@@ -120,7 +120,7 @@ System.out.println(response.body().string());</pre>
     <li>DELETE</li>
     <li>MARKED_FOR_DELETION</li>
 </ul>
-<p>If a deletion action is triggered, the document to be deleted is first marked as deleted so that it can no longer be found. Only then are index data and content file actually deleted, and a corresponding entry is made in the history of the document.</p>
+<p>If a deletion action is triggered, the document to be deleted is first marked as deleted so that it can no longer be found. Only then are metadata and content file actually deleted, and a corresponding entry is made in the history of the document.</p>
 
 <div>
     <div>
