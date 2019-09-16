@@ -34,8 +34,8 @@
             </ul>
         </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document</h2>
-<p>To import and store a document (object), you must have at least the index data ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is mandatory, optional or not allowed).</p>
-<p>Format for the index data file:</p>
+<p>To import and store a document (object), you must have at least the metadata ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is mandatory, optional or not allowed).</p>
+<p>Format for the metadata file:</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>metaData.json</b></div>
     <div>
@@ -57,10 +57,10 @@
     </div>
 </div>
 <p>In this example, the schema contains an object type <code>document</code> with the <code>Name</code> property, which may or must have content. <br>The content is referenced in the <code>contentStreams</code> object by specifying a <code>cid</code> (multipart content ID). In the example, the <code>cid</code> references a multipart content with content ID <code>cid_63apple</code>.</p>
-<p>A content file can be in different file formats. We recommend to specify the format correctly in the index data and in the multipart request. If the content type is not specified, it is automatically determined during the content analysis. If the content type determination is not clear or the content analysis is switched off, the content type <code>application/octet-stream</code> is used.</p>
+<p>A content file can be in different file formats. We recommend to specify the format correctly in the metadata and in the multipart request. If the content type is not specified, it is automatically determined during the content analysis. If the content type determination is not clear or the content analysis is switched off, the content type <code>application/octet-stream</code> is used.</p>
 <p>In the example we have chosen a text file (content-Type: <code>text/plain</code>).</p>
 <h3 id="ImportingDocumentsviaCoreAPI-Request">Request</h3>
-<p>To import and store a document (object) in the system, you send a POST request to the URL <code>/dms/objects</code> with a multipart body consisting of index data and, if applicable, a content file to be stored (<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a> endpoint). To construct such a request, use a <code>MultipartBody.Builder()</code>, which allows you to build the request body from several FORM parts as follows.</p>
+<p>To import and store a document (object) in the system, you send a POST request to the URL <code>/dms/objects</code> with a multipart body consisting of metadata and, if applicable, a content file to be stored (<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a> endpoint). To construct such a request, use a <code>MultipartBody.Builder()</code>, which allows you to build the request body from several FORM parts as follows.</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Building the Multipart Body with OkHttp3</b></div>
     <div>
@@ -101,7 +101,7 @@
     </div>
 </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">Importing and Storing Multiple Documents in Batch Mode</h2>
-<p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a>. <br>Instead of a single object, the <code>objects</code> list consists of several index data records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated index data record in the <code>contentStreams</code> list, which allows index data to be uniquely assigned to content.</p>
+<p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a>. <br>Instead of a single object, the <code>objects</code> list consists of several metadata records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated metadata record in the <code>contentStreams</code> list, which allows metadata to be uniquely assigned to content.</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>metaDataBatch.json</b></div>
     <div>
@@ -160,4 +160,4 @@
 </div>
 <p>The assembly of the request object is identical to the normal import.</p>
 <h3 id="ImportingDocumentsviaCoreAPI-Response.1">Response</h3>
-<p>If successful, the response object contains a multi-element <code>objects</code> list that contains the index data records of all documents (objects) imported in this batch import.</p>
+<p>If successful, the response object contains a multi-element <code>objects</code> list that contains the metadata records of all documents (objects) imported in this batch import.</p>
