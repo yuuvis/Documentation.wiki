@@ -11,4 +11,4 @@ The <b>"Update the tenant schema"</b> endpoint validates your schema first, befo
             </ul>
         </div>
 <hr>
-=> see also [Schema Definition](https://github.com/yuuvis/Documentation/wiki/Schema-definition)
+=> see also "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"
