@@ -47,7 +47,7 @@
                 <li>Get text rendition (specified version) (GET)<br>The "Get text rendition (specified version)" endpoint generates and returns a text rendition of the content version matching the versionNr parameter of the document (object) that matches the objectId parameter.</li>
             </ul>
         </div>
-&rarr; see also "<a href="https://github.com/yuuvis/Documentation/wiki/Renditions" target="_blank">XXXX</a>"
+&rarr; see also "<a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank">What are Rendition Requests?</a>"
 <hr>
 <h2 id="EndpointTag_Versioning">Versioning</h2>
         <div>
