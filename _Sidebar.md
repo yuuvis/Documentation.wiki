@@ -9,8 +9,8 @@
 
 ***
 **Endpoint overview ...**
-+ [Configuration/Settings ...](https://github.com/yuuvis/Documentation/wiki/Sign-Up)
-+ [Core Capabilities (CRUD) ...](https://github.com/yuuvis/Documentation/wiki/Quick-start)
++ [Configuration/Settings ...](https://github.com/yuuvis/Documentation/wiki/Configuration-and-Settings)
++ [Core Capabilities (CRUD) ...](https://github.com/yuuvis/Documentation/wiki/Core-Capabilities)
 
 ***
 **How to ...**
