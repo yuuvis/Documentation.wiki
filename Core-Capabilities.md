@@ -2,10 +2,10 @@
 <h1 id="SchemaDefinition-Endpoints">Endpoint Overview</h1>
         <div>
             <ul>
-                <li><a>"Schema" tag</a></li>
-                <li><a>"Objects" tag</a></li>
-                <li><a>"Renditions" tag</a></li>
-                <li><a>"Versioning" tag</a></li>
+                <li><a href='#EndpointTag_Schema'>"Schema" tag</a></li>
+                <li><a href='#EndpointTag_Objects'>"Objects" tag</a></li>
+                <li><a href='#EndpointTag_Renditions'>"Renditions" tag</a></li>
+                <li><a href='#EndpointTag_Versioning'>"Versioning" tag</a></li>
             </ul>
         </div>
 
