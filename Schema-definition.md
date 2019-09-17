@@ -90,8 +90,7 @@ System.out.println(validationResponseAsString);</pre>
             </div>
         </div>
         <h3 id="SchemaDefinition-UpdateSchema">Update your Schema</h3>
-        <p>To bring in your schema modifications update your tenant-specific schema using the <a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/post-admin-schema?" target="_blank">"Update the tenant schema"</a> endpoint. This endpoint validates your schema first, before it is updated.
-            <p>
+        <p>To bring in your schema modifications update your tenant-specific schema using the <a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/post-admin-schema?" target="_blank">"Update the tenant schema"</a> endpoint. This endpoint validates your new schema first, before it will completely overwrite the existing schema.<p>
                 <hr>
                 <h2 id="SchemaDefinition-Structure">Schema Structure</h2>
                 <div>
