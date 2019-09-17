@@ -11,3 +11,4 @@ The <b>"Update the tenant schema"</b> endpoint validates your schema first, befo
             </ul>
         </div>
 <hr>
+=> 
