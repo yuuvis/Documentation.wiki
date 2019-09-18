@@ -1,14 +1,7 @@
 <hr>
 <h1 id="SchemaDefinition-Endpoints">Endpoint Overview</h1>
-        <div>
-            <ul>
-                <li><a href='#EndpointTag_Schema'>"Schema" tag</a></li>
-                <li><a href='#EndpointTag_Objects'>"Objects" tag</a></li>
-                <li><a href='#EndpointTag_Renditions'>"Renditions" tag</a></li>
-                <li><a href='#EndpointTag_Versioning'>"Versioning" tag</a></li>
-            </ul>
-        </div>
-
+<p>[<a href='#EndpointTag_Schema'>Schema</a>] | [<a href='#EndpointTag_Objects'>Objects</a>] | [<a href='#EndpointTag_Renditions'>Renditions</a>] | [<a href='#EndpointTag_Versioning'>Versioning</a>]</p>
+&rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-dms-core" target="_blank">Try it out ...</a>"
 <h2 id="EndpointTag_Schema">Schema</h2>
 &rarr; see also "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br><br>
         <div>
