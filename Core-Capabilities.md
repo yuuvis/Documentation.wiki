@@ -13,15 +13,24 @@
         </div>
 <hr>
 <h2 id="EndpointTag_Objects">Objects</h2>
-        <div>
+<div>
             <ul>
-                <li>XXX (GET)</a><br>XXXX Description XXXX</li>
-                <li>XXX (GET)</a><br>XXXX Description XXXX</li>
-                <li>XXX (GET)</a><br>XXXX Description XXXX</li>
-                <li>XXX (GET)</a><br>XXXX Description XXXX</li>
-                <li>XXX (GET)</a><br>XXXX Description XXXX</li>
+                <li><b> Delete document by ID (DEL)</b><br>XXXX Description XXXX</li>
+                <li><b>Delete document by ID (specified version) (DEL) </b><br>XXXX Description XXXX</li>
+                <li><b>Get a list of history entries by ID (GET) </b><br>XXXX Description XXXX</li>
+                <li><b>Get document content by ID (GET) </b><br>XXXX Description XXXX</li>
+                <li><b>Get document content by ID (specified version) (GET) </b><br>XXXX Description XXXX</li>
+                <li><b>Get document metadata by ID (GET) </b><br>XXXX Description XXXX</li>
+                <li><b>Get document metadata by ID (specified version) (GET) </b><br>XXXX Description XXXX</li>
+                <li><b>Search documents by search query (POST) </b><br>XXXX Description XXXX</li>
+                <li><b>Store one or more documents (POST) </b><br>XXXX Description XXXX</li>
+                <li><b>Update document content by ID (POST) </b><br>XXXX Description XXXX</li>
+                <li><b>Update document metadata by ID (POST) </b><br>XXXX Description XXXX</li>
+                <li><b>Validate content digest by ID (GET) </b><br>XXXX Description XXXX</li>
+                <li><b>Validate content digest of specified version by ID (GET) </b><br>XXXX Description XXXX</li>
             </ul>
         </div>
+
 <hr>
 <h2 id="EndpointTag_Renditions">Renditions</h2>
 &rarr; see also "<a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank">What are Rendition Requests?</a>"<br><br>
