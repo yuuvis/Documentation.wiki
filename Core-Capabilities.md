@@ -12,7 +12,7 @@
             </ul>
         </div>
 <hr>
-<h2 id="EndpointTag_Objects">Objects</h2>
+<h2 id="EndpointTag_Objects">Objects <a href="https://github.com/yuuvis/Documentation/wiki/Core-Capabilities">&uarr;</a></h2>
 <div>
             <ul>
                 <li><b> Delete document by ID (DEL)</b><br>... deletes the document (object) that matches the given <i>objectId</i> parameter.<br>&rarr; <a href="https://yuuvis.io/how-to/delete" target="_blank">Read about Deleting Documents with the yuuvis<sup>®</sup> API</a>
