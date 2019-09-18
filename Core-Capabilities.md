@@ -15,10 +15,13 @@
 <h2 id="EndpointTag_Objects">Objects</h2>
 <div>
             <ul>
-                <li><b> Delete document by ID (DEL)</b><br>XXXX Description XXXX</li>
-                <li><b>Delete document by ID (specified version) (DEL) </b><br>XXXX Description XXXX</li>
-                <li><b>Get a list of history entries by ID (GET) </b><br>XXXX Description XXXX</li>
-                <li><b>Get document content by ID (GET) </b><br>XXXX Description XXXX</li>
+                <li><b> Delete document by ID (DEL)</b><br>... deletes the document (object) that matches the given <i>objectId</i> parameter.<br>&rarr; <a href="https://yuuvis.io/how-to/delete" target="_blank">Read about Deleting Documents with the yuuvis<sup>®</sup> API</a>
+</li>
+                <li><b>Delete document by ID (specified version) (DEL) </b><br>... deletes the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.<br>&rarr; <a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents" target="_blank">Read about Deleting Documents with the yuuvis<sup>®</sup> API</a></li>
+                <li><b>Get a list of history entries by ID (GET) </b><br>... retrieves information about the actions and modifications that have been carried out for the given document (object) - <i>objectId</i> parameter. Each action or modification is stored in a separate history entry.<br>
+&rarr; <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries" target="_blank">Read about Retrieving the History Entries of a Document with the yuuvis<sup>®</sup> API</a></li>
+                <li><b>Get document content by ID (GET) </b><br>... returns the original content file of the document (object) that matches the <i>objectId</i> parameter.<br>
+&rarr; <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents" target="_blank">Read about Retrieving Documents with the yuuvis<sup>®</sup> API</a></li>
                 <li><b>Get document content by ID (specified version) (GET) </b><br>XXXX Description XXXX</li>
                 <li><b>Get document metadata by ID (GET) </b><br>XXXX Description XXXX</li>
                 <li><b>Get document metadata by ID (specified version) (GET) </b><br>XXXX Description XXXX</li>
