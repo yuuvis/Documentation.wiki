@@ -3,7 +3,7 @@
 <p>[<a href='#EndpointTag_Schema'>Schema</a>] | [<a href='#EndpointTag_Objects'>Objects</a>] | [<a href='#EndpointTag_Renditions'>Renditions</a>] | [<a href='#EndpointTag_Versioning'>Versioning</a>] | 
 &rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-dms-core" target="_blank">Try it out ...</a>"</p>
 <h2 id="EndpointTag_Schema">Schema  <a href="https://github.com/yuuvis/Documentation/wiki/Core-Capabilities#endpoint-overview">&uarr;</a></h2>
-&rarr; see also "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br><br>
+&rarr; Read about "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br><br>
         <div>
             <ul>
                 <li><b>Retrieve your Schema (GET)</b><br>... returns the raw schema of the tenant (XML) belonging to you as the logged on user.</li>
