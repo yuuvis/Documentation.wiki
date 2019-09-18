@@ -32,8 +32,7 @@
 </div>
 <h2 class="auto-cursor-target" id="UpdatingDocumentsviaCoreAPI-UpdatingDocuments">Updating Documents</h2>
 <h3 id="UpdatingDocumentsviaCoreAPI-UpdateMetadata">Updating Metadata</h3>
-<p>To update the metadata of a stored document (object), you send a POST request to the URL <code>/dms/objects/{objectId}</code> 
-with the new metadata values in its body (<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdPost?' target="_blank">"POST update document metadata by ID"</a> endpoint.) Note that instead of using a multipart body, the new metadata is passed to the body as a string and designated as media type JSON.</p>
+<p>To update the metadata of a stored document (object), you send a POST request to the URL <code>/dms/objects/{objectId}</code> with the new metadata values in its body (<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdPost?' target="_blank">"POST update document metadata by ID"</a> endpoint.) Note that instead of using a multipart body, the new metadata is passed to the body as a string and designated as media type JSON.</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Updating Metadata</b></div>
     <div>
@@ -46,6 +45,9 @@ with the new metadata values in its body (<a href='https://yuuvis.io/docs/servic
     </div>
 </div>
 <p>The response returns the full, modified metadata with a new version number.</p>
+<p><b>Important</b><br>
+Most of the system properties cannot be updated or are updated automatically. If the new metadata contains these properties, their values must match the values of the current version. Hence you can retrieve the current metadata using the <b>"GET document metadata by ID"</b> endpoint first, to use the result. Edit some properties and post it again using this endpoint.</p>
+
 <h3 id="UpdatingDocumentsviaCoreAPI-UpdateContent">Updating Content</h3>
 <p>To update the content file of a stored document (object), you send a POST request to the URL <code>/dms/objects/{objectId}/contents/file</code> with the new content file in its body (<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsContentsFileByObjectIdPost?' target="_blank">"POST update document content by ID"</a> endpoint). Specify the file name of the content file via the <i>Content-Disposition</i> header.</p>
 <div style="border-width: 1px;">
