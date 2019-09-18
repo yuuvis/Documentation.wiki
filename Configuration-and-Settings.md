@@ -9,5 +9,5 @@ The <b>"Validate a schema"</b> endpoint validates a schema and returns a list of
 The <b>"Update the tenant schema"</b> endpoint validates your schema first, before it will completely overwrite the existing one. If the schema is not valid, no update takes place.</li>
             </ul>
         </div>
-&rarr; see also "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"
+&rarr; see also "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br>
 &rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-admin" target="_blank">Try it out ...</a>"<hr>
