@@ -4,7 +4,7 @@
 
 **Getting started ...**
 
-+ [Sign Up ...](https://github.com/yuuvis/Documentation/wiki/Sign-Up)
++ [Sign Up ...](https://yuuvis.io/)
 + [Quick Start ...](https://github.com/yuuvis/Documentation/wiki/Quick-start)
 
 ***
