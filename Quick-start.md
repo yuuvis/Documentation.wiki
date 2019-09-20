@@ -1,30 +1,14 @@
 <h1>yuuvis<sup>®</sup> API Intro Guide</h1>
-<!--<p>With yuuvis<sup>®</sup>, developers can realize customized content management solutions and services in a short time. Using yuuvis<sup>®</sup> API or yuuvis<sup>®</sup> RAD, the rapid application development platform,-->
-<!--companies can modernize document management systems, build email archives, automate business processes or create completely custom solutions. Interoperability, scalability, flexibility at its finest.</p>-->
-<p>Your blueprint to creating customized document management solutions quickly. </p>
+<p>Your blueprint to creating customized document management solutions quickly.</p>
 <h2>First things first...</h2>
 <ol>
-	<li style="padding-bottom:1%;">To get started with using the yuuvis API® you will need to add something to your instance, for this we will use the Postman App. If you don't have Postman already, you can download it here  <a href="https://www.getpostman.com/downloads/" target="_blank">https://www.getpostman.com/downloads/</a></li>
-	<li>Once you have downloaded the Postman App start by selecting the Get Request button below under Create New section. <strong>(see figure I)</strong><br/><image style="width:130vh; height:70vh; margin-top:1%; margin-bottom:2%;"src="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/New%20Get%20Start%20folder/pic1.png"/></li>
-    <li>We need to make a folder to hold your call inside of so feel free to fill in the request name, request description, and collection name; name it whatever you would like and save the collection. <strong>(see figure II)</strong><br/>
-       <image style="width:130vh; height:70vh; margin-top:1%; margin-bottom:2%;"src="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/New%20Get%20Start%20folder/fillINYourInfoPostman-1.png"/></li>
-	<li style="padding-bottom:1%;">Now we will be setting up a multipart POST request, used for transferring data of several types; this will send over your content body in a single request. To get started setting up your POST request, use the POST URL inside the input bar <strong>"https://api.yuuvis.io/dms/objects"</strong> and Setup your API key info under the <strong>authorization</strong> tab. <strong>(see figure III)</strong>
-    <ul>
-        </br>
-        <li>“Key” : “Ocp-Apim-Subscription-Key”</li>
-        <li>“Value” : “Your Personal API Key”</li>
-    </ul>
-	<image style="width:130vh; height:70vh; margin-top:1%; margin-bottom:2%;"src="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/New%20Get%20Start%20folder/page%20number%203%20for%20quick%20start%20guide-1.png"/></li>
-	<li>Next, we set up the <strong>headers</strong> interface of the yuuvis® API, which allows you to perform various actions on HTTP request and response headers. These actions include retrieving, setting, adding to, and removing. <strong>(see figure IV)</strong>
-    <ul>
-        </br>
-        <li>“Content-Type” : “type”</li>
-        <li>“Ocp-Apim-Subscription-Key” : “Your Personal API Key”</li>
-    </ul>
-	<image style="width:130vh; height:70vh; margin-top:1%; margin-bottom:2%;"src="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/New%20Get%20Start%20folder/AddingTheHeaders.png"/></li>
-	<li>Uploading a Document<br/>
-        To upload a document, first create two files: Xxx.json (e.g. metadata.json) and content file on you local machine. <br/>The file for the metadata MUST be a JSON file with the suffix ".json", but the other file can be ANY type of file. In the JSON file, enter the following JSON<br/><br/>
-		<div style="width:100vh; border-bottom-width: 1px;">
+	<li style="padding-bottom:1%;">To get started with using the yuuvis API® you will need to add something to your instance, for this we will use the Postman App. If you don't have Postman already, you can download it here <a href="https://www.getpostman.com/downloads/" target="_blank">https://www.getpostman.com/downloads/</a></li><br>
+	<li>Next head over to our GitHub page <a href="https://github.com/yuuvis/Postman">https://github.com/yuuvis/Postman</a>; Fork it and Clone it. Or you can simply download the Zip file.</li><br>
+<li>Next open Postman and select <i>File | Import</i> to import the repository into your Postman Collection <b>(1)</b>.<br>XXXXX figure 1 XXXXX</li><br>
+<li>To make things easier for yourself you should set-up some an Environment Variable for yourself. Select the Manage Environment <b>(2)</b> button on the top right and select Add on the bottom right; from there you can name your Managed Environment and add your variables and the values for each <b>(3)</b>.<br>XXXXX figure 2 XXXXX<br>XXXXX figure 3 XXXXX</li><br>
+<li>Now we will be setting up a multipart POST request, used for transferring data of several types; this will send over your content body and your metaData body in a single request. Select the Insert Object POST request. To upload a document, first create two files: metadata.json and content file on your local machine.<br>The JSON file MUST be named metadata.json, but the other file can be ANY type of file. In the JSON file, enter the following JSON  <b>(4)</b><br><br>
+<b>Figure 4</b>
+<div style="width:100vh; border-bottom-width: 1px;">
 <pre>
         {
             "objects": [
@@ -45,7 +29,37 @@
               }
             ]
         }        
-</pre></div> 
+</pre></div></li><br>
+<li>Setup your request body with your metadata.json file and your content file <b>(5)</b>.<br><br>
+<b>Figure 5</b>
+    <ul>
+        </br>
+        <li>"data" : "select your metadata.json file"</li>
+        <li>"cid_63apple" : "select your content file"</li>
+    </ul><br>
+cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams part of the metadata. This Content-ID appears again below in the multipart request body and represents the email content.<br><br>XXXXX figure 5 XXXXX
+<li>
+
+
+    <li>We need to make a folder to hold your call inside of so feel free to fill in the request name, request description, and collection name; name it whatever you would like and save the collection. <strong>(see figure II)</strong><br/>
+       <image style="width:130vh; height:70vh; margin-top:1%; margin-bottom:2%;"src="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/New%20Get%20Start%20folder/fillINYourInfoPostman-1.png"/></li>
+	<li style="padding-bottom:1%;">Now we will be setting up a multipart POST request, used for transferring data of several types; this will send over your content body in a single request. To get started setting up your POST request, use the POST URL inside the input bar <strong>"https://api.yuuvis.io/dms/objects"</strong> and Setup your API key info under the <strong>authorization</strong> tab. <strong>(see figure III)</strong>
+    <ul>
+        </br>
+        <li>“Key” : “Ocp-Apim-Subscription-Key”</li>
+        <li>“Value” : “Your Personal API Key”</li>
+    </ul>
+	<image style="width:130vh; height:70vh; margin-top:1%; margin-bottom:2%;"src="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/New%20Get%20Start%20folder/page%20number%203%20for%20quick%20start%20guide-1.png"/></li>
+	<li>Next, we set up the <strong>headers</strong> interface of the yuuvis® API, which allows you to perform various actions on HTTP request and response headers. These actions include retrieving, setting, adding to, and removing. <strong>(see figure IV)</strong>
+    <ul>
+        </br>
+        <li>“Content-Type” : “type”</li>
+        <li>“Ocp-Apim-Subscription-Key” : “Your Personal API Key”</li>
+    </ul>
+	<image style="width:130vh; height:70vh; margin-top:1%; margin-bottom:2%;"src="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/New%20Get%20Start%20folder/AddingTheHeaders.png"/></li>
+	<li>Uploading a Document<br/>
+        To upload a document, first create two files: Xxx.json (e.g. metadata.json) and content file on you local machine. <br/>The file for the metadata MUST be a JSON file with the suffix ".json", but the other file can be ANY type of file. In the JSON file, enter the following JSON<br/><br/>
+		
 <li style="padding-bottom:1%;">Setup your request <strong>body</strong> with your metadata.json file and your content file. <strong>(see figure V)</strong>
     <ul>
         </br>
