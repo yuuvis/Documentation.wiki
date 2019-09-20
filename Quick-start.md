@@ -103,10 +103,12 @@ cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams par
 <li>Now that you have sent your first multipart body POST request item to the yuuvis® API you cantry a GET on something you have posted 'Get document content by ID' endpoint trying it out. <b>(6)</b><br>XXXXX figure 6 XXXXX<br></li>
 <li>Use your "enaio:objectId" from the response data value see #8 to make the GET request for your content. This is the id value for the document that you added to your instance. <b>(7)</b><br><br>XXXXX figure 7 XXXXX<br></li>.
 <li>When you are ready, hit the send button and you will receive a 200 OK response status and as well, the content that you searched for. <b>(8)</b> Congrats!!!<br><br>XXXXX figure 8 XXXXX<br></li>
+</ol>
+<br>
 <p>Now that you've successfully created your first document object inside of yuuvis®, and tested it in the yuuvis<sup>®</sup> developer's portal, you should be ready to jump into testing the other available endpoints. Just like the above example, you'll find plenty of query information to help you along.</p>
 <h3>If you get stuck</h3>
 <p><strong>Online:</strong> Visit #tech-support at <a href="http://bit.ly/joinyuuvisonslack">http://bit.ly/joinyuuvisonslack</a></p>
-<p><strong>At the Hackathon:</strong> Come see one of our experts over at the yuuvis<sup>®</sup> Help Table</p>
+<p><b>At the Hackathon:</b> Come see one of our experts over at the yuuvis<sup>®</sup> Help Table</p>
 Good Luck!</br>
 - The yuuvis<sup>®</sup> Team -</p>
 </ol>
