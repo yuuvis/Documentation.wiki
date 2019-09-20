@@ -7,7 +7,7 @@
 <li>Next open Postman and select <i>File | Import</i> to import the repository into your Postman Collection <b>(1)</b>.<br><br><img src="https://user-images.githubusercontent.com/52103966/65336224-43434380-dbc6-11e9-9565-abc519207615.png" alt="figure 1"></li>
 <li>To make things easier for yourself you should set-up some an Environment Variable for yourself. Select the Manage Environment <b>(2)</b> button on the top right and select Add on the bottom right; from there you can name your Managed Environment and add your variables and the values for each <b>(3)</b>.<br><img src="https://user-images.githubusercontent.com/52103966/65337968-7e934180-dbc9-11e9-88f5-c47d0f73176d.png" alt="figure 2"><br><img src="https://user-images.githubusercontent.com/52103966/65338114-cd40db80-dbc9-11e9-8cd8-dd601ea738c3.png" alt="figure 3"></li><br>
 <li>Now we will be setting up a multipart POST request, used for transferring data of several types; this will send over your content body and your metaData body in a single request. Select the Insert Object POST request. To upload a document, first create two files: Xxx.json (e.g. metadata.json) and content file on you local machine. <br/>The file for the metadata MUST be a JSON file with the suffix ".json", but the other file can be ANY type of file. In the JSON file, enter the following JSON  <b>(4)</b><br><br>
-<b>Figure 4</b>
+<b>figure 4</b>
 <div style="width:100vh; border-bottom-width: 1px;">
 <pre>
         {
@@ -31,13 +31,12 @@
         }        
 </pre></div></li><br>
 <li>Setup your request body with your metadata.json file and your content file <b>(5)</b>.<br><br>
-<b>Figure 5</b>
     <ul>
         </br>
         <li>"data" : "select your metadata.json file"</li>
         <li>"cid_63apple" : "select your content file"</li>
     </ul><br>
-cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams part of the metadata. This Content-ID appears again below in the multipart request body and represents the email content.<br><br>XXXXX figure 5 XXXXX<br></li>
+cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams part of the metadata. This Content-ID appears again below in the multipart request body and represents the email content.<br><br><img src="https://user-images.githubusercontent.com/52103966/65338326-39234400-dbca-11e9-9ac5-c210e241ec92.png" alt="figure 5"><br></li>
 <li>Finally, click <b>SEND</b>. You should receive a 200 response and see a response JSON payload. Below is the <b>response data</b> which is in JSON format. It is directly related to the metaData file that you imported with each object.  The "enaio: objectId" is the ID that will be associated with the recently stored object and you can use it for future uses.<br><br> 
 <strong>Response data</strong>
 <div style="width:100vh; border-bottom-width: 1px;">
@@ -90,8 +89,8 @@ cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams par
                     "contentStreamId": "3D225275-9DB9-11E9-803D-1D9F613675A9",
                     "archivePath": "1/2019/07/10/",
                     "length": 734357,
-                    "mimeType": "image/png",
-                    "fileName": "Flowers.png",
+                    "mimeType": "image/jpg",
+                    "fileName": "tree.jpg",
                     "digest": "49887595AAB9A5CF001109D6DB4C3883D65B173E4BD1EE1CCB96550770BBFBA6",
                     "repositoryId": "s3miniowithpath"
                   }
