@@ -1,5 +1,5 @@
 <h1>yuuvis<sup>®</sup> API Intro Guide</h1>
-![Inga](https://user-images.githubusercontent.com/52103966/65327900-6285a500-dbb5-11e9-8d4c-7852c3d20bf8.png)
+****https://user-images.githubusercontent.com/52103966/65327900-6285a500-dbb5-11e9-8d4c-7852c3d20bf8.png****
 <p>Your blueprint to creating customized document management solutions quickly.</p>
 <h2>First things first...</h2>
 <ol>
