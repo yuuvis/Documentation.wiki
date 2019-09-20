@@ -1,10 +1,11 @@
 <h1>yuuvis<sup>®</sup> API Intro Guide</h1>
+![Inga](https://user-images.githubusercontent.com/52103966/65327900-6285a500-dbb5-11e9-8d4c-7852c3d20bf8.png)
 <p>Your blueprint to creating customized document management solutions quickly.</p>
 <h2>First things first...</h2>
 <ol>
 	<li style="padding-bottom:1%;">To get started with using the yuuvis API® you will need to add something to your instance, for this we will use the Postman App. If you don't have Postman already, you can download it here <a href="https://www.getpostman.com/downloads/" target="_blank">https://www.getpostman.com/downloads/</a></li><br>
 	<li>Next head over to our GitHub page <a href="https://github.com/yuuvis/Postman">https://github.com/yuuvis/Postman</a>; Fork it and Clone it. Or you can simply download the Zip file.</li><br>
-<li>Next open Postman and select <i>File | Import</i> to import the repository into your Postman Collection <b>(1)</b>.<br>![01_Postman_Import_NEU](https://user-images.githubusercontent.com/52103966/65327900-6285a500-dbb5-11e9-8d4c-7852c3d20bf8.png)</li><br>
+<li>Next open Postman and select <i>File | Import</i> to import the repository into your Postman Collection <b>(1)</b>.<br></li><br>
 <li>To make things easier for yourself you should set-up some an Environment Variable for yourself. Select the Manage Environment <b>(2)</b> button on the top right and select Add on the bottom right; from there you can name your Managed Environment and add your variables and the values for each <b>(3)</b>.<br>XXXXX figure 2 XXXXX<br>XXXXX figure 3 XXXXX</li><br>
 <li>Now we will be setting up a multipart POST request, used for transferring data of several types; this will send over your content body and your metaData body in a single request. Select the Insert Object POST request. To upload a document, first create two files: Xxx.json (e.g. metadata.json) and content file on you local machine. <br/>The file for the metadata MUST be a JSON file with the suffix ".json", but the other file can be ANY type of file. In the JSON file, enter the following JSON  <b>(4)</b><br><br>
 <b>Figure 4</b>
