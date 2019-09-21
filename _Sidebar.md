@@ -6,6 +6,7 @@
 
 + [Sign Up ...](https://yuuvis.io/)
 + [Quick Start ...](https://github.com/yuuvis/Documentation/wiki/Quick-start)
++ [If you get stuck](https://github.com/yuuvis/Documentation/wiki/got-stuck)
 
 ***
 **Endpoint overview ...**
