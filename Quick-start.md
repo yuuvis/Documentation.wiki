@@ -96,8 +96,9 @@ cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams par
 <li>Use your "enaio:objectId" from the response data value see #7 to make the GET request for your content. This is the id value for the document that you added to your instance. <b>(7)</b><br><br><img src="https://user-images.githubusercontent.com/52103966/65373035-16e7ff80-dc78-11e9-9955-093f4ab710f2.png" alt="figure 7"><br></li>.
 <li>When you are ready, hit the send button and you will receive a 200 OK response status as well as the response content you searched for. <b>(8)</b> Congrats!!!<br><br><img src="https://user-images.githubusercontent.com/52103966/65373071-9a095580-dc78-11e9-9a38-dd7d6fe105b6.png" alt="figure 8"><br></li>
 </ol>
+<br><br>
+<div><p>Now that you've successfully created your first document object inside of yuuvis®, and tested it in the yuuvis<sup>®</sup> developer's portal, you should be ready to jump into testing the other available endpoints. Just like the above example, you'll find plenty of query information to help you along.</p><div>
 <br>
-<p>Now that you've successfully created your first document object inside of yuuvis®, and tested it in the yuuvis<sup>®</sup> developer's portal, you should be ready to jump into testing the other available endpoints. Just like the above example, you'll find plenty of query information to help you along.</p>
 <h3>If you get stuck</h3>
 <p><strong>Online:</strong> Visit #tech-support at <a href="http://bit.ly/joinyuuvisonslack">http://bit.ly/joinyuuvisonslack</a></p>
 <p><b>At the Hackathon:</b> Come see one of our experts over at the yuuvis<sup>®</sup> Help Table</p>
