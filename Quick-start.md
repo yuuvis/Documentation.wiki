@@ -8,22 +8,27 @@
 <li>To make things easier for yourself you should set-up an Environment for yourself. Select the Manage Environments <b>(2)</b> button on the top right and select Add on the bottom right; from there you can name your Managed Environment and add your variables and the values for each <b>(3)</b>.<br><img src="https://user-images.githubusercontent.com/52103966/65337968-7e934180-dbc9-11e9-88f5-c47d0f73176d.png" alt="figure 2"><br><img src="https://user-images.githubusercontent.com/52103966/65338114-cd40db80-dbc9-11e9-8cd8-dd601ea738c3.png" alt="figure 3"></li><br>
 <li>Now we will be setting up a multipart POST request, used for transferring data of several types; this will send over your content body and your metadata body in a single request. Select the "Store one or more documents (POST)" - Post-Object - request. To upload a document, first create two files: Xxx.json (e.g. metadata.json) and content file on your local machine. <br/>The file for the metadata MUST be a JSON file with the suffix ".json", but the other file can be ANY type of file. In the JSON file, enter the following:<b></b><br><br>
 <div style="border-width: 1px;">
-    <div>
-        <pre>{
-    &quot;objects&quot;: [{
-        &quot;properties&quot;: {
-            &quot;enaio:objectTypeId&quot;: {
-                &quot;value&quot;: &quot;document&quot;
+    <div><pre>
+{ 
+   "objects":[ 
+      { 
+         "properties":{ 
+            "enaio:objectTypeId":{ 
+               "value":"document"
             },
-            &quot;Name&quot;: {
-                &quot;value&quot;: &quot;my document&quot;
+            "Name":{ 
+               "value":"my document"
             }
-        },
-        &quot;contentStreams&quot;: [{
-            &quot;cid&quot;: &quot;cid_63apple&quot;
-        }]
-    }]
-}</pre></div></li>
+         },
+         "contentStreams":[ 
+            { 
+               "cid":"cid_63apple"
+            }
+         ]
+      }
+   ]
+}
+</pre></div></li>
 <li>Setup your request body with your metadata.json file and your content file <b>(5)</b>.<br><br>
     <ul>
         </br>
