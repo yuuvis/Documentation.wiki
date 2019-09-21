@@ -24,11 +24,4 @@
         }]
     }]
 }</pre></div></li>
-<li>Setup your request body with your metadata.json file and your content file <b>(5)</b>.<br><br>
-    <ul>
-        </br>
-        <li>"data" : "select your metadata.json file"</li>
-        <li>"cid_63apple" : "select your content file"</li>
-    </ul><br>
-cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams part of the metadata. This Content-ID appears again below in the multipart request body and represents the content.<br><br><img src="https://user-images.githubusercontent.com/52103966/65338326-39234400-dbca-11e9-9ac5-c210e241ec92.png" alt="figure 5"><br></li>
 <ol>
