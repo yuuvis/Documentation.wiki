@@ -26,7 +26,7 @@
          ]
       }
    ]
-}</pre></div></li>
+}</pre></div></div></li>
 <li>Setup your request body with your metadata.json file and your content file <b>(5)</b>.<br><br>
     <ul>
         </br>
