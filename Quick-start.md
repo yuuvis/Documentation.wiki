@@ -99,9 +99,9 @@ cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams par
             ]
           }
 </pre></div></li>
-<li>Now that you have sent your first multipart body POST request item to the yuuvis® API you cantry a GET on something you have posted 'Get document content by ID' endpoint trying it out. <b>(6)</b><br>XXXXX figure 6 XXXXX<br></li>
-<li>Use your "enaio:objectId" from the response data value see #8 to make the GET request for your content. This is the id value for the document that you added to your instance. <b>(7)</b><br><br>XXXXX figure 7 XXXXX<br></li>.
-<li>When you are ready, hit the send button and you will receive a 200 OK response status and as well, the content that you searched for. <b>(8)</b> Congrats!!!<br><br>XXXXX figure 8 XXXXX<br></li>
+<li>Now that you have sent your first multipart body POST request item to the yuuvis® API you cantry a GET on something you have posted 'Get document content by ID' endpoint trying it out. <b>(6)</b><br><br><img src="https://user-images.githubusercontent.com/52103966/65373005-b658c280-dc77-11e9-9614-6a9df176a831.png" alt="figure 6"><br></li>
+<li>Use your "enaio:objectId" from the response data value see #8 to make the GET request for your content. This is the id value for the document that you added to your instance. <b>(7)</b><br><br><img src="XXX" alt="figure 7"><br></li>.
+<li>When you are ready, hit the send button and you will receive a 200 OK response status and as well, the content that you searched for. <b>(8)</b> Congrats!!!<br><br><img src="XXXX" alt="figure 8"><br></li>
 </ol>
 <br>
 <p>Now that you've successfully created your first document object inside of yuuvis®, and tested it in the yuuvis<sup>®</sup> developer's portal, you should be ready to jump into testing the other available endpoints. Just like the above example, you'll find plenty of query information to help you along.</p>
