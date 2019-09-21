@@ -92,5 +92,4 @@ cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams par
    ]
 }
 </pre></div></li>
-<li>Now that you have sent your first multipart body POST request item to the yuuvis® API you can try a GET on something you have posted 'Get document content by ID' endpoint trying it out. <b>(6)</b><br><br><img src="https://user-images.githubusercontent.com/52103966/65373005-b658c280-dc77-11e9-9614-6a9df176a831.png" alt="figure 6"><br></li>
 <ol>
