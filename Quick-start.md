@@ -104,4 +104,3 @@ cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams par
 <p><b>At the Hackathon:</b> Come see one of our experts over at the yuuvis<sup>®</sup> Help Table</p>
 Good Luck!</br>
 - The yuuvis<sup>®</sup> Team -</p>
-</ol>
