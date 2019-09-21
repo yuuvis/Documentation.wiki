@@ -35,7 +35,7 @@
         <li>"data" : "select your metadata.json file"</li>
         <li>"cid_63apple" : "select your content file"</li>
     </ul><br>
-cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams part of the metadata. This Content-ID appears again below in the multipart request body and represents the content.<br><br><img src="https://user-images.githubusercontent.com/52103966/65338326-39234400-dbca-11e9-9ac5-c210e241ec92.png" alt="figure 5"><br></li>
+cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams part of the metadata. This Content-ID appears again below in the multipart request body and represents the content.<br><br><img src="https://user-images.githubusercontent.com/52103966/65338326-39234400-dbca-11e9-9ac5-c210e241ec92.png" alt="figure 5"><br><br></li>
 <li>Finally, click <b>SEND</b>. You should receive a 200 response and see a response JSON payload similar to the following response data in JSON format. It is directly related to the metadata file that you imported with each object. The "enaio: objectId" is the ID that will be associated with the recently stored object and you can use it for future uses.<br><br> 
 <div style="width:100vh; border-bottom-width: 1px;">
 <pre>
