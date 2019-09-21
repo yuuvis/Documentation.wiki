@@ -93,5 +93,4 @@ cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams par
 }
 </pre></div></li>
 <li>Now that you have sent your first multipart body POST request item to the yuuvis® API you can try a GET on something you have posted 'Get document content by ID' endpoint trying it out. <b>(6)</b><br><br><img src="https://user-images.githubusercontent.com/52103966/65373005-b658c280-dc77-11e9-9614-6a9df176a831.png" alt="figure 6"><br></li>
-<li>Use your "enaio:objectId" from the response data value see #7 to make the GET request for your content. This is the id value for the document that you added to your instance. <b>(7)</b><br><br><img src="https://user-images.githubusercontent.com/52103966/65373035-16e7ff80-dc78-11e9-9955-093f4ab710f2.png" alt="figure 7"><br></li>
 <ol>
