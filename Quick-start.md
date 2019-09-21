@@ -97,7 +97,7 @@ cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams par
 <li>When you are ready, hit the send button and you will receive a 200 OK response status as well as the response content you searched for. <b>(8)</b> Congrats!!!<br><br><img src="https://user-images.githubusercontent.com/52103966/65373071-9a095580-dc78-11e9-9a38-dd7d6fe105b6.png" alt="figure 8"><br></li>
 </ol>
 <br><br>
-<div><p>Now that you've successfully created your first document object inside of yuuvis®, and tested it in the yuuvis<sup>®</sup> developer's portal, you should be ready to jump into testing the other available endpoints. Just like the above example, you'll find plenty of query information to help you along.</p><div>
+<p>Now that you've successfully created your first document object inside of yuuvis®, and tested it in the yuuvis<sup>®</sup> developer's portal, you should be ready to jump into testing the other available endpoints. Just like the above example, you'll find plenty of query information to help you along.</p>
 <br>
 <h3>If you get stuck</h3>
 <p><strong>Online:</strong> Visit #tech-support at <a href="http://bit.ly/joinyuuvisonslack">http://bit.ly/joinyuuvisonslack</a></p>
