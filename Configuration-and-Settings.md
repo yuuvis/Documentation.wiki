@@ -1,7 +1,7 @@
 <h1 id="SchemaDefinition-Endpoints">Endpoint Overview</h1>
 <table>
             <tr>
-              <th>method | endpoint</th>
+              <th>endpoint</th>
               <th>description</th>
             </tr>
             <tr>
