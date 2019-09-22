@@ -6,10 +6,6 @@
 &rarr; Read about "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br><br>
 <table>
             <tr>
-              <th>endpoint</th>
-              <th>description</th>
-            </tr>
-            <tr>
               <td>GET | Retrieve your Schema</td>
               <td>... returns the raw schema of the tenant (XML) belonging to you as the logged on user</td>
             </tr>
