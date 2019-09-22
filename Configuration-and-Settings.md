@@ -14,7 +14,7 @@
             </tr>
             <tr>
               <td>POST | Update your Schema</td>
-              <td>... validates your schema first, before it will completely overwrite the existing one. If the schema is not valid, no update takes place</td>
+              <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place</td>
             </tr>
 </table>
 &rarr; Read about "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br>
