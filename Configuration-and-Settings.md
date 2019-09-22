@@ -31,5 +31,23 @@
               <td>validates your schema first, before it will completely overwrite the existing one. If the schema is not valid, no update takes place</td>
             </tr>
 </table>
+<table>
+            <tr>
+              <th>endpoint (methode)</th>
+              <th>description</th>
+            </tr>
+            <tr>
+              <td>Retrieve your Schema (GET)</td>
+              <td>... returns the raw schema of the tenant (XML) belonging to you as the logged on user</td>
+            </tr>
+            <tr>
+              <td>Validate your Schema (POST)</td>
+              <td>... validates a schema and returns a list of validation error messages, if any</td>
+            </tr>
+            <tr>
+              <td>Update your Schema (POST)</td>
+              <td>validates your schema first, before it will completely overwrite the existing one. If the schema is not valid, no update takes place</td>
+            </tr>
+</table>
 &rarr; Read about "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br>
 &rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-admin" target="_blank">Try it out ...</a>"<hr>
