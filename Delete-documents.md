@@ -2,7 +2,7 @@
 <p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdDelete?' target="_blank">yuuvis API, DELETE operation</a>)</p>
 <p>This "How to" describes how to delete documents using yuuvis<sup>®</sup> API. This action requires basic knowledge of <a href="https://yuuvis.io/how-to/import">import and store documents</a> using the yuuvis<sup>®</sup> API.</p>
     <div>
-      <b><p id="DeletingDocumentsviaCoreAPI-Requirements">Getting Ready</p></b>
+      <p id="DeletingDocumentsviaCoreAPI-Requirements"><b>Getting Ready</b></p>
       <ul>
         <li>Do you have your <a href="https://yuuvis.io/how-to/buildtool" target="_blank">Build tool</a>?</li>
         <li>Have you configured your client for <a href="https://yuuvis.io/how-to/requests" target="_blank">HTTP requests</a>?</li>
@@ -12,20 +12,19 @@
     </ul>
    </div>
    <div> 
-<b><p id="DeletingDocumentsviaCoreAPI-TableofContents">Table of Contents</p></b>
+    <p id="DeletingDocumentsviaCoreAPI-TableofContents"><b>Table of Contents</b></p>
       <div>
          <ul>
             <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaDocument'>Deleting a Document</a></li>
             <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument'>Deleting a Version of a Document</a></li>
             <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument'>Deleting a Link Document</a></li>
-            <li><a href='#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments'>Deleting Compound Documents</a></li>
+            <!-- <li><a href='#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments'>Deleting Compound Documents</a></li>-->
          </ul>
       </div>
-   <div>
-
+    </div>
 <hr>
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteaDocument">Deleting a Document</h2>
-<p>To delete a document from the system, you send a DELETE request to the URL <code>/dms/objects/{objectId}</code> using the corresponding <i>objectId</i> (<a href= "https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdDelete?", target="_blank">"Delete document by ID"</a> endpoint). <br> Your request will delete the metadata record and, if present, the content file itself.</p>
+<p>To delete a document from the system, you send a DELETE request to the URL <code>/dms/objects/{objectId}</code> using the corresponding <i>objectId</i> (<a href= "https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdDelete?" target="_blank">"Delete document by ID"</a> endpoint). <br> Your request will delete the metadata record and, if present, the content file itself.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Deleting a Document</b></div>
    <div>
@@ -52,6 +51,4 @@ Response deleteVersionResponse = client.newCall(deleteVersionRequest).execute();
 <p>Stored documents (objects) usually consist of the content file and the metadata record. During the import you can also create so called link document: the <code>contentStreams</code> object refers to existing content in the system. Thus it just refers to an already stored content file but has its own metadata record.</p> 
 <p>Note that if you delete such a link document (object) the corresponding content file is deleted in the entire system and is also no longer available for the originally imported document.</p>
 <!-- <h2 id="DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments">Deleting Compound Documents</h2>
-<p>For deleting compound documents please refer to <a href="https://yuuvis.io/how-to/import/compound">"Compound Documents ..."</a></span>. It describes what compound documents are and what to consider when deleting compound documents.</p> -->
-<div>
-<div>
+<p>For deleting compound documents please refer to <a href="https://yuuvis.io/how-to/import/compound">"Compound Documents ..."</a>. It describes what compound documents are and what to consider when deleting compound documents.</p> -->
