@@ -3,7 +3,7 @@
 <p>This "How to" describes how to retrieve information on actions which have taken place around a document (object). Each action will be provided as single history entry for a stored document (object). In addition, the "How to" briefly describes which history entries are generated for a document (object) in general and what the structure looks like.</p>
 <p>You can use the history of a stored document (object) to trace what actions happened from the creation of the document in the system, meaning the import, to the disappearance of the document from the system, the deletion. This also includes actions such as updating or retrieving the document (object).</p>
 <div>
-    <b><p id="RetrievingtheHistoryEntriesofaDocument-Requirements">Getting Ready</p></b>
+    <p id="RetrievingtheHistoryEntriesofaDocument-Requirements"><b>Getting Ready</b></p>
 	<ul>
         <li>Do you have your <a href="https://yuuvis.io/how-to/buildtool" target="_blank">Build tool</a>?</li>
         <li>Have you configured your client for <a href="https://yuuvis.io/how-to/requests" target="_blank">HTTP requests</a>?</li>
@@ -13,7 +13,7 @@
     </ul>
 </div>
 <div>
-<b><p id="RetrievingtheHistoryEntriesofaDocument-TableofContents">Table of Contents</p></b>
+<p id="RetrievingtheHistoryEntriesofaDocument-TableofContents"><b>Table of Contents</b></p>
     <div>
         <ul>
             <li><a href='#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry'>Structure of a History Entry</a></li>
@@ -21,7 +21,6 @@
             <li><a href='#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?'>History Entry Types</a></li>
         </ul>
     </div>
-    </p>
 </div>
 <h2 id="RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry">Structure of a History Entry</h2>
 <div style="border-width: 1px;">
@@ -121,6 +120,3 @@ System.out.println(response.body().string());</pre>
     <li>MARKED_FOR_DELETION</li>
 </ul>
 <p>If a deletion action is triggered, the document to be deleted is first marked as deleted so that it can no longer be found. Only then are metadata and content file actually deleted, and a corresponding entry is made in the history of the document.</p>
-
-<div>
-    <div>
