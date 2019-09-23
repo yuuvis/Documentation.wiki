@@ -2,7 +2,7 @@
 <p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-file?' target="_blank">yuuvis API, GET document content by ID</a>)</p>
 <p>This "How to" describes various ways to retrieve documents (objects) using the yuuvis<sup>®</sup> API. Note that to be able to access documents (objects), they must already be imported and stored in the system (<a href="https://yuuvis.io/how-to/import" target="_blank">Import and Store Documents (Objects)...</a>).</p>
 <div>
-    <b><p id="DeletingDocumentsviaCoreAPI-Requirements">Getting Ready</p></b>
+    <p id="DeletingDocumentsviaCoreAPI-Requirements"><b>Getting Ready</b></p>
     <ul>
         <li>Do you have your <a href="https://yuuvis.io/how-to/buildtool" target="_blank">Build tool</a>?</li>
         <li>Have you configured your client for <a href="https://yuuvis.io/how-to/requests" target="_blank">HTTP requests</a>?</li>
@@ -11,7 +11,7 @@
 		<li>Check out our <a class="external-link" href="https://github.com/yuuvis" rel="nofollow" target="_blank">Git repository</a>.</li>
     </ul>
 </div>
-<b><p id="RetrievingDocumentsviaCoreAPI-TableofContents">Table of Contents</p></b>
+<p id="RetrievingDocumentsviaCoreAPI-TableofContents"><b>Table of Contents</b></p>
 <div>
     <ul>
             <li><a href='#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID'>Retrieving Documents via Object ID</a></li>
