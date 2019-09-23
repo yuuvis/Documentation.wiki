@@ -1,28 +1,30 @@
-**[Home](https://github.com/yuuvis/Documentation/wiki)**
-
-***
-
-**Getting started ...**
-
-+ [Sign Up ...](https://yuuvis.io/)
-+ [Quick Start ...](https://github.com/yuuvis/Documentation/wiki/Quick-start)
-+ [If you get stuck ...](https://github.com/yuuvis/Documentation/wiki/got-stuck)
-
-***
-**Endpoint overview ...**
-+ [Configuration/Settings ...](https://github.com/yuuvis/Documentation/wiki/Configuration-and-Settings)
-+ [Core Capabilities (CRUD) ...](https://github.com/yuuvis/Documentation/wiki/Core-Capabilities)
-
-***
-**How to ...**
-+ [Import/Store ...](https://github.com/yuuvis/Documentation/wiki/Import-and-store) <br>
-+ [Retrieve ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-documents) <br>
-    + [Query Language ...](https://github.com/yuuvis/Documentation/wiki/Query-language)<br>
-+ [Retrieve the History Entries ...](https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries) <br>
-+ [Update ...](https://github.com/yuuvis/Documentation/wiki/Update-documents) <br>
-+ [Delete ...](https://github.com/yuuvis/Documentation/wiki/Delete-documents) <br>
-+ [Rendition Requests ...](https://github.com/yuuvis/Documentation/wiki/Rendition-requests)<br>
-+ [Schema Definition ...](https://github.com/yuuvis/Documentation/wiki/Schema-definition)<br>
-***
-
-**[Glossary](https://github.com/yuuvis/Documentation/wiki/Glossary)**
+<p><a href="./">Home</a></p>
+<hr/>
+<p><b>Getting started ...</b></p>
+<ul>
+    <li> <a href="https://yuuvis.io/">Sign Up ...</a></li>
+    <li> <a href="./Quick-start">Quick Start ...</a></li>
+    <li> <a href="./got-stuck">If you get stuck ...</a></li>
+</ul>
+<hr/>
+<p><b>Endpoint overview ...</b></p>
+<ul>
+    <li> <a href="./Configuration-and-Settings">Configuration/Settings ...</a></li>
+    <li> <a href="./Core-Capabilities">Core Capabilities (CRUD) ...</a></li>
+</ul>
+<hr/>
+<p><b>How to ...</b></p>
+<ul>
+    <li> <a href="./Import-and-store">Import/Store ...</a></li>
+    <li> <a href="./Retrieve-documents">Retrieve ...</a></li>
+    <ul>
+        <li> <a href="./Query-language">Query Language ...</a></li>
+    </ul>
+    <li> <a href="./Retrieve-history-entries">Retrieve the History Entries ...</a></li>
+    <li> <a href="./Update-documents">Update ...</a></li>
+    <li> <a href="./Delete-documents">Delete ...</a></li>
+    <li> <a href="./Rendition-requests">Rendition Requests ...</a></li>
+    <li> <a href="./Schema-definition">Schema Definition ...</a></li>
+</ul>
+<hr/>
+<p><a href="./Glossary">Glossary</a></p>
