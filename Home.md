@@ -3,8 +3,8 @@
 <h2>Endpoint overview ....</h2>
 <p>The following information provides the foundation for you to work with the yuuvis<sup>®</sup> API.</p>
 <ol>
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Configuration-and-Settings" target="_blank">Configuration and Settings</a> endpoints</li>
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Core-Capabilities" target="_blank">Core Capabilities (CRUD)</a> endpoints</li>
+   <li><a href="/Configuration-and-Settings" target="_blank">Configuration and Settings</a> endpoints</li>
+   <li><a href="/Core-Capabilities" target="_blank">Core Capabilities (CRUD)</a> endpoints</li>
 </ol>
 <h2>How to ...</h2>
 <p>The following descriptions provide an introduction to the yuuvis<sup>®</sup> API. Learn how to upload documents (objects) into your centralized storage, retrieve and manage them. If you are new to content services and document management systems, please go through them in the order in which they are listed below. This order represents a logical progression in the knowledge of the product.</p>
