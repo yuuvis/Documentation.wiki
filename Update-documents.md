@@ -4,7 +4,7 @@
 <p>This "How to" describes how to update documents (objects) in your schema using yuuvis<sup>®</sup> API operations.</p>
 <div>
     <div>
-        <b><p>Getting Ready</p></b>
+        <p><b>Getting Ready</b></p>
         <ul>
         <li>Do you have your <a href="https://yuuvis.io/how-to/buildtool" target="_blank">Build tool</a>?</li>
         <li>Have you configured your client for <a href="https://yuuvis.io/how-to/requests" target="_blank">HTTP requests</a>?</li>
@@ -12,7 +12,7 @@
 		<li>Check out our <a class="external-link" href="https://github.com/yuuvis" rel="nofollow" target="_blank">Git repository</a>.</li>
     </ul>
     </div>
-    <b><p id="UpdatingDocumentsviaCoreAPI-TableofContents">Table of Contents</p></b>
+    <p id="UpdatingDocumentsviaCoreAPI-TableofContents"><b>Table of Contents</b></p>
     <div>
         <ul>
             <li><a href='#UpdatingDocumentsviaCoreAPI-UpdatingDocuments'>Updating Documents</a>
@@ -86,5 +86,3 @@ Most of the system properties cannot be updated or are updated automatically. If
         .get().build();</pre>
     </div>
 </div>
-<div>
-<div>
