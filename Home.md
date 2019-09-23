@@ -12,42 +12,42 @@
 <ol>
    <!-- 
    <li><a href="https://yuuvis.io/how-to/login" target="_blank">Login to the yuuvis<sup>®</sup> API</a></li>-->
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Import-and-store" target="_blank"><b>Import and Store Documents ...</b></a> 
-      (<a href="https://github.com/yuuvis/Documentation/wiki/Import-and-store#ImportingDocumentsviaCoreAPI-ImportaSingleDocument" target="_blank">single</a> / <a href="https://github.com/yuuvis/Documentation/wiki/Import-and-store#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode" target="_blank">multiple</a>)
+   <li><a href="./Import-and-store" target="_blank"><b>Import and Store Documents ...</b></a> 
+      (<a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportaSingleDocument" target="_blank">single</a> / <a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode" target="_blank">multiple</a>)
    </li>
    <!--
    <ul>
-      <li><a href="https://github.com/yuuvis/Documentation/wiki/Compound-documents" target="_blank">Compound Documents ...</a></li>
+      <li><a href="./Compound-documents" target="_blank">Compound Documents ...</a></li>
    </ul>
    -->
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents" target="_blank"><b>Retrieve Documents ...</b></a> 
-      (<a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID" target="_blank">via ObjectID</a> / <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint" target="_blank">search endpoint</a> using <a href="https://github.com/yuuvis/Documentation/wiki/Query-language" target="_blank">query language</a>)
+   <li><a href="./Retrieve-documents" target="_blank"><b>Retrieve Documents ...</b></a> 
+      (<a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID" target="_blank">via ObjectID</a> / <a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint" target="_blank">search endpoint</a> using <a href="./Query-language" target="_blank">query language</a>)
    </li>
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries" target="_blank"><b>Retrieve the History Entries of a Document ...</b></a> 
-      (<a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry" target="_blank">structure</a> / 
-      <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument" target="_blank">retrieving entries</a> / 
-      <a href="https://github.com/yuuvis/Documentation/wiki/Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?" target="_blank">entry types</a>)
+   <li><a href="./Retrieve-history-entries" target="_blank"><b>Retrieve the History Entries of a Document ...</b></a> 
+      (<a href="./Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry" target="_blank">structure</a> / 
+      <a href="./Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument" target="_blank">retrieving entries</a> / 
+      <a href="./Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?" target="_blank">entry types</a>)
    </li>
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Update-documents" target="_blank"><b>Update Documents ...</b></a> 
-      (<a href="https://github.com/yuuvis/Documentation/wiki/Update-documents#UpdatingDocumentsviaCoreAPI-UpdateMetadata" target="_blank">metadata</a> / 
-      <a href="https://github.com/yuuvis/Documentation/wiki/Update-documents#UpdatingDocumentsviaCoreAPI-UpdateContent" target="_blank">content</a> / 
-      <a href="https://github.com/yuuvis/Documentation/wiki/Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">versioning</a>)
+   <li><a href="./Update-documents" target="_blank"><b>Update Documents ...</b></a> 
+      (<a href="./Update-documents#UpdatingDocumentsviaCoreAPI-UpdateMetadata" target="_blank">metadata</a> / 
+      <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-UpdateContent" target="_blank">content</a> / 
+      <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">versioning</a>)
    </li>
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents" target="_blank"><b>Delete Documents ...</b></a> 
-      (<a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaDocument" target="_blank">document</a> / 
-      <a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument" target="_blank">version</a> / 
-      <a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument" target="_blank">link document</a> / 
-      <a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments" target="_blank">compound document</a>)
+   <li><a href="./Delete-documents" target="_blank"><b>Delete Documents ...</b></a> 
+      (<a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaDocument" target="_blank">document</a> / 
+      <a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument" target="_blank">version</a> / 
+      <a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument" target="_blank">link document</a> / 
+      <a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments" target="_blank">compound document</a>)
    </li> 	
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank"><b>Rendition Requests ...</b></a>
-   (<a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests#FileTypes" target="_blank">file types</a> / <a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests#title-heading" target="_blank">extraction service</a>)</li>
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank"><b>Schema Definition ...</b></a> 
-   (<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition#SchemaDefinition-Endpoints" target="_blank">retrieve, validate and update endpoints</a> /
-         <a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition#SchemaDefinition-Structure" target="_blank">structure</a>)
+   <li><a href="./Rendition-requests" target="_blank"><b>Rendition Requests ...</b></a>
+   (<a href="./Rendition-requests#FileTypes" target="_blank">file types</a> / <a href="./Rendition-requests#title-heading" target="_blank">extraction service</a>)</li>
+   <li><a href="./Schema-definition" target="_blank"><b>Schema Definition ...</b></a> 
+   (<a href="./Schema-definition#SchemaDefinition-Endpoints" target="_blank">retrieve, validate and update endpoints</a> /
+         <a href="./Schema-definition#SchemaDefinition-Structure" target="_blank">structure</a>)
    </li>      
-   <!-- <li><a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank">What are Rendition Requests?</a></li> -->
-   <!-- <li><a href="https://github.com/yuuvis/Documentation/wiki/Query-language" target="_blank">CMIS-Based Query Language ...</a></li> -->
-   <li><a href="https://github.com/yuuvis/Documentation/wiki/Glossary" target="_blank"><b>Glossary ...</b></a></li>
+   <!-- <li><a href="./Rendition-requests" target="_blank">What are Rendition Requests?</a></li> -->
+   <!-- <li><a href="./Query-language" target="_blank">CMIS-Based Query Language ...</a></li> -->
+   <li><a href="./Glossary" target="_blank"><b>Glossary ...</b></a></li>
 </ol>
 <!-- <h2>Getting ready ....</h2> -->
 <!-- <p>Just getting started with our yuuvis<sup>®</sup> API, or considering trying it for the first time? We've put together a list of requirements to help you get ready. </br>Dive right in and get started on your own.</p> -->
