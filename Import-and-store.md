@@ -3,7 +3,7 @@
 <p>This "How to" describes how to import and store documents (objects) using the yuuvis<sup>®</sup> API.
 </p>
 <div>
-    <b><p id="DeletingDocumentsviaCoreAPI-Requirements">Getting Ready</p></b>
+    <p id="DeletingDocumentsviaCoreAPI-Requirements"><b>Getting Ready</b></p>
     <ul>
         <li>Do you have your <a href="https://yuuvis.io/how-to/buildtool" target="_blank">Build tool</a>?</li>
         <li>Have you configured your client for <a href="https://yuuvis.io/how-to/requests" target="_blank">HTTP requests</a>?</li>
@@ -12,9 +12,8 @@
 		<li>Check out our <a class="external-link" href="https://github.com/yuuvis" rel="nofollow" target="_blank">Git repository</a>.</li>
     </ul>
 </div>
-
 <div>
-    <b><p id="ImportingDocumentsviaCoreAPI-TableofContents">Table of Contents</p></b>
+    <p id="ImportingDocumentsviaCoreAPI-TableofContents"><b>Table of Contents</b></p>
         <div>
             <ul>
                     <li>
@@ -33,6 +32,7 @@
                 </li>
             </ul>
         </div>
+</div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document</h2>
 <p>To import and store a document (object), you must have at least the metadata ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is mandatory, optional or not allowed).</p>
 <p>Format for the metadata file:</p>
