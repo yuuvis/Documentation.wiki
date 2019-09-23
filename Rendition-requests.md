@@ -5,16 +5,16 @@
 <ul>
 <li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-pdf" target="_blank">Get PDF rendition</a>" endpoint (GET …/pdf) | 
     "<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-pdf-version" target="_blank">Get PDF rendition (specified version)</a>" endpoint (GET …/versions/…/pdf)
-<p>This request returns a PDF rendition of the content of the object that matches the object ID you specified in the request.</br>
+<p>This request returns a PDF rendition of the content of the object that matches the object ID you specified in the request.<br/>
     <b>Note:</b> The returned PDF document cannot be displayed within the Azure portal. Please use another tool, such as Postman, to download the PDF rendition file.</p></li>
 <li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-slide" target="_blank">Get image rendition</a>" endpoint (GET …/slide) | 
-    <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-slide-version" target="_blank">Get image rendition (specified version)</a>" endpoint (GET …/versions/…/slide)</p>
+    <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-slide-version" target="_blank">Get image rendition (specified version)</a>" endpoint (GET …/versions/…/slide)
 <p>This request returns a PNG rendition of the first page of the content of the object that matches the object ID you specified in the request. This PNG file is a small preview of the document. Its maximum dimensions are 256x256.</p></li>
 <li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-text" target="_blank">Get text rendition</a>" endpoint (GET …/text) | 
     "<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-text-version" target="_blank">Get text rendition (specified version)</a>" endpoint (GET …/versions/…/text)
 <p>This request returns a text rendition of the content of the object that matches the object ID you specified in the request.</p></li>
 <li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/5d3c6b823195864ed1a2d56e?" target="_blank">Get extraction rendition</a>" endpoint (GET …/extract)
-<p>This request extracts and returns all metadata from the document (object) that matches the object Id you specified in the request.</li>
+<p>This request extracts and returns all metadata from the document (object) that matches the object Id you specified in the request.</p></li>
 </ul>
 <!--<p><b>(GET …/info)</b></p>
 <p>This request returns a JSON structure containing information about the rendition of the object that matches the object ID you specified in the request. This information includes the rendition’s creation date and time, page count and status, as well as the native file’s mime type.</p>
@@ -59,6 +59,8 @@
             - '^(text/html)'
             rtf:
             - '^(application/rtf)$'</pre>
+      </div>
+</div>
 
 <!--<h2>Which native formats can be rendered?</h2>
     <p>The rendition service can convert many different file formats, such as MS Office formats, Outlook e-mails, various image formats, etc.</p>
@@ -327,7 +329,7 @@
             <tr>
                 <td>
                     <p>Portable Document Format</p>
-                    <p>If multiple PDF files are maintained in one archive file, then permission to copy </br>content must be set for all PDF files in the PDF security settings.</p>
+                    <p>If multiple PDF files are maintained in one archive file, then permission to copy <br/>content must be set for all PDF files in the PDF security settings.</p>
                 </td>
                 <td>
                     <p>pdf</p>
@@ -643,18 +645,14 @@
 <h2 id="title-heading">Extraction service</h2>
 <p>The extraction service can read out XMP, EXIF and other data from media and Office files. This data is then mapped to
     OS tags. and standardized.</p>
-
 <h3 id="Extractionservice-MappingvonEXIF/XMPMetadatenaufgemeinsameOSTags">Mapping of EXIF and XMP metadata to OS tags
 </h3>
-
 <ul>
     <li><a href="#Extractionservice-Media-undOffice-Dateien">Media and Office Files</a></li>
     <li><a href="#Extractionservice-Emails">E-Mails</a></li>
     <li><a href="#Extractionservice-ErläuterungderE-MailAdressformate">Description of E-mail Address Formats</a></li>
     <li><a href="#Extractionservice-KonfigurationderMapping-Liste">Configuring the Mapping List</a></li>
 </ul>
-
-<p> </p>
 <p>The extraction service offers the following mappings of EXIF and XMP metadata to standard OS tags:</p>
 <h4 id="Extractionservice-Media-undOffice-Dateien">Media and Office Files</h4>
 <div>
@@ -668,19 +666,19 @@
         <tbody>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Title(Typangabe[String]):">Mapping to OS:Title </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Title(Typangabe[String]):">Mapping to OS:Title <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Subject(Typangabe[String]):">Mapping to OS:Subject </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Subject(Typangabe[String]):">Mapping to OS:Subject <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Keywords(Typangabe[Sequence]):">Mapping to OS:Keywords </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Keywords(Typangabe[Sequence]):">Mapping to OS:Keywords <br/>(type
                         [sequence]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Comments(Typangabe[Sequence]):">Mapping to OS:Comments </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Comments(Typangabe[Sequence]):">Mapping to OS:Comments <br/>(type
                         [sequence]):</p>
                 </th>
             </tr>
@@ -755,15 +753,15 @@
                         OS:LastModifiedBy <br>(type [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:CreateDate(Typangabe[Date]):">Mapping to OS:CreateDate </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:CreateDate(Typangabe[Date]):">Mapping to OS:CreateDate <br/>(type
                         [date]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:ModifyDate(Typangabe[Date]):">Mapping to OS:ModifyDate </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:ModifyDate(Typangabe[Date]):">Mapping to OS:ModifyDate <br/>(type
                         [date]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:PageCount(Typangabe[Integer]):">Mapping to OS:PageCount</br>
+                    <p id="Extractionservice-AbbildungaufOS:PageCount(Typangabe[Integer]):">Mapping to OS:PageCount<br/>
                         (type [integer]):</p>
                 </th>
             </tr>
@@ -823,19 +821,19 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:ImageWidth(Typangabe[Integer]):">Mapping to OS:ImageWidth</br>
+                    <p id="Extractionservice-AbbildungaufOS:ImageWidth(Typangabe[Integer]):">Mapping to OS:ImageWidth<br/>
                         (type [integer]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:ImageHeight(Typangabe[Integer]):">Mapping to OS:ImageHeight</br>
+                    <p id="Extractionservice-AbbildungaufOS:ImageHeight(Typangabe[Integer]):">Mapping to OS:ImageHeight<br/>
                         (type [integer]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Author(Typangabe[String]):">Mapping to OS:Author </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Author(Typangabe[String]):">Mapping to OS:Author <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:CodePage(Typangabe[String]):">Mapping to OS:CodePage </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:CodePage(Typangabe[String]):">Mapping to OS:CodePage <br/>(type
                         [string]):</p>
                 </th>
             </tr>
@@ -919,19 +917,19 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Creator(Typangabe[String]):">Mapping to OS:Creator </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Creator(Typangabe[String]):">Mapping to OS:Creator <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Description(Typangabe[String]):">Mapping to OS:Description</br>
+                    <p id="Extractionservice-AbbildungaufOS:Description(Typangabe[String]):">Mapping to OS:Description<br/>
                         (type [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:FileSize(Typangabe[Integer]):">Mapping to OS:FileSize </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:FileSize(Typangabe[Integer]):">Mapping to OS:FileSize <br/>(type
                         [integer]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:FileType(Typangabe[String]):">Mapping to OS:FileType </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:FileType(Typangabe[String]):">Mapping to OS:FileType <br/>(type
                         [string]):</p>
                 </th>
             </tr>
@@ -978,20 +976,20 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:MimeType(Typangabe[String]):">Mapping to OS:MimeType </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:MimeType(Typangabe[String]):">Mapping to OS:MimeType <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:ColorType(Typangabe[String]):">Mapping to OS:ColorType </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:ColorType(Typangabe[String]):">Mapping to OS:ColorType <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Artist(Typangabe[String]):">Mapping to OS:Artist </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Artist(Typangabe[String]):">Mapping to OS:Artist <br/>(type
                         [string]):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:BitsPerSample(Typangabe[Integer]):">Mapping to
-                        OS:BitsPerSample</br> (type [integer]):</p>
+                        OS:BitsPerSample<br/> (type [integer]):</p>
                 </th>
             </tr>
             <tr>
@@ -1028,19 +1026,19 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Compression(Typangabe[String]):">Mapping to OS:Compression</br>
+                    <p id="Extractionservice-AbbildungaufOS:Compression(Typangabe[String]):">Mapping to OS:Compression<br/>
                         (type [string]):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:PhotometricInterpretation(keineTypangabe):">Mapping to
-                        OS:PhotometricInterpretation </br>(no type):</p>
+                        OS:PhotometricInterpretation <br/>(no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Orientation(Typangabe[String]):">Mapping to OS:Orientation</br>
+                    <p id="Extractionservice-AbbildungaufOS:Orientation(Typangabe[String]):">Mapping to OS:Orientation<br/>
                         (type [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Copyright(Typangabe[String]):">Mapping to OS:Copyright</br> (type
+                    <p id="Extractionservice-AbbildungaufOS:Copyright(Typangabe[String]):">Mapping to OS:Copyright<br/> (type
                         [string]):</p>
                 </th>
             </tr>
@@ -1098,19 +1096,19 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:CameraLabel(Typangabe[String]):">Mapping to OS:CameraLabel</br>
+                    <p id="Extractionservice-AbbildungaufOS:CameraLabel(Typangabe[String]):">Mapping to OS:CameraLabel<br/>
                         (type[string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSVersionID(keineTypangabe):">Mapping to OS:GPSVersionID</br>
+                    <p id="Extractionservice-AbbildungaufOS:GPSVersionID(keineTypangabe):">Mapping to OS:GPSVersionID<br/>
                         (no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSLatitudeRef(keineTypangabe):">Mapping to
-                        OS:GPSLatitudeRef</br> (no type):</p>
+                        OS:GPSLatitudeRef<br/> (no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSLatitude(keineTypangabe):">Mapping to OS:GPSLatitude </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:GPSLatitude(keineTypangabe):">Mapping to OS:GPSLatitude <br/>(no
                         type):</p>
                 </th>
             </tr>
@@ -1142,18 +1140,18 @@
             <tr>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSLongitudeRef(keineTypangabe):">Mapping to
-                        OS:GPSLongitudeRef </br>(no type):</p>
+                        OS:GPSLongitudeRef <br/>(no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSAltitudeRef(keineTypangabe):">Mapping to
-                        OS:GPSAltitudeRef </br>(no type):</p>
+                        OS:GPSAltitudeRef <br/>(no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSAltitude(keineTypangabe):">Mapping to OS:GPSAltitude </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:GPSAltitude(keineTypangabe):">Mapping to OS:GPSAltitude <br/>(no
                         type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSTimeStamp(keineTypangabe):">Mapping to OS:GPSTimeStamp</br>
+                    <p id="Extractionservice-AbbildungaufOS:GPSTimeStamp(keineTypangabe):">Mapping to OS:GPSTimeStamp<br/>
                         (no type):</p>
                 </th>
             </tr>
@@ -1183,19 +1181,19 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSSatellites(keineTypangabe):">Mapping to OS:GPSSatellites</br>
+                    <p id="Extractionservice-AbbildungaufOS:GPSSatellites(keineTypangabe):">Mapping to OS:GPSSatellites<br/>
                         (no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSStatus(keineTypangabe):">Mapping to OS:GPSStatus </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:GPSStatus(keineTypangabe):">Mapping to OS:GPSStatus <br/>(no
                         type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSMeasureMode(keineTypangabe):">Mapping to
-                        OS:GPSMeasureMode </br>(no type):</p>
+                        OS:GPSMeasureMode <br/>(no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSDOP(keineTypangabe):">Mapping to OS:GPSDOP </br>(no type):</p>
+                    <p id="Extractionservice-AbbildungaufOS:GPSDOP(keineTypangabe):">Mapping to OS:GPSDOP <br/>(no type):</p>
                 </th>
             </tr>
             <tr>
@@ -1225,19 +1223,19 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSSpeedRef(keineTypangabe):">Mapping to OS:GPSSpeedRef </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:GPSSpeedRef(keineTypangabe):">Mapping to OS:GPSSpeedRef <br/>(no
                         type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSSpeed(keineTypangabe):">Mapping to OS:GPSSpeed </br>(no type):
+                    <p id="Extractionservice-AbbildungaufOS:GPSSpeed(keineTypangabe):">Mapping to OS:GPSSpeed <br/>(no type):
                     </p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSTrackRef(keineTypangabe):">Mapping to OS:GPSTrackRef </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:GPSTrackRef(keineTypangabe):">Mapping to OS:GPSTrackRef <br/>(no
                         type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSTrack(keineTypangabe):">Mapping to OS:GPSTrack</br> (no type):
+                    <p id="Extractionservice-AbbildungaufOS:GPSTrack(keineTypangabe):">Mapping to OS:GPSTrack<br/> (no type):
                     </p>
                 </th>
             </tr>
@@ -1270,19 +1268,19 @@
             <tr>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSImgDirectionRef(keineTypangabe):">Mapping to
-                        OS:GPSImgDirectionRef </br>(no type):</p>
+                        OS:GPSImgDirectionRef <br/>(no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSImgDirection(keineTypangabe):">Mapping to
-                        OS:GPSImgDirection </br>(no type):</p>
+                        OS:GPSImgDirection <br/>(no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSMapDatum(keineTypangabe):">Mapping to OS:GPSMapDatum </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:GPSMapDatum(keineTypangabe):">Mapping to OS:GPSMapDatum <br/>(no
                         type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDestLatitudeRef(keineTypangabe):">Mapping to
-                        OS:GPSDestLatitudeRef</br> (no type):</p>
+                        OS:GPSDestLatitudeRef<br/> (no type):</p>
                 </th>
             </tr>
             <tr>
@@ -1314,19 +1312,19 @@
             <tr>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDestLatitude(keineTypangabe):">Mapping to
-                        OS:GPSDestLatitude </br>(no type):</p>
+                        OS:GPSDestLatitude <br/>(no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDestLongitudeRef(keineTypangabe):">Mapping to
-                        OS:GPSDestLongitudeRef </br>(no type):</p>
+                        OS:GPSDestLongitudeRef <br/>(no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDestLongitude(keineTypangabe):">Mapping to
-                        OS:GPSDestLongitude </br>(no type):</p>
+                        OS:GPSDestLongitude <br/>(no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDestBearingRef(keineTypangabe):">Mapping to
-                        OS:GPSDestBearingRef </br>(no type):</p>
+                        OS:GPSDestBearingRef <br/>(no type):</p>
                 </th>
             </tr>
             <tr>
@@ -1357,19 +1355,19 @@
             <tr>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDestBearing(keineTypangabe):">Mapping to
-                        OS:GPSDestBearing</br> (no type):</p>
+                        OS:GPSDestBearing<br/> (no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDestDistance(keineTypangabe):">Mapping to
-                        OS:GPSDestDistance </br>(no type):</p>
+                        OS:GPSDestDistance <br/>(no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSProcessingMethod(keineTypangabe):">Mapping to
-                        OS:GPSProcessingMethod </br>(no type):</p>
+                        OS:GPSProcessingMethod <br/>(no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSArealInformation(keineTypangabe):">Mapping to
-                        OS:GPSArealInformation</br> (no type):</p>
+                        OS:GPSArealInformation<br/> (no type):</p>
                 </th>
             </tr>
             <tr>
@@ -1401,19 +1399,19 @@
             <tr>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDateStamp(keineTypangabe):">Mapping to OS:GPSDateStamp
-                    </br> (no type):</p>
+                    <br/> (no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDifferential(keineTypangabe):">Mapping to
-                        OS:GPSDifferential </br>(no type):</p>
+                        OS:GPSDifferential <br/>(no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSHPositioningError(keineTypangabe):">Mapping to
-                        OS:GPSHPositioningError</br> (no type):</p>
+                        OS:GPSHPositioningError<br/> (no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSAreaInformation(keineTypangabe):">Mapping to
-                        OS:GPSAreaInformation</br> (no type):</p>
+                        OS:GPSAreaInformation<br/> (no type):</p>
                 </th>
             </tr>
             <tr>
@@ -1444,18 +1442,18 @@
             <tr>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSDestDistanceRef(keineTypangabe):">Mapping to
-                        OS:GPSDestDistanceRef </br>(no type):</p>
+                        OS:GPSDestDistanceRef <br/>(no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:GPSLongitude(keineTypangabe):">Mapping to OS:GPSLongitude
-                    </br>(no type):</p>
+                    <br/>(no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:GPSDateTime(keineTypangabe):">Mapping to OS:GPSDateTime </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:GPSDateTime(keineTypangabe):">Mapping to OS:GPSDateTime <br/>(no
                         type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Genre(Typangabe[String]):">Mapping to OS:Genre </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Genre(Typangabe[String]):">Mapping to OS:Genre <br/>(type
                         [string]):</p>
                 </th>
             </tr>
@@ -1491,19 +1489,19 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:FrameRate(Typangabe[Integer]):">Mapping to OS:FrameRate</br>
+                    <p id="Extractionservice-AbbildungaufOS:FrameRate(Typangabe[Integer]):">Mapping to OS:FrameRate<br/>
                         (type [integer]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:AudioFormat(keineTypangabe):">Mapping to OS:AudioFormat </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:AudioFormat(keineTypangabe):">Mapping to OS:AudioFormat <br/>(no
                         type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Bitrate(keineTypangabe):">Mapping to OS:Bitrate </br>(no type):
+                    <p id="Extractionservice-AbbildungaufOS:Bitrate(keineTypangabe):">Mapping to OS:Bitrate <br/>(no type):
                     </p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:AudioBitrate(keineTypangabe):">Mapping to OS:AudioBitrate</br>
+                    <p id="Extractionservice-AbbildungaufOS:AudioBitrate(keineTypangabe):">Mapping to OS:AudioBitrate<br/>
                         (no type):</p>
                 </th>
             </tr>
@@ -1541,19 +1539,19 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Duration(keineTypangabe):">Mapping to OS:Duration</br> (no type):
+                    <p id="Extractionservice-AbbildungaufOS:Duration(keineTypangabe):">Mapping to OS:Duration<br/> (no type):
                     </p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:VideoCompression(keineTypangabe):">Mapping to
-                        OS:VideoCompression </br>(no type):</p>
+                        OS:VideoCompression <br/>(no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:AspectRatio(keineTypangabe):">Mapping to OS:AspectRatio </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:AspectRatio(keineTypangabe):">Mapping to OS:AspectRatio <br/>(no
                         type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:AudioLayer(keineTypangabe):">Mapping to OS:AudioLayer </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:AudioLayer(keineTypangabe):">Mapping to OS:AudioLayer <br/>(no
                         type):</p>
                 </th>
             </tr>
@@ -1588,20 +1586,20 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:SampleRate(keineTypangabe):">Mapping to OS:SampleRate </br>(no
+                    <p id="Extractionservice-AbbildungaufOS:SampleRate(keineTypangabe):">Mapping to OS:SampleRate <br/>(no
                         type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:VideoBitrate(keineTypangabe):">Mapping to OS:VideoBitrate
-                    </br> (no type):</p>
+                    <br/> (no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:VideoEncoding(keineTypangabe):">Mapping to OS:VideoEncoding</br>
+                    <p id="Extractionservice-AbbildungaufOS:VideoEncoding(keineTypangabe):">Mapping to OS:VideoEncoding<br/>
                         (no type):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:AudioSampleRate(keineTypangabe):">Mapping to
-                        OS:AudioSampleRate</br> (no type):</p>
+                        OS:AudioSampleRate<br/> (no type):</p>
                 </th>
             </tr>
             <tr>
@@ -1634,15 +1632,15 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:AudioEncoding(keineTypangabe):">Mapping to OS:AudioEncoding</br>
+                    <p id="Extractionservice-AbbildungaufOS:AudioEncoding(keineTypangabe):">Mapping to OS:AudioEncoding<br/>
                         (no type):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Album(Typangabe[String]):">Mapping to OS:Album </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Album(Typangabe[String]):">Mapping to OS:Album <br/>(type
                         [string]):</p>
                 </th>
                 <th class="highlight-blue confluenceTh" colspan="2" data-highlight-colour="blue">
-                    <p id="Extractionservice-AbbildungaufOS:Track(keineTypangabe):">Mapping to OS:Track </br>(no type):</p>
+                    <p id="Extractionservice-AbbildungaufOS:Track(keineTypangabe):">Mapping to OS:Track <br/>(no type):</p>
                 </th>
             </tr>
             <tr>
@@ -1685,19 +1683,19 @@
         <tbody>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Subject(Typangabe[String]):.1">Mapping to OS:Subject </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Subject(Typangabe[String]):.1">Mapping to OS:Subject <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:Title(Typangabe[String]):.1">Mapping to OS:Title </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:Title(Typangabe[String]):.1">Mapping to OS:Title <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:MailBody(Typangabe[String]):">Mapping to OS:MailBody </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:MailBody(Typangabe[String]):">Mapping to OS:MailBody <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:MailFrom(Typangabe[String]):">Mapping to OS:MailFrom</br>(type
+                    <p id="Extractionservice-AbbildungaufOS:MailFrom(Typangabe[String]):">Mapping to OS:MailFrom<br/>(type
                         [string]):</p>
                 </th>
             </tr>
@@ -1740,19 +1738,19 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:MailTo(Typangabe[String]):">Mapping to OS:MailTo </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:MailTo(Typangabe[String]):">Mapping to OS:MailTo <br/>(type
                         [string]):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:MailCc(Typangabe[String]):">Mapping to OS:MailCc
-                    </br>(type [string]):</p>
+                    <br/>(type [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:MailBcc(Typangabe[String]):">Mapping to OS:MailBcc </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:MailBcc(Typangabe[String]):">Mapping to OS:MailBcc <br/>(type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:MimeType(Typangabe[String]):.1">Mapping to OS:MimeType </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:MimeType(Typangabe[String]):.1">Mapping to OS:MimeType <br/>(type
                         [string]):</p>
                 </th>
             </tr>
@@ -1793,20 +1791,20 @@
             </tr>
             <tr>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:MailType(Typangabe[String]):">Mapping to OS:MailType</br> (type
+                    <p id="Extractionservice-AbbildungaufOS:MailType(Typangabe[String]):">Mapping to OS:MailType<br/> (type
                         [string]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:MailDate(Typangabe[Date]):">Mapping to OS:MailDate </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:MailDate(Typangabe[Date]):">Mapping to OS:MailDate <br/>(type
                         [date]):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:MailAttachments(Typangabe[String]):">Mapping to
-                        OS:MailAttachments</br> (type [string]):</p>
+                        OS:MailAttachments<br/> (type [string]):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:MailAttachmentsText(Typangabe[String]):">Mapping
-                        to&nbsp;OS:MailAttachmentsText </br>(type [string]):</p>
+                        to&nbsp;OS:MailAttachmentsText <br/>(type [string]):</p>
                 </th>
             </tr>
             <tr>
@@ -1836,10 +1834,10 @@
             <tr>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:HasMailAttachments(Typangabe[Boolean]):">Mapping to
-                        OS:HasMailAttachments </br>(type [boolean]):</p>
+                        OS:HasMailAttachments <br/>(type [boolean]):</p>
                 </th>
                 <th>
-                    <p id="Extractionservice-AbbildungaufOS:MessageId(Typangabe[String]):">Mapping to OS:MessageId </br>(type
+                    <p id="Extractionservice-AbbildungaufOS:MessageId(Typangabe[String]):">Mapping to OS:MessageId <br/>(type
                         [string]):</p>
                 </th>
                 <th>
@@ -1882,7 +1880,6 @@
 </ul>
 <p>For the processing of .eml files, the above mentioned date are not prefilled and the next position is mapped (e.g.,
     'From' or 'Message-From').</p>
-
 <h4 id="Extractionservice-KonfigurationderMapping-Liste">Configuring the Mapping List</h4>
 <p>The mapping is configured in the <code>mapping.lst</code> file. You can add further metadata mappings by making
     additional entries in the <code>mapping.lst</code> file. The use of wildcards (*) is permitted. The mapping of
