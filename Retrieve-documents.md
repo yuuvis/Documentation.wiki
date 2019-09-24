@@ -54,6 +54,10 @@ String metadataResponseString = metadataResponse.body().string();</pre>
 <th>OK</th>
 </tr>
 <tr>
+<th>401</th>
+<th>Unauthorized</th>
+</tr>
+<tr>
 <th>404</th>
 <th>Not Found</th>
 </tr>
@@ -83,6 +87,14 @@ String metadataResponseString = metadataResponse.body().string();</pre>
 <tr>
 <th>200</th>
 <th>OK</th>
+</tr>
+<tr>
+<th>401</th>
+<th>Unauthorized</th>
+</tr>
+<tr>
+<th>422</th>
+<th>Invalid Query</th>
 </tr>
 </table>
 <p>To create such a query object programmatically, a JSON library is needed to create the query JSON. You can use <a class="external-link" href="https://www.baeldung.com/java-org-json" rel="nofollow" target="_blank">org.json</a>, and add the following block to your Maven dependencies in the <code>pom.xml</code> of the Java project:</p>
