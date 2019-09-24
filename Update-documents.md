@@ -62,6 +62,24 @@ Most of the system properties cannot be updated or are updated automatically. If
         .build();</pre>
     </div>
 </div>
+<table>
+<tr>
+<th>Status Code</th>
+<th>Meaning</th>
+</tr>
+<tr>
+<th>200</th>
+<th>OK</th>
+</tr>
+<tr>
+<th>401</th>
+<th>Unauthorized</th>
+</tr>
+<tr>
+<th>422</th>
+<th>Invalid Request Body</th>
+</tr>
+</table>
 <h2 id="UpdatingDocumentsviaCoreAPI-Versioningversioning">Versioning<span id="UpdatingDocumentsviaCoreAPI-versioning"></span></h2>
 <p>Each time you update either the content file or the metadata of a stored document (object), a new version is created. The endpoints for fetching metadata (<code>/dms/objects/{objectId}</code>) or content files (<code>/dms/objects/{objectId}/contents/file</code>) always return the current version. Check out the following options to get a content file or metadata related to an older version.</p>
 <h3 id="UpdatingDocumentsviaCoreAPI-RetrieveVersionRelatedMetadata">Retrieving Version Related Metadata</h3>
