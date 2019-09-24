@@ -44,6 +44,20 @@ String metadataResponseString = metadataResponse.body().string();</pre>
         .get().build();</pre>
     </div>
 </div>
+<table>
+<tr>
+<th>Status Code</th>
+<th>Meaning</th>
+</tr>
+<tr>
+<th>200 OK</th>
+<th>OK</th>
+</tr>
+<tr>
+<th>404 Not Found</th>
+<th>Not Found</th>
+</tr>
+</table>
 <!-- Is this important to mention - the endpoints are not available in our endpoint list  - see also Versioning | Updating Documents by ID -->
 <p>If you want to request a specific version of the document, the endpoint to be called for the documents' metadata change to <code>/dms/objects/{objectId}/versions/{versionNr}</code> and for the documents' content to <code>/dms/objects/{objectId}/versions/{versionNr}/contents/file</code>. Please refer to <a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">"Updating Documents .... | Versioning"</a>
 <h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">Retrieving Documents via Search Endpoint</h2>
@@ -61,6 +75,16 @@ String metadataResponseString = metadataResponse.body().string();</pre>
     </div>
 </div>
 <p>This example query searches for all documents (objects) of type <em>enaio:object</em> whose content contains the string &quot;<em>European&quot;</em> and whose value of attribute <em>Name</em> begins with the character '<em>E'</em>.</p>
+<table>
+<tr>
+<th>Status Code</th>
+<th>Meaning</th>
+</tr>
+<tr>
+<th>200 OK</th>
+<th>OK</th>
+</tr>
+</table>
 <p>To create such a query object programmatically, a JSON library is needed to create the query JSON. You can use <a class="external-link" href="https://www.baeldung.com/java-org-json" rel="nofollow" target="_blank">org.json</a>, and add the following block to your Maven dependencies in the <code>pom.xml</code> of the Java project:</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>pom.xml</b></div>
