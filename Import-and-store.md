@@ -100,6 +100,22 @@
 }</pre>
     </div>
 </div>
+<th>Status Code</th>
+<th>Meaning</th>
+</tr>
+<tr>
+<th>200</th>
+<th>OK</th>
+</tr>
+<tr>
+<th>401</th>
+<th>Unauthorized</th>
+</tr>
+<tr>
+<th>404</th>
+<th>Not Found</th>
+</tr>
+</table>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">Importing and Storing Multiple Documents in Batch Mode</h2>
 <p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a>. <br>Instead of a single object, the <code>objects</code> list consists of several metadata records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated metadata record in the <code>contentStreams</code> list, which allows metadata to be uniquely assigned to content.</p>
 <div style="border-width: 1px;">
