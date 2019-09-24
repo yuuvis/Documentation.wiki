@@ -16,6 +16,24 @@
 <li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/5d3c6b823195864ed1a2d56e?" target="_blank">Get extraction rendition</a>" endpoint (GET …/extract)
 <p>This request extracts and returns all metadata from the document (object) that matches the object Id you specified in the request.</p></li>
 </ul>
+<table>
+<tr>
+<th>Status Code</th>
+<th>Meaning</th>
+</tr>
+<tr>
+<th>200</th>
+<th>OK</th>
+</tr>
+<tr>
+<th>401</th>
+<th>Unauthorized</th>
+</tr>
+<tr>
+<th>404</th>
+<th>Not Found</th>
+</tr>
+</table>
 <!--<p><b>(GET …/info)</b></p>
 <p>This request returns a JSON structure containing information about the rendition of the object that matches the object ID you specified in the request. This information includes the rendition’s creation date and time, page count and status, as well as the native file’s mime type.</p>
 <div style="border-width: 1px;">
