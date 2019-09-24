@@ -34,6 +34,25 @@
         .delete().build()</pre>
    </div>
 </div>
+<h3 id="deleteResponseCodes">Response Codes</h3>
+<table>
+<tr>
+<th>Status Code</th>
+<th>Meaning</th>
+</tr>
+<tr>
+<th>200 OK</th>
+<th>The stored document (object) with this objectId has been deleted.</th>
+</tr>
+<tr>
+<th>404 Not Found</th>
+<th>The document (object) with this objectId can not be found.</th>
+</tr>
+<tr>
+<th>409 Conflict</th>
+<th>The document (object) with this objectId could not be deleted due to retention.</th>
+</tr>
+</table>
 <!-- The following endpoints are not provided with the yuuvis API  yet ... -->
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument">Deleting a Version of a Document</h2>
 <p>To delete a version of a document from the system, you send a DELETE request to the URL <code>/dms/objects/{objectId}/versions/{versionNr}</code> using the corresponding <i>objectId</i> as well as the <i>versionNr</i>. <br> The used version number must exist for the document (object). Note that if the version number indicates the current version of the document, the entire document - including all its versions - will be deleted.</p>
