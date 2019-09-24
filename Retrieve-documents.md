@@ -50,11 +50,11 @@ String metadataResponseString = metadataResponse.body().string();</pre>
 <th>Meaning</th>
 </tr>
 <tr>
-<th>200 OK</th>
+<th>200</th>
 <th>OK</th>
 </tr>
 <tr>
-<th>404 Not Found</th>
+<th>404</th>
 <th>Not Found</th>
 </tr>
 </table>
@@ -81,7 +81,7 @@ String metadataResponseString = metadataResponse.body().string();</pre>
 <th>Meaning</th>
 </tr>
 <tr>
-<th>200 OK</th>
+<th>200</th>
 <th>OK</th>
 </tr>
 </table>
