@@ -100,6 +100,7 @@
 }</pre>
     </div>
 </div>
+<table>
 <th>Status Code</th>
 <th>Meaning</th>
 </tr>
