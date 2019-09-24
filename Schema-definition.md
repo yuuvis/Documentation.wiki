@@ -40,6 +40,24 @@
 }</pre>
             </div>
         </div>
+<table>
+<tr>
+<th>Status Code</th>
+<th>Meaning</th>
+</tr>
+<tr>
+<th>200</th>
+<th>OK</th>
+</tr>
+<tr>
+<th>401</th>
+<th>Unauthorized</th>
+</tr>
+<tr>
+<th>403</th>
+<th>Forbidden</th>
+</tr>
+</table>
         <h3 id="SchemaDefinition-ValidateSchema">Validate your Schema</h3>
         <p>You use a POST request for the URL <code>/admin/schema/validate</code> to verify that your modified schema is valid (<a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/post-admin-schema-validate?" target="_blank">"Validate a schema"</a> endpoint). This requires an XML schema; in the example, under the path <code>./schemaToValidate.xml</code>. The schema is sent as a multipart in the body of the request.</p>
         <div style="border-width: 1px;">
