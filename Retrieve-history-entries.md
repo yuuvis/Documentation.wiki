@@ -96,6 +96,24 @@ System.out.println(response.body().string());</pre>
     </div>
 </div>
 <p>The returned history for a stored document (object) is a list of all history entries.</p>
+<table>
+<tr>
+<th>Status Code</th>
+<th>Meaning</th>
+</tr>
+<tr>
+<th>200</th>
+<th>OK</th>
+</tr>
+<tr>
+<th>401</th>
+<th>Unauthorized</th>
+</tr>
+<tr>
+<th>404</th>
+<th>Not Found</th>
+</tr>
+</table>
 <h2 id="RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?">History Entry Types</h2>
 <p>For the various actions, such as import, retrieve, update, and delete, there are the following history entries:</p>
 <p><strong>Import</strong></p>
