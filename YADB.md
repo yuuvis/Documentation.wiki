@@ -1,23 +1,7 @@
 <h1 id="YADB">Yet Another Database endpoints</h1>
-<p>[<a href='#EndpointTag_Schema'>Schema</a>] | [<a href='#EndpointTag_Objects'>Objects</a>] | [<a href='#EndpointTag_Versioning'>Versioning</a>] | 
+<p>[<a href='#EndpointTag_Objects'>Objects</a>] | [<a href='#EndpointTag_Schema'>Schema</a>] | [<a href='#EndpointTag_Versioning'>Versioning</a>] 
 &rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-dms-core" target="_blank">Try it out ...</a>"</p>
-<h2 id="EndpointTag_Schema">Schema  <a href="#endpoint-overview">&uarr;</a></h2>
-&rarr; Read about "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br><br>
-<table>
-            <tr>
-              <td>GET | Retrieve your Schema</td>
-              <td>... returns the raw schema of the tenant (XML) belonging to you as the logged on user</td>
-            </tr>
-            <tr>
-              <td>POST | Validate your Schema</td>
-              <td>... validates a schema and returns a list of validation error messages, if any</td>
-            </tr>
-            <tr>
-              <td>POST | Update your Schema</td>
-              <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place</td>
-            </tr>
-</table>
-<hr>
+<hr/>
 <h2 id="EndpointTag_Objects">Objects <a href="#endpoint-overview">&uarr;</a></h2>
 <div>
             <ul>
@@ -45,8 +29,15 @@ For already imported documents, using the <b>"Store one or more documents</b> en
                 <li><b>Validate content digest of specified version by ID (GET) </b><br>... validates the content digest of the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.</li>
             </ul>
         </div>
-<hr>
-
+<hr/>
+<h2 id="EndpointTag_Schema">Schema  <a href="#endpoint-overview">&uarr;</a></h2>
+&rarr; Read about "<a href="./Schema-definition" target="_blank">Schema Definition</a>"<br><br>
+<table>
+            <tr>
+              <td>GET | Applied tenant schema</td>
+              <td>... returns the applied schema of the tenant (JSON / XML) belonging to you as the logged on user. The applied schema is the tenant schema, enhanced by the global schema and the system properties.</td>
+            </tr>
+</table>
 <h2 id="EndpointTag_Versioning">Versioning <a href="#endpoint-overview">&uarr;</a></h2>
         <div>
             <ul>
