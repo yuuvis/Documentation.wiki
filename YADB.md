@@ -1,4 +1,4 @@
-<h1 id="YADB-endpoints">Endpoint Overview</h1>
+<h1 id="YADB">Yet Another Database endpoints</h1>
 <p>[<a href='#EndpointTag_Schema'>Schema</a>] | [<a href='#EndpointTag_Objects'>Objects</a>] | [<a href='#EndpointTag_Renditions'>Renditions</a>] | [<a href='#EndpointTag_Versioning'>Versioning</a>] | 
 &rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-dms-core" target="_blank">Try it out ...</a>"</p>
 <h2 id="EndpointTag_Schema">Schema  <a href="#endpoint-overview">&uarr;</a></h2>
