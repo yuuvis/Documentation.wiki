@@ -1,4 +1,4 @@
-<h1 id="SchemaDefinition-Endpoints">Endpoint Overview</h1>
+<h1 id="Admin-Endpoints">Endpoint Overview</h1>
 <table>
             <tr>
               <td>GET | Retrieve your Schema</td>
@@ -13,5 +13,6 @@
               <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place</td>
             </tr>
 </table>
-&rarr; Read about "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br>
-&rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-admin" target="_blank">Try it out ...</a>"<hr>
+&rarr; Read about "<a href="./Schema-definition" target="_blank">Schema Definition</a>"<br>
+&rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-admin-api" target="_blank">Try it out ...</a>"
+<hr/>
