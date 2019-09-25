@@ -1,5 +1,5 @@
 <h1 id="YADB">Yet Another Database endpoints</h1>
-<p>[<a href='#EndpointTag_Schema'>Schema</a>] | [<a href='#EndpointTag_Objects'>Objects</a>] | [<a href='#EndpointTag_Renditions'>Renditions</a>] | [<a href='#EndpointTag_Versioning'>Versioning</a>] | 
+<p>[<a href='#EndpointTag_Schema'>Schema</a>] | [<a href='#EndpointTag_Objects'>Objects</a>] | [<a href='#EndpointTag_Versioning'>Versioning</a>] | 
 &rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-dms-core" target="_blank">Try it out ...</a>"</p>
 <h2 id="EndpointTag_Schema">Schema  <a href="#endpoint-overview">&uarr;</a></h2>
 &rarr; Read about "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br><br>
@@ -46,20 +46,7 @@ For already imported documents, using the <b>"Store one or more documents</b> en
             </ul>
         </div>
 <hr>
-<h2 id="EndpointTag_Renditions">Renditions <a href="#endpoint-overview">&uarr;</a></h2>
-&rarr; see also "<a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank">What are Rendition Requests?</a>"<br><br>
-        <div>
-            <ul>
-                <li><b>Get extraction rendition (GET)</b><br>... extracts and returns all metadata from the document (object) that matches the objectId parameter.</li>
-                <li><b>Get image rendition (GET)</b><br>... generates and returns a PNG file of the content's first page of the document (object) that matches the objectId parameter. This PNG file is a small preview with the maximum dimensions 256x256.</li>
-                <li><b>Get image rendition (specified version) (GET)</b><br>... generates and returns a PNG file of the content's first page of version matching the versionNr of the document (object) that matches the objectId parameter. This PNG file is a small preview with the maximum dimensions 256x256.</li>
-                <li><b>Get PDF rendition (GET)</b><br>... generates and returns a PDF rendition of the content of the document (object) that matches the objectId parameter.</li>
-                <li><b>Get PDF rendition (specified version) (GET)</b><br>... generates and returns a PDF rendition of the content version matching the versionNr of the document (object) that matches the objectId parameter.</li>
-                <li><b>Get text rendition (GET)</b><br>... generates and returns a text rendition of the content of the document (object) that matches the objectId parameter.</li>
-                <li><b>Get text rendition (specified version) (GET)</b><br>... generates and returns a text rendition of the content version matching the versionNr parameter of the document (object) that matches the objectId parameter.</li>
-            </ul>
-        </div>
-<hr>
+
 <h2 id="EndpointTag_Versioning">Versioning <a href="#endpoint-overview">&uarr;</a></h2>
         <div>
             <ul>
