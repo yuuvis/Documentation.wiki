@@ -31,7 +31,9 @@ For already imported documents, using the <b>"Store one or more documents</b> en
         </div>
 <hr/>
 <h2 id="EndpointTag_Schema">Schema  <a href="#endpoint-overview">&uarr;</a></h2>
-&rarr; Read about "<a href="./Schema-definition" target="_blank">Schema Definition</a>"<br><br>
+&rarr; Read about "<a href="./Schema-definition" target="_blank">Schema Definition</a>"<br>
+Further related endpoints see <a href="./Admin" target="_blank">"Schema administration endpoints"</a>
+<br>
 <table>
             <tr>
               <td>GET | Applied tenant schema</td>
