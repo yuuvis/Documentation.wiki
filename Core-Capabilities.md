@@ -1,8 +1,7 @@
-<hr>
-<h1 id="SchemaDefinition-Endpoints">Endpoint Overview</h1>
+<h1 id="endpoint-overview">Endpoint Overview</h1>
 <p>[<a href='#EndpointTag_Schema'>Schema</a>] | [<a href='#EndpointTag_Objects'>Objects</a>] | [<a href='#EndpointTag_Renditions'>Renditions</a>] | [<a href='#EndpointTag_Versioning'>Versioning</a>] | 
 &rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-dms-core" target="_blank">Try it out ...</a>"</p>
-<h2 id="EndpointTag_Schema">Schema  <a href="https://github.com/yuuvis/Documentation/wiki/Core-Capabilities#endpoint-overview">&uarr;</a></h2>
+<h2 id="EndpointTag_Schema">Schema  <a href="#endpoint-overview">&uarr;</a></h2>
 &rarr; Read about "<a href="https://github.com/yuuvis/Documentation/wiki/Schema-definition" target="_blank">Schema Definition</a>"<br><br>
 <table>
             <tr>
@@ -19,7 +18,7 @@
             </tr>
 </table>
 <hr>
-<h2 id="EndpointTag_Objects">Objects <a href="https://github.com/yuuvis/Documentation/wiki/Core-Capabilities#endpoint-overview">&uarr;</a></h2>
+<h2 id="EndpointTag_Objects">Objects <a href="#endpoint-overview">&uarr;</a></h2>
 <div>
             <ul>
                 <li><b> Delete document by ID (DEL)</b><br>... deletes the document (object) that matches the given <i>objectId</i> parameter.<br>&rarr; <a href="https://yuuvis.io/how-to/delete" target="_blank">Read about Deleting Documents with the yuuvis<sup>®</sup> API</a>
