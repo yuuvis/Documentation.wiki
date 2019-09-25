@@ -1,0 +1,18 @@
+<h1 id="MultiView-Endpoints">Endpoint Overview</h1>
+<table>
+            <tr>
+              <td>XXXGET | Retrieve your Schema</td>
+              <td>... returns the raw schema of the tenant (XML) belonging to you as the logged on user</td>
+            </tr>
+            <tr>
+              <td>XXXPOST | Validate your Schema</td>
+              <td>... validates a schema and returns a list of validation error messages, if any</td>
+            </tr>
+            <tr>
+              <td>XXXPOST | Update your Schema</td>
+              <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place</td>
+            </tr>
+</table>
+&rarr; Read about "<a href="./Rendition-requests" target="_blank">Rendition Requests</a>"<br>
+&rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-admin-api" target="_blank">Try it out ...</a>"
+<hr/>
