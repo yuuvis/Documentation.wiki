@@ -46,7 +46,7 @@ For already imported documents, using the <b>"Store one or more documents</b> en
             </ul>
         </div>
 <hr>
-<h2 id="EndpointTag_Renditions">Renditions <a href="https://github.com/yuuvis/Documentation/wiki/Core-Capabilities#endpoint-overview">&uarr;</a></h2>
+<h2 id="EndpointTag_Renditions">Renditions <a href="#endpoint-overview">&uarr;</a></h2>
 &rarr; see also "<a href="https://github.com/yuuvis/Documentation/wiki/Rendition-requests" target="_blank">What are Rendition Requests?</a>"<br><br>
         <div>
             <ul>
@@ -60,7 +60,7 @@ For already imported documents, using the <b>"Store one or more documents</b> en
             </ul>
         </div>
 <hr>
-<h2 id="EndpointTag_Versioning">Versioning <a href="https://github.com/yuuvis/Documentation/wiki/Core-Capabilities#endpoint-overview">&uarr;</a></h2>
+<h2 id="EndpointTag_Versioning">Versioning <a href="#endpoint-overview">&uarr;</a></h2>
         <div>
             <ul>
                 <li><b>Delete document by ID (specified version) (DEL) </b><br>... deletes the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.<br>&rarr; <a href="https://github.com/yuuvis/Documentation/wiki/Delete-documents" target="_blank">Read about Deleting Documents with the yuuvis<sup>®</sup> API</a></li>
