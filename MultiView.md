@@ -1,4 +1,4 @@
-<h1 id="MultiView-Endpoints">Endpoint Overview</h1>
+<h1 id="MultiView">Rendition services endpoints</h1>
 <table>
             <tr>
               <td>XXXGET | Retrieve your Schema</td>
