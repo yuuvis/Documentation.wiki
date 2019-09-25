@@ -101,3 +101,4 @@
 		</br>>> <a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/get-admin-schema?" target="_blank">"Endpoint | Get the raw tenant schema"</a></div>
     </li>
 </ul
+<br/>
