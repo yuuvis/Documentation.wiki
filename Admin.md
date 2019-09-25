@@ -1,4 +1,4 @@
-<h1 id="Admin-Endpoints">Endpoint Overview</h1>
+<h1 id="Admin-Endpoints">Endpoint Overview - Admin</h1>
 <table>
             <tr>
               <td>GET | Retrieve your Schema</td>
