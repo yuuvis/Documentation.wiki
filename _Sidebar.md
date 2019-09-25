@@ -9,8 +9,9 @@
 <hr/>
 <p><b>Endpoint overview ...</b></p>
 <ul>
-    <li> <a href="./Configuration-and-Settings">Configuration/Settings ...</a></li>
-    <li> <a href="./Core-Capabilities">Core Capabilities (CRUD) ...</a></li>
+    <li> <a href="./Admin">Admin ...</a></li>
+    <li> <a href="./MultiView">MultiView ...</a></li>
+    <li> <a href="./YADB">YADB ...</a></li>
 </ul>
 <hr/>
 <p><b>How to ...</b></p>
