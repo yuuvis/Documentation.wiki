@@ -30,16 +30,16 @@
       <th>Meaning</th>
    </tr>
    <tr>
-      <th>200 OK</th>
-      <th>The stored document (object) with this objectId has been deleted.</th>
+      <td>200 OK</th>
+      <td>The stored document (object) with this objectId has been deleted.</th>
    </tr>
    <tr>
-      <th>404 Not Found</th>
-      <th>The document (object) with this objectId can not be found.</th>
+      <td>404 Not Found</th>
+      <td>The document (object) with this objectId can not be found.</th>
    </tr>
    <tr>
-      <th>409 Conflict</th>
-      <th>The document (object) with this objectId could not be deleted due to retention.</th>
+      <td>409 Conflict</th>
+      <td>The document (object) with this objectId could not be deleted due to retention.</th>
    </tr>
 </table>
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument">Deleting a Version of a Document</h2>
