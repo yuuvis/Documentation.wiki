@@ -1,15 +1,14 @@
 <h1>CMIS-Based Query Language</h1>
-<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsSearchPost?' target="_blank">yuuvis<sup>®</sup> API, POST search documents by search query)</a></p>
+<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsSearchPost?' target="_blank">XXXyuuvis<sup>®</sup> API, POST search documents by search query)</a></p>
 <p>The query language based on Content Management Interoperability Services (<a href="https://www.oasis-open.org/standards#cmisv1.1" target="_blank">CMIS</a>) serves to standardize requests using the yuuvis<sup>®</sup> API. It consists of a subset of the <a href="https://en.wikipedia.org/wiki/SQL-92" rel="nofollow" target="_blank">SQL-92 grammar</a>, augmented by a syntax for requesting fulltext. Thus, the CMIS query language provides a relational view of the data. A query is structured as follows ...</p>
-
 <p><b>Query structure</b>
-<em>SELECT [virtual column list] FROM [virtual table names] WHERE [<a href='#CMIS-BasedQueryLanguage-QuerieswithConditions'>conditions</a>] ORDER BY [sorting specification]</em></p>
-
+   <em>SELECT [virtual column list] FROM [virtual table names] WHERE [<a href='#CMIS-BasedQueryLanguage-QuerieswithConditions'>conditions</a>] ORDER BY [sorting specification]</em>
+</p>
 <p>The virtual columns requested in the <em>SELECT</em> correspond to the CMIS properties (metadata fields).
-   <ul>
-	<li>Use * as <em>virtual column list</em> to query all metadata fields</li>
-	<li>It is possible to use the <em>SCORE()</em> function in the <em>virtual columns list</em></li>
-   </ul>
+<ul>
+   <li>Use * as <em>virtual column list</em> to query all metadata fields</li>
+   <li>It is possible to use the <em>SCORE()</em> function in the <em>virtual columns list</em></li>
+</ul>
 <p>The <em>virtual tables requested</em> in the <em>FROM</em> clause correspond to object types of the document management system (DMS)<br>Note that currently only the query of a single object type is supported.</p>
 <p id="CMIS-BasedQueryLanguage-QueryLanguage-TableofContents"><b>Table of Contents</b></p>
 <div>
@@ -89,27 +88,29 @@
       <pre>SELECT * FROM invoice WHERE lieferant LIKE &#39;ACM%&#39; AND amount NOT NULL;</pre>
    </div>
 </div>
-<h3 class="auto-cursor-target" id="CMIS-BasedQueryLanguage-Full-TextSearchExamples">Full-Text Search</h3>
+<h3 id="CMIS-BasedQueryLanguage-Full-TextSearchExamples">Full-Text Search</h3>
 <p>At the moment, there is a shortlist of stop words that will <strong>NOT</strong> be indexed.</p>
 <p><b>Some Examples</b></p>
 <table style="width:15%">
-  <tr>
-    <td>and</td>
-    <td>is</td> 
-    <td>the</td>
-  </tr>
-  <tr>
-    <td>hello</td>
-    <td>it</td> 
-    <td>ok</td>
-  </tr>
-  <tr>
-    <td>to</td>
-    <td>too</td>
-    <td></td>
-  </tr>
+   <tr>
+      <td>and</td>
+      <td>is</td>
+      <td>the</td>
+   </tr>
+   <tr>
+      <td>hello</td>
+      <td>it</td>
+      <td>ok</td>
+   </tr>
+   <tr>
+      <td>to</td>
+      <td>too</td>
+      <td></td>
+   </tr>
 </table>
-<a href="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/API%20post%20call/stopwords_en-1.txt"><h3>Full list of Stop Words</h3></a>
+<a href="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/API%20post%20call/stopwords_en-1.txt">
+   <h3>Full list of Stop Words</h3>
+</a>
 <p>To perform full-text search, use <strong>CONTAINS</strong> in the <strong>WHERE</strong> clause.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select all invoices (invoice) where in fulltext either 'reminder', 'discount' or 'delay' was found.</b></div>
@@ -124,7 +125,7 @@
    </div>
 </div>
 <br/>
-<p class="auto-cursor-target">The <strong>SCORE</strong> function returns the score values produced by the <strong>CONTAINS</strong> function in the SEARCH_SCORE field. The score value is a relative ranking, with values in the range of 0 to 1 and increases with the relevance. The <strong>SCORE</strong> function can also be queried with an alias name.</p>
+<p>The <strong>SCORE</strong> function returns the score values produced by the <strong>CONTAINS</strong> function in the SEARCH_SCORE field. The score value is a relative ranking, with values in the range of 0 to 1 and increases with the relevance. The <strong>SCORE</strong> function can also be queried with an alias name.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select all invoices (invoice) and their score value where the invoice amount (amount) is greater than 1000 and in fulltext either 'reminder', 'discount' or 'delay' was found.</b></div>
    <div>
@@ -192,7 +193,7 @@
    </div>
 </div>
 <br/>
-<p class="auto-cursor-target">The <strong>GROUP BY</strong> function can be used without the <strong>COUNT(*)</strong> function. Then all combinations of the mentioned fields are returned without their numbers.</p>
+<p>The <strong>GROUP BY</strong> function can be used without the <strong>COUNT(*)</strong> function. Then all combinations of the mentioned fields are returned without their numbers.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select 'type' of all objects (enaio:object), aggregated by the type of the object.</b></div>
    <div>
@@ -200,7 +201,7 @@
    </div>
 </div>
 <br/>
-<p class="auto-cursor-target">To sort the result list of an aggregation, use the  <strong>ORDER BY</strong> clause, with or without alias.<br/></p>
+<p>To sort the result list of an aggregation, use the  <strong>ORDER BY</strong> clause, with or without alias.<br/></p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select the number of objects (enaio:object) with type specification, aggregated by the type of the object, with the result list sorted in ascending order of 'type'.</b></div>
    <div>
@@ -286,7 +287,7 @@ SELECT COUNT(*) c, fileName FROM enaio:object GROUP BY fileName ORDER BY c DESC;
 }</pre>
    </div>
 </div>
-<p class="auto-cursor-target">The field <em>statement</em> contains the SQL query, <em>skipCount</em> (default: 0) defines the number of skipped objects, from with the <em>maxItems</em> (default: 50) number of found objects will be delivered. This defines the paging of the search call. The field <em>useCache</em> (default: true) defines if caching will be used. Within a default search, all objects marked as deleted will be excluded (<em>DELETED_DOCUMENTS_EXCLUDE</em>). By using the optional field <em>handleDeletedDocuments</em> this behaviour can be changed in including this objects  (<em>DELETED_DOCUMENTS_INCLUDE</em>) or delivering only deleted objects (<em>DELETED_DOCUMENTS_ONLY</em>).</p>
+<p>The field <em>statement</em> contains the SQL query, <em>skipCount</em> (default: 0) defines the number of skipped objects, from with the <em>maxItems</em> (default: 50) number of found objects will be delivered. This defines the paging of the search call. The field <em>useCache</em> (default: true) defines if caching will be used. Within a default search, all objects marked as deleted will be excluded (<em>DELETED_DOCUMENTS_EXCLUDE</em>). By using the optional field <em>handleDeletedDocuments</em> this behaviour can be changed in including this objects  (<em>DELETED_DOCUMENTS_INCLUDE</em>) or delivering only deleted objects (<em>DELETED_DOCUMENTS_ONLY</em>).</p>
 <h3 id="CMIS-BasedQueryLanguage-Usingofparameters">Using of parameters</h3>
 <p>Within a SQL statement two predefined parameters can be referenced. By <em>@userId</em> the ID of the actual user (taken from the user session) and by <em>@userRoles</em> the roles of the actual user (also taken from the user session) can be referenced for replacement at runtime.</p>
 <div style="border-width: 1px;">
@@ -303,7 +304,7 @@ SELECT COUNT(*) c, fileName FROM enaio:object GROUP BY fileName ORDER BY c DESC;
 <div style="border-width: 1px;"></div>
 <div style="border-bottom-width: 1px;"><b>Input JSON with use of parameters</b></div>
 <div>
-<pre>{
+   <pre>{
   &quot;query&quot; : {
     &quot;statement&quot; : &quot;SELECT * from enaio:object WHERE email = @emailAddress AND email:from IN @from&quot;,
  	&quot;parameters&quot;: {													// optional, only if @ Parameter occurs in statement 
