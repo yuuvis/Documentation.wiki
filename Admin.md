@@ -13,6 +13,6 @@
               <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place</td>
             </tr>
 </table>
-&rarr; Read about "<a href="./Schema-definition" target="_blank">Schema Definition</a>"<br>
+&rarr; Read about "<a href="./Schema-definition">Schema Definition</a>"<br/>
 &rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-admin-api" target="_blank">Try it out ...</a>"
 <hr/>
