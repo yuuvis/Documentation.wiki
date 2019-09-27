@@ -1,18 +1,7 @@
 <h1>How to Update Documents ....</h1>
-<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsContentsFileByObjectIdPost?' target="_blank">yuuvis® API, POST update document content by ID
+<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsContentsFileByObjectIdPost?' target="_blank">XXXXyuuvis® API, POST update document content by ID
 </a> | <a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdPost?' target="_blank">POST update document metadata by ID</a>)</p>
 <p>This "How to" describes how to update documents (objects) in your schema using yuuvis<sup>®</sup> API operations.</p>
-<div>
-    <div>
-        <p><b>Getting Ready</b></p>
-        <ul>
-        <li>Do you have your <a href="https://yuuvis.io/how-to/buildtool" target="_blank">Build tool</a>?</li>
-        <li>Have you configured your client for <a href="https://yuuvis.io/how-to/requests" target="_blank">HTTP requests</a>?</li>
-		<li>Do you have permission to read and delete documents (objects)? Check your subscription.</li>
-		<li>Check out our <a class="external-link" href="https://github.com/yuuvis" rel="nofollow" target="_blank">Git repository</a>.</li>
-    </ul>
-    </div>
-    <p id="UpdatingDocumentsviaCoreAPI-TableofContents"><b>Table of Contents</b></p>
     <div>
         <ul>
             <li><a href='#UpdatingDocumentsviaCoreAPI-UpdatingDocuments'>Updating Documents</a>
@@ -29,7 +18,6 @@
             </li>
         </ul>
     </div>
-</div>
 <h2 class="auto-cursor-target" id="UpdatingDocumentsviaCoreAPI-UpdatingDocuments">Updating Documents</h2>
 <h3 id="UpdatingDocumentsviaCoreAPI-UpdateMetadata">Updating Metadata</h3>
 <p>To update the metadata of a stored document (object), you send a POST request to the URL <code>/dms/objects/{objectId}</code> with the new metadata values in its body (<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdPost?' target="_blank">"POST update document metadata by ID"</a> endpoint.) Note that instead of using a multipart body, the new metadata is passed to the body as a string and designated as media type JSON.</p>
@@ -62,22 +50,23 @@ Most of the system properties cannot be updated or are updated automatically. If
         .build();</pre>
     </div>
 </div>
+<p><b>Responses</b></p>
 <table>
 <tr>
 <th>Status Code</th>
 <th>Meaning</th>
 </tr>
 <tr>
-<th>200</th>
-<th>OK</th>
+<td>200</td>
+<td>OK</td>
 </tr>
 <tr>
-<th>401</th>
-<th>Unauthorized</th>
+<td>401</td>
+<td>Unauthorized</td>
 </tr>
 <tr>
-<th>422</th>
-<th>Invalid Request Body</th>
+<td>422</td>
+<td>Invalid Request Body</td>
 </tr>
 </table>
 <h2 id="UpdatingDocumentsviaCoreAPI-Versioningversioning">Versioning<span id="UpdatingDocumentsviaCoreAPI-versioning"></span></h2>
