@@ -3,9 +3,9 @@
 <h2>Endpoint overview ....</h2>
 <p>The following information provides the foundation for you to work with the yuuvis<sup>®</sup> API.</p>
 <ol>
-    <li> <a href="./Admin" target="_blank">Admin - Schema administration endpoints ...</a></li>
-    <li> <a href="./MultiView" target="_blank">MultiView - Rendition services endpoints ...</a></li>
-    <li> <a href="./YADB" target="_blank">YADB - Yet Another Database endpoints ...</a></li>
+    <li> <a href="./Admin">Admin - Schema administration endpoints ...</a></li>
+    <li> <a href="./MultiView">MultiView - Rendition services endpoints ...</a></li>
+    <li> <a href="./YADB">YADB - Yet Another Database endpoints ...</a></li>
 </ol>
 <h2>How to ...</h2>
 <p>The following descriptions provide an introduction to the yuuvis<sup>®</sup> API. Learn how to upload documents (objects) into your centralized storage, retrieve and manage them. If you are new to content services and document management systems, please go through them in the order in which they are listed below. This order represents a logical progression in the knowledge of the product.</p>
@@ -13,42 +13,42 @@
 <ol>
    <!-- 
    <li><a href="https://yuuvis.io/how-to/login" target="_blank">Login to the yuuvis<sup>®</sup> API</a></li>-->
-   <li><a href="./Import-and-store" target="_blank"><b>Import and Store Documents ...</b></a> 
-      (<a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportaSingleDocument" target="_blank">single</a> / <a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode" target="_blank">multiple</a>)
+   <li><a href="./Import-and-store"><b>Import and Store Documents ...</b></a> 
+      (<a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportaSingleDocument">single</a> / <a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">multiple</a>)
    </li>
    <!--
    <ul>
-      <li><a href="./Compound-documents" target="_blank">Compound Documents ...</a></li>
+      <li><a href="./Compound-documents">Compound Documents ...</a></li>
    </ul>
    -->
-   <li><a href="./Retrieve-documents" target="_blank"><b>Retrieve Documents ...</b></a> 
-      (<a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID" target="_blank">via ObjectID</a> / <a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint" target="_blank">search endpoint</a> using <a href="./Query-language" target="_blank">query language</a>)
+   <li><a href="./Retrieve-documents"><b>Retrieve Documents ...</b></a> 
+      (<a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID">via ObjectID</a> / <a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">search endpoint</a> using <a href="./Query-language">query language</a>)
    </li>
-   <li><a href="./Retrieve-history-entries" target="_blank"><b>Retrieve the History Entries of a Document ...</b></a> 
-      (<a href="./Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry" target="_blank">structure</a> / 
-      <a href="./Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument" target="_blank">retrieving entries</a> / 
-      <a href="./Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?" target="_blank">entry types</a>)
+   <li><a href="./Retrieve-history-entries"><b>Retrieve the History Entries of a Document ...</b></a> 
+      (<a href="./Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry">structure</a> / 
+      <a href="./Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument">retrieving entries</a> / 
+      <a href="./Retrieve-history-entries#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?">entry types</a>)
    </li>
-   <li><a href="./Update-documents" target="_blank"><b>Update Documents ...</b></a> 
-      (<a href="./Update-documents#UpdatingDocumentsviaCoreAPI-UpdateMetadata" target="_blank">metadata</a> / 
-      <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-UpdateContent" target="_blank">content</a> / 
-      <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">versioning</a>)
+   <li><a href="./Update-documents"><b>Update Documents ...</b></a> 
+      (<a href="./Update-documents#UpdatingDocumentsviaCoreAPI-UpdateMetadata">metadata</a> / 
+      <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-UpdateContent">content</a> / 
+      <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning">versioning</a>)
    </li>
-   <li><a href="./Delete-documents" target="_blank"><b>Delete Documents ...</b></a> 
-      (<a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaDocument" target="_blank">document</a> / 
-      <a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument" target="_blank">version</a> / 
-      <a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument" target="_blank">link document</a> / 
-      <a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments" target="_blank">compound document</a>)
+   <li><a href="./Delete-documents"><b>Delete Documents ...</b></a> 
+      (<a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaDocument">document</a> / 
+      <a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument">version</a> / 
+      <a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument">link document</a> / 
+      <a href="./Delete-documents#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments">compound document</a>)
    </li> 	
-   <li><a href="./Rendition-requests" target="_blank"><b>Rendition Requests ...</b></a>
-   (<a href="./Rendition-requests#FileTypes" target="_blank">file types</a> / <a href="./Rendition-requests#title-heading" target="_blank">extraction service</a>)</li>
-   <li><a href="./Schema-definition" target="_blank"><b>Schema Definition ...</b></a> 
-   (<a href="./Schema-definition#SchemaDefinition-Endpoints" target="_blank">retrieve, validate and update endpoints</a> /
-         <a href="./Schema-definition#SchemaDefinition-Structure" target="_blank">structure</a>)
+   <li><a href="./Rendition-requests"><b>Rendition Requests ...</b></a>
+   (<a href="./Rendition-requests#FileTypes">file types</a> / <a href="./Rendition-requests#title-heading">extraction service</a>)</li>
+   <li><a href="./Schema-definition"><b>Schema Definition ...</b></a> 
+   (<a href="./Schema-definition#SchemaDefinition-Endpoints">retrieve, validate and update endpoints</a> /
+         <a href="./Schema-definition#SchemaDefinition-Structure">structure</a>)
    </li>      
-   <!-- <li><a href="./Rendition-requests" target="_blank">What are Rendition Requests?</a></li> -->
-   <!-- <li><a href="./Query-language" target="_blank">CMIS-Based Query Language ...</a></li> -->
-   <li><a href="./Glossary" target="_blank"><b>Glossary ...</b></a></li>
+   <!-- <li><a href="./Rendition-requests">What are Rendition Requests?</a></li> -->
+   <!-- <li><a href="./Query-language">CMIS-Based Query Language ...</a></li> -->
+   <li><a href="./Glossary"><b>Glossary ...</b></a></li>
 </ol>
 <!-- <h2>Getting ready ....</h2> -->
 <!-- <p>Just getting started with our yuuvis<sup>®</sup> API, or considering trying it for the first time? We've put together a list of requirements to help you get ready. </br>Dive right in and get started on your own.</p> -->
