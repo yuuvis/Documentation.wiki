@@ -1,17 +1,6 @@
 <h1>How to Retrieve Documents ...</h1>
-<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-file?' target="_blank">yuuvis API, GET document content by ID</a>)</p>
-<p>This "How to" describes various ways to retrieve documents (objects) using the yuuvis<sup>®</sup> API. Note that to be able to access documents (objects), they must already be imported and stored in the system (<a href="https://yuuvis.io/how-to/import" target="_blank">Import and Store Documents (Objects)...</a>).</p>
-<div>
-    <p id="DeletingDocumentsviaCoreAPI-Requirements"><b>Getting Ready</b></p>
-    <ul>
-        <li>Do you have your <a href="https://yuuvis.io/how-to/buildtool" target="_blank">Build tool</a>?</li>
-        <li>Have you configured your client for <a href="https://yuuvis.io/how-to/requests" target="_blank">HTTP requests</a>?</li>
-		<li>Do you have permission to read and delete documents (objects)? Check your subscription.</li>
-		<!-- <li>We currently work on a complete code sample in our Git repository ...</li> -->
-		<li>Check out our <a class="external-link" href="https://github.com/yuuvis" rel="nofollow" target="_blank">Git repository</a>.</li>
-    </ul>
-</div>
-<p id="RetrievingDocumentsviaCoreAPI-TableofContents"><b>Table of Contents</b></p>
+<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-file?' target="_blank">XXXyuuvis API, GET document content by ID</a>)</p>
+<p>This "How to" describes various ways to retrieve documents (objects) using the yuuvis<sup>®</sup> API. Note that to be able to access documents (objects), they must already be imported and stored in the system (<a href="https://yuuvis.io/how-to/import" target="_blank">XXXImport and Store Documents (Objects)...</a>).</p>
 <div>
     <ul>
             <li><a href='#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID'>Retrieving Documents via Object ID</a></li>
@@ -44,26 +33,27 @@ String metadataResponseString = metadataResponse.body().string();</pre>
         .get().build();</pre>
     </div>
 </div>
+<!-- Is this important to mention - the endpoints are not available in our endpoint list  - see also Versioning | Updating Documents by ID -->
+<p>If you want to request a specific version of the document, the endpoint to be called for the documents' metadata change to <code>/dms/objects/{objectId}/versions/{versionNr}</code> and for the documents' content to <code>/dms/objects/{objectId}/versions/{versionNr}/contents/file</code>. Please refer to <a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">"Updating Documents .... | Versioning"</a>
+<p><b>Responses</b></p>
 <table>
 <tr>
 <th>Status Code</th>
 <th>Meaning</th>
 </tr>
 <tr>
-<th>200</th>
-<th>OK</th>
+<td>200</td>
+<td>OK</td>
 </tr>
 <tr>
-<th>401</th>
-<th>Unauthorized</th>
+<td>401</td>
+<td>Unauthorized</td>
 </tr>
 <tr>
-<th>404</th>
-<th>Not Found</th>
+<td>404</td>
+<td>Not Found</td>
 </tr>
 </table>
-<!-- Is this important to mention - the endpoints are not available in our endpoint list  - see also Versioning | Updating Documents by ID -->
-<p>If you want to request a specific version of the document, the endpoint to be called for the documents' metadata change to <code>/dms/objects/{objectId}/versions/{versionNr}</code> and for the documents' content to <code>/dms/objects/{objectId}/versions/{versionNr}/contents/file</code>. Please refer to <a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">"Updating Documents .... | Versioning"</a>
 <h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">Retrieving Documents via Search Endpoint</h2>
 <p>The yuuvis<sup>®</sup> API provides a search endpoint (<code>/dms/objects/search</code>, <a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsSearchPost?' target="_blank">"Search documents by search query"</a> endpoint) that can process search queries written in the proprietary <a href="https://yuuvis.io/how-to/CMIS" rel="nofollow" target="_blank">CMIS-Based Query Language</a>. The search query is sent to the search endpoint in JSON format in the body of a POST request.</p>
 <div style="border-width: 1px;">
@@ -85,16 +75,16 @@ String metadataResponseString = metadataResponse.body().string();</pre>
 <th>Meaning</th>
 </tr>
 <tr>
-<th>200</th>
-<th>OK</th>
+<td>200</td>
+<td>OK</td>
 </tr>
 <tr>
-<th>401</th>
-<th>Unauthorized</th>
+<td>401</td>
+<td>Unauthorized</td>
 </tr>
 <tr>
-<th>422</th>
-<th>Invalid Query</th>
+<td>422</td>
+<td>Invalid Query</td>
 </tr>
 </table>
 <p>To create such a query object programmatically, a JSON library is needed to create the query JSON. You can use <a class="external-link" href="https://www.baeldung.com/java-org-json" rel="nofollow" target="_blank">org.json</a>, and add the following block to your Maven dependencies in the <code>pom.xml</code> of the Java project:</p>
