@@ -29,5 +29,5 @@
               <td>... generates and returns a text rendition of the content version matching the versionNr parameter of the document (object) that matches the objectId parameter.</td>
             </tr>
 </table>
-&rarr; Read about "<a href="./Rendition-requests" target="_blank">What are Rendition Requests?</a>"<br/>
+&rarr; Read about "<a href="./Rendition-requests">What are Rendition Requests?</a>"<br/>
 &rarr; "<a href="https://yuuvis.io/apis//Endpoints/view-api" target="_blank">Try it out ...</a>"
