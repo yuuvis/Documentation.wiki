@@ -1,26 +1,13 @@
 <h1>How to Retrieve the History Entries of a Document ...</h1>
-<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsHistoryByObjectIdGet?' target="_blank">yuuvis API, GET operation for a list of history entries by ID</a>)</p>
+<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsHistoryByObjectIdGet?' target="_blank">XXX yuuvis API, GET operation for a list of history entries by ID</a>)</p>
 <p>This "How to" describes how to retrieve information on actions which have taken place around a document (object). Each action will be provided as single history entry for a stored document (object). In addition, the "How to" briefly describes which history entries are generated for a document (object) in general and what the structure looks like.</p>
 <p>You can use the history of a stored document (object) to trace what actions happened from the creation of the document in the system, meaning the import, to the disappearance of the document from the system, the deletion. This also includes actions such as updating or retrieving the document (object).</p>
 <div>
-    <p id="RetrievingtheHistoryEntriesofaDocument-Requirements"><b>Getting Ready</b></p>
-	<ul>
-        <li>Do you have your <a href="https://yuuvis.io/how-to/buildtool" target="_blank">Build tool</a>?</li>
-        <li>Have you configured your client for <a href="https://yuuvis.io/how-to/requests" target="_blank">HTTP requests</a>?</li>
-		<li>Do you have permission to read and delete documents (objects)? Check your subscription.</li>
-		<!-- <li>We currently work on a complete code sample in our Git repository ...</li> -->
-		<li>Check out our <a class="external-link" href="https://github.com/yuuvis" rel="nofollow" target="_blank">Git repository</a>.</li>
-    </ul>
-</div>
-<div>
-<p id="RetrievingtheHistoryEntriesofaDocument-TableofContents"><b>Table of Contents</b></p>
-    <div>
-        <ul>
-            <li><a href='#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry'>Structure of a History Entry</a></li>
-            <li><a href='#RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument'>Retrieving History Entries of a Document</a></li>
-            <li><a href='#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?'>History Entry Types</a></li>
-        </ul>
-    </div>
+   <ul>
+     <li><a href='#RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry'>Structure of a History Entry</a></li>
+     <li><a href='#RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument'>Retrieving History Entries of a Document</a></li>
+     <li><a href='#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?'>History Entry Types</a></li>
+   </ul>
 </div>
 <h2 id="RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry">Structure of a History Entry</h2>
 <div style="border-width: 1px;">
@@ -96,22 +83,23 @@ System.out.println(response.body().string());</pre>
     </div>
 </div>
 <p>The returned history for a stored document (object) is a list of all history entries.</p>
+<p><b>Responses</b></p>
 <table>
 <tr>
 <th>Status Code</th>
 <th>Meaning</th>
 </tr>
 <tr>
-<th>200</th>
-<th>OK</th>
+<td>200</td>
+<td>OK</td>
 </tr>
 <tr>
-<th>401</th>
-<th>Unauthorized</th>
+<td>401</td>
+<td>Unauthorized</td>
 </tr>
 <tr>
-<th>404</th>
-<th>Not Found</th>
+<td>404</td>
+<td>Not Found</td>
 </tr>
 </table>
 <h2 id="RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?">History Entry Types</h2>
