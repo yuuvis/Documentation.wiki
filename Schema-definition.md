@@ -40,22 +40,23 @@
 }</pre>
             </div>
         </div>
+<p><b>Responses</b></p>
 <table>
 <tr>
 <th>Status Code</th>
 <th>Meaning</th>
 </tr>
 <tr>
-<th>200</th>
-<th>OK</th>
+<td>200</td>
+<td>OK</td>
 </tr>
 <tr>
-<th>401</th>
-<th>Unauthorized</th>
+<td>401</td>
+<td>Unauthorized</td>
 </tr>
 <tr>
-<th>403</th>
-<th>Forbidden</th>
+<td>403</td>
+<td>Forbidden</td>
 </tr>
 </table>
         <h3 id="SchemaDefinition-ValidateSchema">Validate your Schema</h3>
@@ -111,22 +112,23 @@ System.out.println(validationResponseAsString);</pre>
         <h3 id="SchemaDefinition-UpdateSchema">Update your Schema</h3>
         <p>To bring in your schema modifications update your tenant-specific schema using the <a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/post-admin-schema?" target="_blank">"Update the tenant schema"</a> endpoint. This endpoint validates your new schema first, before it will completely overwrite the existing one.<p>
                 <hr>
+<p><b>Responses</b></p>
 <table>
 <tr>
 <th>Status Code</th>
 <th>Meaning</th>
 </tr>
 <tr>
-<th>200</th>
-<th>OK</th>
+<td>200</td>
+<td>OK</td>
 </tr>
 <tr>
-<th>401</th>
-<th>Unauthorized</th>
+<td>401</td>
+<td>Unauthorized</td>
 </tr>
 <tr>
-<th>422</th>
-<th>Schema contains Errors</th>
+<td>422</td>
+<td>Schema contains Errors</td>
 </tr>
 </table>
                 <h2 id="SchemaDefinition-Structure">Schema Structure</h2>
