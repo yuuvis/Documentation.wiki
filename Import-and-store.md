@@ -99,8 +99,8 @@
       <td>Unauthorized</td>
    </tr>
    <tr>
-      <th>404</th>
-      <th>Not Found</th>
+      <td>404</td>
+      <td>Not Found</td>
    </tr>
    <tr>
       <td>422</td>
