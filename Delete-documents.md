@@ -2,7 +2,6 @@
 <p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdDelete?' target="_blank">XXXyuuvis API, DELETE operation</a>)</p>
 <p>This "How to" describes how to delete documents using yuuvis<sup>®</sup> API. This action requires basic knowledge of <a href="https://yuuvis.io/how-to/import">import and store documents</a> using the yuuvis<sup>®</sup> API.</p>
 <div>
-   <p id="DeletingDocumentsviaCoreAPI-TableofContents"><b>Table of Contents</b></p>
    <div>
       <ul>
          <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaDocument'>Deleting a Document</a></li>
