@@ -108,23 +108,26 @@ System.out.println(response.body().string());</pre>
 <p>For the various actions, such as import, retrieve, update, and delete, there are the following history entries:</p>
 <p><strong>Import</strong></p>
 <ul>
-    <li>CREATE_METADATA (only metadata imported)</li>
-    <li>CREATE_METADATA_WITH_CONTENT (metadata and content simultaneously imported)</li>
+    <li>100 - CREATE_METADATA (only metadata - document without document file - imported)</li>
+    <li>CREATE_METADATA_WITH_CONTENT (document including metadata and content simultaneously imported)</li>
 </ul>
 <p><strong>Retrieve</strong></p>
 <ul>
-    <li>GET_CONTENT (only content file retrieved)</li>
-    <li>GET_METADATA (only metadata retrieved)</li>
-    <li>GET_PDF_RENDITION (only PDF rendition of the content file retrieved)</li>
+    <li>400 - GET_CONTENT (content file retrieved)</li>
+    <li>401 - GET_METADATA (metadata retrieved)</li>
+    <li>402 - GET_TEXT_RENDITION (text preview retrieved)</li>
+    <li>403 - GET_PDF_RENDITION (PDF rendition of the content file retrieved)</li>
+    <li>404 - GET_THUMBNAIL_RENDITION (Thumbnail preview has been retrieved)</li>
 </ul>
 <p><strong>Update</strong></p>
 <ul>
-    <li>UPDATE_METADATA (metadata updated)</li>
-    <li>UPDATE_CONTENT (content file updated)</li>
+    <li>300 - UPDATE_METADATA (metadata has been updated)</li>
+    <li>301 - UPDATE_CONTENT (content file has been updated)</li>
+    <li>302 - UPDATE_METADATA_WITH_CONTENT (metadata and content file have been updated)
 </ul>
 <p><strong>Delete</strong></p>
 <ul>
-    <li>DELETE</li>
+    <li>201 - DELETE (content file was deleted)</li>
     <li>MARKED_FOR_DELETION</li>
 </ul>
 <p>If a deletion action is triggered, the document to be deleted is first marked as deleted so that it can no longer be found. Only then are metadata and content file actually deleted, and a corresponding entry is made in the history of the document.</p>
