@@ -1,5 +1,5 @@
 <h1>What are Rendition Requests?</h1>
-<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"<br/>
+<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
 <p>yuuvis® API offers methods to generate renditions from uploaded documents (objects). With the methods available, you can render native files into PDFs, PNG thumbnails, plain text, or receive a summary of an object’s rendition information.
@@ -10,7 +10,7 @@
 </ul>
 
 </p>
-<h2 id="RendtitionHowDoesItWork">How does it work?</h2>
+<h2 id="RendtitionHowDoesItWork">How does it work? <a href="#top">&uarr;</a></h2>
 <p>With yuuvis® API, you have different methods to get a rendition or rendition information via an document’s object ID.</p>
 <ul>
 <li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get PDF rendition</a>" endpoint (GET …/pdf) | 
@@ -26,7 +26,7 @@
 <li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get extraction rendition</a>" endpoint (GET …/extract)
 <p>This request extracts and returns all metadata from the document (object) that matches the object Id you specified in the request.</p></li>
 </ul>
-<h3>Responses</h3>
+<h3>Responses <a href="#top">&uarr;</a></h3>
 <table>
 <tr>
 <th>Status Code</th>
@@ -63,7 +63,7 @@
 }</pre>
     </div>
 -->
-<h2 id=FileTypes>What file types can be passed into the API ...</h2>
+<h2 id=FileTypes>What file types can be passed into the API ... <a href="#top">&uarr;</a></h2>
 <p>...while remaining compatible with the rendering and searching functionalities? </p>
 <p>Rendering (rendition) relies on the TextExtractor service, which decides whether or not to create a rendition based on the suffix of a file (i.e. .txt files can be read and re-rendered, whereas .json files will be ignored). Full-text-searching for file contents also works for a limited variety of supported document formats by our content-analyzer service. It determines, based on the content structure, whether full text indexing is possible. The content-analyzer as well as the rendition service can theoretically be configured to accept additional content types ...</p>
 <div style="border-width: 1px;">
@@ -91,7 +91,7 @@
       </div>
 </div>
 
-<!--<h2>Which native formats can be rendered?</h2>
+<!--<h2>Which native formats can be rendered? <a href="#top">&uarr;</a></h2>
     <p>The rendition service can convert many different file formats, such as MS Office formats, Outlook e-mails, various image formats, etc.</p>
     <table cellspacing="0">
         <colgroup>
@@ -671,7 +671,7 @@
         </tbody>
     </table>
 -->
-<h2 id="ExtractionService">Extraction service</h2>
+<h2 id="ExtractionService">Extraction service <a href="#top">&uarr;</a></h2>
 <p id="Extractionservice-MappingvonEXIF/XMPMetadatenaufgemeinsameOSTags">The extraction service can read out XMP, EXIF and other data from media and Office files. This data is then mapped to OS tags and standardized.</p>
 <ul>
     <li><a href="#Extractionservice-Media-undOffice-Dateien">Media and Office Files</a></li>
@@ -679,7 +679,7 @@
     <li><a href="#Extractionservice-ErläuterungderE-MailAdressformate">Description of E-mail Address Formats</a></li>
     <li><a href="#Extractionservice-KonfigurationderMapping-Liste">Configuring the Mapping List</a></li>
 </ul>
-<h3 id="Extractionservice-Media-undOffice-Dateien">Media and Office Files</h3>
+<h3 id="Extractionservice-Media-undOffice-Dateien">Media and Office Files <a href="#top">&uarr;</a></h3>
 <div>
     <table style="border-collapse: separate; border-spacing: 5px 30px">
         <colgroup>
@@ -1696,7 +1696,7 @@
         </tbody>
     </table>
 </div>
-<h3 id="Extractionservice-Emails">E-Mails</h3>
+<h3 id="Extractionservice-Emails">E-Mails <a href="#top">&uarr;</a></h3>
 <div>
     <table style="border-collapse: separate; border-spacing: 5px 30px">
         <colgroup>
@@ -1893,7 +1893,7 @@
         </tbody>
     </table>
 </div>
-<h3 id="Extractionservice-ErläuterungderE-MailAdressformate">Description of E-mail Address Formats</h3>
+<h3 id="Extractionservice-ErläuterungderE-MailAdressformate">Description of E-mail Address Formats <a href="#top">&uarr;</a></h3>
 <p>For the processing of .msg files, the mappings OS:MailFrom, OS:MailTo, OS:MailCc, OS:MailBcc support different
     formats. All necessary information is extracted from the msg to be able to describe the participating mailboxes in
     the following formats:</p>
@@ -1905,7 +1905,7 @@
 </ul>
 <p>For the processing of .eml files, the above mentioned date are not prefilled and the next position is mapped (e.g.,
     'From' or 'Message-From').</p>
-<h3 id="Extractionservice-KonfigurationderMapping-Liste">Configuring the Mapping List</h3>
+<h3 id="Extractionservice-KonfigurationderMapping-Liste">Configuring the Mapping List <a href="#top">&uarr;</a></h3>
 <p>The mapping is configured in the <code>mapping.lst</code> file. You can add further metadata mappings by making
     additional entries in the <code>mapping.lst</code> file. The use of wildcards (*) is permitted. The mapping of
     metadata follows the first-wins principle, i.e. when processing the metadata of media and Office files, for each OS
