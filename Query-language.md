@@ -9,7 +9,7 @@
    <li>Use * as <em>virtual column list</em> to query all metadata fields</li>
    <li>It is possible to use the <em>SCORE()</em> function in the <em>virtual columns list</em></li>
 </ul>
-<p>The <em>virtual tables requested</em> in the <em>FROM</em> clause correspond to object types of the document management system (DMS)<br>Note that currently only the query of a single object type is supported.</p>
+<p>The <em>virtual tables requested</em> in the <em>FROM</em> clause correspond to object types of the document management system (DMS)<br/>Note that currently only the query of a single object type is supported.</p>
 <p id="CMIS-BasedQueryLanguage-QueryLanguage-TableofContents"><b>Table of Contents</b></p>
 <div>
    <ul>
