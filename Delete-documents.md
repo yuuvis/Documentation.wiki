@@ -7,7 +7,7 @@
          <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaDocument'>Deleting a Document</a></li>
          <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument'>Deleting a Version of a Document</a></li>
          <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument'>Deleting a Link Document</a></li>
-         <!-- <li><a href='#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments'>Deleting Compound Documents</a></li>-->
+         <li><a href='#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments'>Deleting Compound Documents</a></li>
       </ul>
    </div>
 </div>
@@ -57,5 +57,5 @@ Response deleteVersionResponse = client.newCall(deleteVersionRequest).execute();
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument">Deleting a Link Document</h2>
 <p>Stored documents (objects) usually consist of the content file and the metadata record. During the import you can also create so called link document: the <code>contentStreams</code> object refers to existing content in the system. Thus it just refers to an already stored content file but has its own metadata record.</p>
 <p>Note that if you delete such a link document (object) the corresponding content file is deleted in the entire system and is also no longer available for the originally imported document.</p>
-<!-- <h2 id="DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments">Deleting Compound Documents</h2>
-   <p>For deleting compound documents please refer to <a href="https://yuuvis.io/how-to/import/compound">"Compound Documents ..."</a>. It describes what compound documents are and what to consider when deleting compound documents.</p> -->
+<h2 id="DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments">Deleting Compound Documents</h2>
+<p>For deleting compound documents please refer to <a href="./Compound-documents">"Compound Documents ..."</a>. It describes what compound documents are and what to consider when deleting compound documents.</p>
