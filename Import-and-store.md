@@ -5,10 +5,14 @@
    <ul>
       <li>
          <a href='#ImportingDocumentsviaCoreAPI-ImportaSingleDocument'>Importing and Storing a Single Document</a>
-         <ul>
+        <ul>
+        <li><a href='#ImportingDocumentsviaCoreAPI-ImportaSingleDocument'>Import using multipart requests</a>
+          <ul>
             <li><a href='#ImportingDocumentsviaCoreAPI-Request'>Request</a></li>
             <li><a href='#ImportingDocumentsviaCoreAPI-Response'>Response</a></li>
-         </ul>
+          </ul>
+        </li>
+        <li><a href='#TwoPartPartImport'>Import using two HTTP POST requests</a></li>
       </li>
       <li>
          <a href='#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode'>Importing and Storing Multiple Documents in Batch Mode</a>
