@@ -58,7 +58,7 @@ Save your metadata as file (e.g. metadata.json) and use it for the <i>data</i> p
 			<tr>
               <td>GET | Validate content digest by ID</td>
               <td>... validates the content digest for a stored document. Send a request with the <i>objectId</i> which generates a new content digest based on the currently stored document. This newly generated content digest is compared with the formerly generated and stored one.<br/>
-For already imported documents, using the <b>"Store one or more documents"</b> endpoint, a content digest is automatically generated and stored (<a href="https://tools.ietf.org/html/rfc6234" target="_blank">Secure Hash Algorythm, SHA256</a>)<br/></td>
+For already imported documents, using the "Store one or more documents" endpoint, a content digest is automatically generated and stored (<a href="https://tools.ietf.org/html/rfc6234" target="_blank">Secure Hash Algorythm, SHA256</a>)<br/></td>
             </tr>
 			<tr>
               <td>GET | Validate content digest of specified version by ID</td>
@@ -77,15 +77,34 @@ For already imported documents, using the <b>"Store one or more documents"</b> e
             </tr>
 </table>
 <h2 id="EndpointTag_Versioning">Versioning <a href="#endpoint-overview">&uarr;</a></h2>
-        <div>
-            <ul>
-                <li><b>Delete document by ID (specified version) (DEL) </b><br/>... deletes the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.<br/>&rarr; <a href="./Delete-documents">Read about Deleting Documents with the yuuvis<sup>®</sup> API</a></li>
-                <li><b>Get document content by ID (specified version) (GET) </b><br/>... returns the content of the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.</li>
-                <li><b>Get document metadata by ID (specified version) (GET) </b><br/>... returns the metadata of the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.</li>
-                <li><b>Get image rendition (specified version) (GET)</b><br/>... generates and returns a PNG file of the content's first page of version matching the versionNr of the document (object) that matches the objectId parameter. This PNG file is a small preview with the maximum dimensions 256x256.</li>
-                <li><b>Get PDF rendition (specified version) (GET)</b><br/>... generates and returns a PDF rendition of the content version matching the versionNr of the document (object) that matches the objectId parameter.</li>
-                <li><b>Get text rendition (specified version) (GET)</b><br/>... generates and returns a text rendition of the content version matching the versionNr parameter of the document (object) that matches the objectId parameter.</li>
-                <li><b>Validate content digest of specified version by ID (GET) </b><br/>... validates the content digest of the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.</li>
-            </ul>
-        </div>
+            <table>
+			<tr>
+                <td>DEL | Delete document by ID (specified version)</td>
+				<td>... deletes the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.<br/>&rarr; <a href="./Delete-documents">Read about Deleting Documents with the yuuvis<sup>®</sup> API</a></td>
+			</tr>      
+			<tr>
+			<td>GET | Get document content by ID (specified version)</td>
+			<td>... returns the content of the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.</td>
+			</tr>      
+			<tr>
+             <td>GET | Get document metadata by ID (specified version)</td>
+			 <td>... returns the metadata of the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.</td>
+			</tr>      
+			<tr>
+                <td>GET | Get image rendition (specified version)</td>
+				<td>... generates and returns a PNG file of the content's first page of version matching the versionNr of the document (object) that matches the objectId parameter. This PNG file is a small preview with the maximum dimensions 256x256.</td>
+			</tr>      
+			<tr>                
+				<td>GET | Get PDF rendition (specified version)</td>
+				<td>... generates and returns a PDF rendition of the content version matching the versionNr of the document (object) that matches the objectId parameter.</td>
+			</tr>      
+			<tr>
+                <td>GET | Get text rendition (specified version)</td>
+				<td>... generates and returns a text rendition of the content version matching the versionNr parameter of the document (object) that matches the objectId parameter.</td>
+			</tr>      
+			<tr>
+                <td>GET | Validate content digest of specified version by ID</td>
+				<td>... validates the content digest of the version matching the <i>versionNr</i> parameter of the document (object) that matches the <i>objectId</i> parameter.</td>
+			</tr>
+        </table>
 <hr/>
