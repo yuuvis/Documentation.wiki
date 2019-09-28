@@ -14,7 +14,7 @@
 <li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get text rendition</a>" endpoint (GET …/text) | 
     "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get text rendition (specified version)</a>" endpoint (GET …/versions/…/text)
 <p>This request returns a text rendition of the content of the object that matches the object ID you specified in the request.</p></li>
-<li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api" target="_blank">Get extraction rendition</a>" endpoint (GET …/extract)
+<li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get extraction rendition</a>" endpoint (GET …/extract)
 <p>This request extracts and returns all metadata from the document (object) that matches the object Id you specified in the request.</p></li>
 </ul>
 <h3>Responses</h3>
