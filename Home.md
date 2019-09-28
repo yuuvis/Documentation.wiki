@@ -6,7 +6,7 @@
    <li><a href="https://yuuvis.io/" target="_blank">How to Sign Up for the Dev Platform ...</a></li>
    <li><a href="./Quick-start" target="_blank">Quick Start: API Intro Guide ...</a></li>
 </ol>
-<h2>Endpoint overview ....</h2>
+<h2>API Components ....</h2>
 <ol>
     <li> <a href="./Admin">Admin - Schema administration endpoints ...</a></li>
     <li> <a href="./MultiView">MultiView - Rendition services endpoints ...</a></li>
