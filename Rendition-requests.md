@@ -769,7 +769,7 @@
             <tr>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:LastModifiedBy(Typangabe[String]):">Mapping to
-                        OS:LastModifiedBy <br>(type [string]):</p>
+                        OS:LastModifiedBy <br/>(type [string]):</p>
                 </th>
                 <th>
                     <p id="Extractionservice-AbbildungaufOS:CreateDate(Typangabe[Date]):">Mapping to OS:CreateDate <br/>(type
