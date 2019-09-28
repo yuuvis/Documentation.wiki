@@ -57,7 +57,7 @@
 </div>
 <div>
     <p>A history entry is structured like a map, i.e. the entry consists of key-value pairs, whereby a value can also be a key-value pair.</p>
-    <p>Each history entry has an <code>objectId</code> and a <code>referredObjectId</code>. <br> The <code>referredObjectId</code> is the object ID of the document (object) for which the entry was written and the <code>objectId</code> is the object ID of the entry itself.</p>
+    <p>Each history entry has an <code>objectId</code> and a <code>referredObjectId</code>. <br/> The <code>referredObjectId</code> is the object ID of the document (object) for which the entry was written and the <code>objectId</code> is the object ID of the entry itself.</p>
     <p>Furthermore there are <code>properties</code> like <code>createdBy</code>, <code>detail</code> or <code>versionNumber</code>, which indicate in what user context the entry was created, what happened and which version number the corresponding document has after the logged action.</p>
     <p>The time of the action (<code>creationDate</code>) and the associated trace ID (<code>traceId</code>) are also saved to ensure traceability.</p>
 </div>
