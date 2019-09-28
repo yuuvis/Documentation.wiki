@@ -8,6 +8,8 @@
             </ul>
         </div>
         <h2 id="SchemaDefinition-Endpoints">Endpoint Overview</h2>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/admin-api">Try it out - API Component "Admin" ...</a>"<br/>
+&rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
         <div>
             <ul>
                 <li><a href='#SchemaDefinition-RetrieveSchema'>Retrieve your Schema</a></li>
