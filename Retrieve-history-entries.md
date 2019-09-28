@@ -1,5 +1,5 @@
 <h1>How to Retrieve the History Entries of a Document ...</h1>
-<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsHistoryByObjectIdGet?' target="_blank">XXX yuuvis API, GET operation for a list of history entries by ID</a>)</p>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"</p>
 <p>This "How to" describes how to retrieve information on actions which have taken place around a document (object). Each action will be provided as single history entry for a stored document (object). In addition, the "How to" briefly describes which history entries are generated for a document (object) in general and what the structure looks like.</p>
 <p>You can use the history of a stored document (object) to trace what actions happened from the creation of the document in the system, meaning the import, to the disappearance of the document from the system, the deletion. This also includes actions such as updating or retrieving the document (object).</p>
 <div>
@@ -62,7 +62,7 @@
     <p>The time of the action (<code>creationDate</code>) and the associated trace ID (<code>traceId</code>) are also saved to ensure traceability.</p>
 </div>
 <h2 id="RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument">Retrieving History Entries of a Document</h2>
-<p>To retrieve the entire history of a stored document (object), you send a GET request to the URL <code>/dms/objects/{objectId}/history</code> with the <code>objectId</code> (<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsHistoryByObjectIdGet?' target="_blank">"GET operation for a list of history entries by ID"</a>) endpoint).</p>
+<p>To retrieve the entire history of a stored document (object), you send a GET request to the URL <code>/dms/objects/{objectId}/history</code> with the <code>objectId</code> (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"GET operation for a list of history entries by ID"</a>) endpoint).</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Retrieving History Entries of a Document</b></div>
     <div>
