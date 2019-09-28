@@ -27,7 +27,7 @@
    </ul>
 </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document <a href="#top">&uarr;</a></h2>
-<h3 id="MultiPartImport">Import using multipart requests</h3>
+<h3 id="MultiPartImport">Import using multipart requests <a href="#top">&uarr;</a></h3>
 <p>To import and store a document (object), you must have at least the metadata ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is required, optional or not allowed - <a href="./Schema-definition/#SchemaDefinition-DocumentObjectTypeDefinitions">"Document Object Type Definitions, contentStreamAllowed"</a>).</p>
 <p>Format for the metadata file:</p>
 <div style="border-width: 1px;">
@@ -115,7 +115,7 @@
       <td>Invalid Metadata</td>
    </tr>
 </table>
-<h3 id="TwoPartPartImport">Import using two POST requests</h3>
+<h3 id="TwoPartPartImport">Import using two POST requests <a href="#top">&uarr;</a></h3>
 <p>Using the content type <code>'multipart/form-data'</code> with purely binary body parts can be tricky to implement with certain languages or libraries (i.e. C++; JavaScript Axios…). If you are struggling with the multipart requests, you should consider using the alternative import method consisting of two HTTP POST requests, in which metadata is imported first and content is updated to the created object second.</p>
 <p><b>Note</b> that this option is only available if the object you are trying to create is of a type that allows for missing content (<a href="./Schema-definition/#SchemaDefinition-DocumentObjectTypeDefinitions">"Document Object Type Definitions, contentStreamAllowed"</a>).</p>
 <p>To import metadata without content, you simply post the metadata.json file to the <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST Update document index data by ID" endpoint</a>, (<code>/dms/objects</code>) of the yuuvis<sup>®</sup> API. From the response of your HTTP POST request, you retrieve the <code>objectId</code> of your new metadata object.</p>
@@ -222,7 +222,7 @@ public class SimpleTwoPartImport {
 }</pre>
    </div>
 </div>
-<h3 id="ImportingDocumentsviaCoreAPI-Request.1">Request</h3>
+<h3 id="ImportingDocumentsviaCoreAPI-Request.1">Request <a href="#top">&uarr;</a></h3>
 <p>In the multipart body, you create a separate FormDataPart for the content of each object, whose first parameter is the content ID (<code>cid</code>).</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Building a POST Request for a Batch Import</b></div>
@@ -246,7 +246,7 @@ public class SimpleTwoPartImport {
    </div>
 </div>
 <p>The assembly of the request object is identical to the normal import.</p>
-<h3 id="ImportingDocumentsviaCoreAPI-Response.1">Response</h3>
+<h3 id="ImportingDocumentsviaCoreAPI-Response.1">Response <a href="#top">&uarr;</a></h3>
 <p>If successful, the response object contains a multi-element <code>objects</code> list that contains the metadata records of all documents (objects) imported in this batch import.</p>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportCompoundDocuments">Importing Compound Documents <a href="#top">&uarr;</a></h2>
 <p>For importing compound documents please refer to <a href="./Compound-documents">"Compound Documents ..."</a>. It describes what compound documents are and what to consider when importing compound documents.</p>
