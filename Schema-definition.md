@@ -1,5 +1,5 @@
 <h1>Schema definition ...</h1>
-<p>Your personal, tenant-specific schema, consists of unchangeable system properties, and the global schema. It determines the attributes and properties that objects must or may have. This basic information provides details about the general structure of the schema. Note that the mentioned expect a schema in XML format.
+<p id="top">Your personal, tenant-specific schema, consists of unchangeable system properties, and the global schema. It determines the attributes and properties that objects must or may have. This basic information provides details about the general structure of the schema. Note that the mentioned expect a schema in XML format.
     <p>
         <div>
             <ul>
@@ -7,7 +7,7 @@
                 <li><a href='#SchemaDefinition-Structure'>Schema Structure</a></li>
             </ul>
         </div>
-        <h2 id="SchemaDefinition-Endpoints">Endpoint Overview</h2>
+        <h2 id="SchemaDefinition-Endpoints">Endpoint Overview <a href="#top">&uarr;</a></h2>
 <p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/admin-api">Try it out - API Component "Admin" ...</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
         <div>
@@ -17,7 +17,7 @@
                 <li><a href='#SchemaDefinition-UpdateSchema'>Update your Schema</a></li>
             </ul>
         </div>
-        <h3 id="SchemaDefinition-RetrievingtheSchema">Retrieve your Schema</h3>
+        <h3 id="SchemaDefinition-RetrievingtheSchema">Retrieve your Schema <a href="#top">&uarr;</a></h3>
         <p>You can retrieve your schema by sending a GET request to the URL <code>/admin/schema</code> (<a href="https://yuuvis.io/Apis/Endpoints/admin-api">"Get the raw tenant schema"</a> endpoint). This schema contains your tenant-specific, user-defined object types, properties, and so on. It does not contain any system types, meaning you can upload it as it is without the system behaving differently afterwards. Only the version number of the schema and the modification date would change. Underneath the tenant-specific schema lies a preconfigured global schema which can not be be altered. To retrieve a complete schema consisting of the global schema and the additions specific to the tenant of the user that requests it, use <code>/dms/schema</code> (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"Get the applied tenant schema"</a> endpoint).</p>
         <div style="border-width: 1px;">
             <div style="border-bottom-width: 1px;">
@@ -60,7 +60,7 @@
 <td>Forbidden</td>
 </tr>
 </table>
-        <h3 id="SchemaDefinition-ValidateSchema">Validate your Schema</h3>
+        <h3 id="SchemaDefinition-ValidateSchema">Validate your Schema <a href="#top">&uarr;</a></h3>
         <p>You use a POST request for the URL <code>/admin/schema/validate</code> to verify that your modified schema is valid (<a href="https://yuuvis.io/Apis/Endpoints/admin-api">"Validate a schema"</a> endpoint). This requires an XML schema; in the example, under the path <code>./schemaToValidate.xml</code>. The schema is sent as a multipart in the body of the request.</p>
         <div style="border-width: 1px;">
             <div style="border-bottom-width: 1px;"><b>Validating a Schema</b></div>
@@ -109,7 +109,7 @@ System.out.println(validationResponseAsString);</pre>
 }</pre>
             </div>
         </div>
-        <h3 id="SchemaDefinition-UpdateSchema">Update your Schema</h3>
+        <h3 id="SchemaDefinition-UpdateSchema">Update your Schema <a href="#top">&uarr;</a></h3>
         <p>To bring in your schema modifications update your tenant-specific schema using the <a href="https://yuuvis.io/Apis/Endpoints/admin-api"">"Update the tenant schema"</a> endpoint. This endpoint validates your new schema first, before it will completely overwrite the existing one.</p>
 <p><b>Responses</b></p>
 <table>
@@ -130,7 +130,7 @@ System.out.println(validationResponseAsString);</pre>
 <td>Schema contains Errors</td>
 </tr>
 </table>
-                <h2 id="SchemaDefinition-Structure">Schema Structure</h2>
+                <h2 id="SchemaDefinition-Structure">Schema Structure <a href="#top">&uarr;</a></h2>
                 <div>
                     <ul>
                         <li><a href='#SchemaDefinition-Typ-Ids'>Typ-Ids</a></li>
@@ -203,11 +203,11 @@ System.out.println(validationResponseAsString);</pre>
                 <p>By default the maximum number of property definitions in a tenant-specific schema is 20. A system integrator can change this limit via the parameter <code>schema.tenant.properties.limit</code> in the system service. If you want to increase this limit it is recommended to increase the maximum number of fields in your elasticsearch index as well.
                     <br/>
                 </p>
-                <h3 id="SchemaDefinition-Typ-Ids">Typ-Ids</h3>
+                <h3 id="SchemaDefinition-Typ-Ids">Typ-Ids <a href="#top">&uarr;</a></h3>
                 <p>In every property definition and every object type definition the attribute <em>id</em> is required. It is used to identify the object type or property. An id is a string of at most 63 characters and must match the regular expression<b>([a-zA-Z][a-zA-Z0-9]*:)?[a-zA-Z][a-zA-Z0-9]*</b>.</p>
                 <p>Type-ids are also used as the name of the type, e.g. in query operations. Hence, it is recommended to choose meaningful values for type-ids.</p>
                 <p>The part before the ':' is the prefix. In tenant-specific types the prefix is always &quot;ten&quot;+&lt;tenant name&gt;. Almost always you can omit the prefix when designing a schema or importing objects or creating search queries. The prefix is added automatically.</p>
-                <h3 id="SchemaDefinition-PropertyDefinitions">Property Definitions</h3>
+                <h3 id="SchemaDefinition-PropertyDefinitions">Property Definitions <a href="#top">&uarr;</a></h3>
                 <p>All property definitions have the following attributes.</p>
                 <div>
                     <table border="1" cellspacing="50" cellpadding="50">
@@ -429,7 +429,7 @@ System.out.println(validationResponseAsString);</pre>
 </pre>
                     </div>
                 </div>
-                <h3 id="SchemaDefinition-ObjectTypeDefinitions">Object Type Definitions</h3>
+                <h3 id="SchemaDefinition-ObjectTypeDefinitions">Object Type Definitions <a href="#top">&uarr;</a></h3>
                 <p>There are different groups of object type definitions.</p>
                 <ul>
                     <li> document object types</li>
@@ -696,5 +696,5 @@ System.out.println(validationResponseAsString);</pre>
 }</pre>
                     </div>
                 </div>
-                <h3 id="SchemaDefinition-SystemProperties">System Properties</h3>
+                <h3 id="SchemaDefinition-SystemProperties">System Properties <a href="#top">&uarr;</a></h3>
                 <p>In addition to the properties assigned to the object types in the schema, each object type has a set of system properties (e.g. <em>enaio:objectId</em>, <em>enaio:createdBy</em>, <em>enaio:creationDate</em>). The values of system properties are set by the system.</p>
