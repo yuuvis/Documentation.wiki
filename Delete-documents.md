@@ -1,5 +1,4 @@
 <h1>How to Delete Documents ...</h1>
-<p>(<a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'">yuuvis API, DELETE operation</a>)</p>
 <p>This "How to" describes how to delete documents using yuuvis<sup>®</sup> API. This action requires basic knowledge of <a href="https://yuuvis.io/how-to/import">import and store documents</a> using the yuuvis<sup>®</sup> API.</p>
 <div>
    <div>
@@ -10,6 +9,7 @@
          <li><a href='#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments'>Deleting a Compound Document</a></li>
       </ul>
    </div>
+<p>&rarr; "<a href="https://yuuvis.io/apis/">Try it out - API Component - YADB ...</a>"</p>
 </div>
 <hr/>
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteaDocument">Deleting a Document</h2>
