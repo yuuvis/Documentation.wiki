@@ -511,7 +511,7 @@ System.out.println(validationResponseAsString);</pre>
                                 <th>Required</th>
                                 <th>Description</th>
                             </tr>
-                            <tr id="contentStreamAllowed">
+                            <tr>
                                 <td>contentStreamAllowed</td>
                                 <td>Enum</td>
                                 <td>yes</td>
