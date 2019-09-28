@@ -1,5 +1,5 @@
 <h1>How to deal with Compound Documents ...</h1>
-<p>This tutorial is about compound documents and how they are supported by the yuuvis<sup>®</sup> API.</p>
+<p id="top">This tutorial is about compound documents and how they are supported by the yuuvis<sup>®</sup> API.</p>
 <div>
    <ul>
       <li><a href='#CompoundDocuments-Introduction'>Introduction</a></li>
@@ -16,11 +16,11 @@
       </ul>
    </ul>
 </div>
-<h2 id="CompoundDocuments-Introduction">Introduction</h2>
+<h2 id="CompoundDocuments-Introduction">Introduction <a href="#top">&uarr;</a></h2>
 <p>Compound documents are in principle combinations of the binary coding of several individual documents, which can be translated back into the individual documents by means of the intervals (ranges) in which the binary content of individual documents can be found. In this tutorial, a short Java application will be created that will form a simple example compound document and demonstrate the import of these documents. </p>
-<h2 id="CompoundDocuments-StructureofaCompoundDocument">Structure of a Compound Document</h2>
+<h2 id="CompoundDocuments-StructureofaCompoundDocument">Structure of a Compound Document <a href="#top">&uarr;</a></h2>
 <p>Compound documents, like all documents in redline cloud, consist of content and the associated metadata. The content of a compound document consists of the binary content of the documents contained in the compound document, which we will call subdocuments for the sake of simplicity. To ease the retrieval of the individual subdocuments, an additional set of metadata for each subdocument is imported, each with reference to the specific intervals (ranges) of byte indices denoting the location of the content of the subdocument in its respective compound document. In order to learn how to construct a compound document, we must therefore take a look at both the structure of the binary content and the structure of the metadata.</p>
-<h3 id="CompoundDocuments-CreatingtheContent">Creating the Content</h3>
+<h3 id="CompoundDocuments-CreatingtheContent">Creating the Content <a href="#top">&uarr;</a></h3>
 <p>To compose the content of the compound document, we first need the binary content of each subdocument. <code>FileUtils.readFileToByteArray
    (File file)</code> allows you to convert the contents of a file into a <code>ByteArray </code>(transforming it into binary code) that can then be written into our compound document file, or rather its <code>FileOutputStream</code> representation. During that process it's important to save the intervals (ranges) denoting the position of the written <code>ByteArray</code>(s) within the compound document file for each subdocuments' content. To do this, set an auxiliary variable <code>offset</code> to 0 at the beginning of the compound document creation process. For each subdocument added to the compound document, increase <code>offset </code>by the length of the subdocuments' content <code>ByteArray</code>, saving a tuple of the previous and new <code>offset</code> value as the range for the subdocument. That tuple will then be written into the <code>ContentStream</code> object of the subdocuments' metadata.
 </p>
@@ -66,7 +66,7 @@ partialNames[2] = &quot;test2.txt&quot;;
 IOUtils.closeQuietly(bos);</pre>
    </div>
 </div>
-<h3 id="CompoundDocuments-CreatingtheMetadata">Creating the Metadata</h3>
+<h3 id="CompoundDocuments-CreatingtheMetadata">Creating the Metadata <a href="#top">&uarr;</a></h3>
 <p>Once the creation of the compound documents' content is complete, the corresponding metadata for the compound document and its subdocuments has to be generated for the import. The metadata of a compound document itself is no different from the metadata of any regular document - it consists of <code>properties</code> and a <code>contentStreams</code> object pointing to the binary file. The subdocuments, if they are to be imported together with the compound document, copy the <code>contentStreams</code> object of the compound document and add an attribute &quot;<code>range</code>&quot; to it, in which they enter the byte-digit interval recorded during content creation. </p>
 <div class="code panel pdl" style="border-width: 1px;">
    <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Compound Documents and Subdocuments</b></div>
@@ -158,7 +158,7 @@ IOUtils.closeQuietly(bos);</pre>
 }</pre>
    </div>
 </div>
-<h2 id="CompoundDocuments-ImportingCompoundDocuments">Importing Compound Documents</h2>
+<h2 id="CompoundDocuments-ImportingCompoundDocuments">Importing Compound Documents <a href="#top">&uarr;</a></h2>
 <p>Importing a compound document with the yuuvis<sup>®</sup> API works in the same way as <a href="./Import-and-store">regular imports</a> via POST of a multipart body with metadata and content to the endpoint <code>/api/dms/objects</code>.</p>
 <div class="code panel pdl" style="border-width: 1px;">
    <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Importing a Compound Document</b></div>
@@ -178,7 +178,7 @@ Request compoundImportRequest = new Request.Builder()
 Response compoundImportResponse = client.newCall(compoundImportRequest).execute();</pre>
    </div>
 </div>
-<h2 id="CompoundDocuments-ImportingLargeCompoundDocuments">Importing Large Compound Documents</h2>
+<h2 id="CompoundDocuments-ImportingLargeCompoundDocuments">Importing Large Compound Documents <a href="#top">&uarr;</a></h2>
 <p>Importing very large compound documents (5000+ subdocuments) can overload the Core API and cause some of the import operations to fail. Therefore, it is recommended to stage the import of such compound documents in several episodes: First, import the compound document itself as a single document and the <code>contentStreamID</code> and <code>repositoryId</code> are extracted from the response. From there, import the metadata of all subdocuments subsequently in a series of batch imports that limit the amount of subdocuments per import to less than 5000 to avoid overloading. </p>
 <p>When subsequently importing subdocuments, please note that the metadata must be sent in a multipart body when importing the subdocuments, even if this multipart body consists of only one part. </p>
 <div class="code panel pdl" style="border-width: 1px;">
@@ -198,5 +198,5 @@ Request postPartialDocumentImportRequest = new Request.Builder()
 Response postPartialDocumentImportResponse = client.newCall(postPartialDocumentImportRequest).execute();</pre>
    </div>
 </div>
-<h2 id="CompoundDocuments-DeletingCompoundDocuments">Deleting Compound Documents</h2>
+<h2 id="CompoundDocuments-DeletingCompoundDocuments">Deleting Compound Documents <a href="#top">&uarr;</a></h2>
 <p>Compound documents consist of one content document and several subdocuments that reference the content document through a content stream and one or more content ranges. When deleting these documents, it is generally avoided to remove any underlying content that may underlie other subdocuments. The subdocuments can be deleted as required, but the content remains accessible (unlike normal documents). </p>
