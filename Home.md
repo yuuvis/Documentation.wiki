@@ -1,14 +1,18 @@
 <h1>Dive into the yuuvis<sup>®</sup> API</h1>
 <p>The yuuvis<sup>®</sup> API lets you build new or enhance existing information management / document management solutions. Take the time to familiarize yourself with how the yuuvis<sup>®</sup> API works and what it can do for you.</p>
-<h2>Getting started ....</h2>
-XXX
-<h2>Endpoint overview ....</h2>
 <p>The following information provides the foundation for you to work with the yuuvis<sup>®</sup> API.</p>
+<h2>Getting started ....</h2>
+<ol>
+   <li><a href="https://yuuvis.io/" target="_blank">How to Sign Up for the Dev Platform ...</a></li>
+   <li><a href="./Quick-start" target="_blank">Quick Start: API Intro Guide ...</a></li>
+</ol>
+<h2>Endpoint overview ....</h2>
 <ol>
     <li> <a href="./Admin">Admin - Schema administration endpoints ...</a></li>
     <li> <a href="./MultiView">MultiView - Rendition services endpoints ...</a></li>
     <li> <a href="./YADB">YADB - Yet Another Database endpoints ...</a></li>
 </ol>
+&rarr; "<a href="https://yuuvis.io/apis/" target="_blank">Try it out ...</a>"
 <h2>How to ...</h2>
 <p>The following descriptions provide an introduction to the yuuvis<sup>®</sup> API. Learn how to upload documents (objects) into your centralized storage, retrieve and manage them. If you are new to content services and document management systems, please go through them in the order in which they are listed below. This order represents a logical progression in the knowledge of the product.</p>
 <p>Please note that we use Java code samples for our "How to ..." descriptions.</p>
