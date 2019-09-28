@@ -1,19 +1,20 @@
 <h1>What are Rendition Requests?</h1>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"</p>
 <p>yuuvis® API offers methods to generate renditions from uploaded documents (objects). With the methods available, you can render native files into PDFs, PNG thumbnails, plain text, or receive a summary of an object’s rendition information.</p>
 <h2 id="RendtitionHowDoesItWork">How does it work?</h2>
 <p>With yuuvis® API, you have different methods to get a rendition or rendition information via an document’s object ID.</p>
 <ul>
-<li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-pdf" target="_blank">Get PDF rendition</a>" endpoint (GET …/pdf) | 
-    "<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-pdf-version" target="_blank">Get PDF rendition (specified version)</a>" endpoint (GET …/versions/…/pdf)
+<li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get PDF rendition</a>" endpoint (GET …/pdf) | 
+    "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get PDF rendition (specified version)</a>" endpoint (GET …/versions/…/pdf)
 <p>This request returns a PDF rendition of the content of the object that matches the object ID you specified in the request.<br/>
     <b>Note:</b> The returned PDF document cannot be displayed within the Azure portal. Please use another tool, such as Postman, to download the PDF rendition file.</p></li>
-<li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-slide" target="_blank">Get image rendition</a>" endpoint (GET …/slide) | 
-    <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-slide-version" target="_blank">Get image rendition (specified version)</a>" endpoint (GET …/versions/…/slide)
+<li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get image rendition</a>" endpoint (GET …/slide) | 
+    <a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get image rendition (specified version)</a>" endpoint (GET …/versions/…/slide)
 <p>This request returns a PNG rendition of the first page of the content of the object that matches the object ID you specified in the request. This PNG file is a small preview of the document. Its maximum dimensions are 256x256.</p></li>
-<li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-text" target="_blank">Get text rendition</a>" endpoint (GET …/text) | 
-    "<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-text-version" target="_blank">Get text rendition (specified version)</a>" endpoint (GET …/versions/…/text)
+<li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get text rendition</a>" endpoint (GET …/text) | 
+    "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get text rendition (specified version)</a>" endpoint (GET …/versions/…/text)
 <p>This request returns a text rendition of the content of the object that matches the object ID you specified in the request.</p></li>
-<li>"<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/5d3c6b823195864ed1a2d56e?" target="_blank">Get extraction rendition</a>" endpoint (GET …/extract)
+<li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api" target="_blank">Get extraction rendition</a>" endpoint (GET …/extract)
 <p>This request extracts and returns all metadata from the document (object) that matches the object Id you specified in the request.</p></li>
 </ul>
 <h3>Responses</h3>
