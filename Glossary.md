@@ -29,7 +29,7 @@
     <li>
         <div id="Document"><b>Document (object)</b></div>
         <div>Business objects of a type that generally contain a document file in addition to its metadata.
-            <br>Document files can be text documents, e-mails, image files, video, etc.
+            <br/>Document files can be text documents, e-mails, image files, video, etc.
 			<br/>>> <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"Endpoint | Store one or more documents ..."</a></div>
     </li>
 </ul>
