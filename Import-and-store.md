@@ -47,7 +47,7 @@
 <p>A content file can be in different file formats. We recommend to specify the format correctly in the metadata and in the multipart request. If the content type is not specified, it is automatically determined during the content analysis. If the content type determination is not clear or the content analysis is switched off, the content type <code>application/octet-stream</code> is used.</p>
 <p>In the example we have chosen a text file (content-Type: <code>text/plain</code>).</p>
 <h3 id="ImportingDocumentsviaCoreAPI-Request">Request</h3>
-<p>To import and store a document (object) in the system, you send a POST request to the URL <code>/dms/objects</code> with a multipart body consisting of metadata and, if applicable, a content file to be stored (<a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a> endpoint). To construct such a request, use a <code>MultipartBody.Builder()</code>, which allows you to build the request body from several FORM parts as follows.</p>
+<p>To import and store a document (object) in the system, you send a POST request to the URL <code>/dms/objects</code> with a multipart body consisting of metadata and, if applicable, a content file to be stored (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST store one or more documents"</a> endpoint). To construct such a request, use a <code>MultipartBody.Builder()</code>, which allows you to build the request body from several FORM parts as follows.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Building the Multipart Body with OkHttp3</b></div>
    <div>
@@ -109,7 +109,7 @@
    </tr>
 </table>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">Importing and Storing Multiple Documents in Batch Mode</h2>
-<p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a>. <br/>Instead of a single object, the <code>objects</code> list consists of several metadata records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated metadata record in the <code>contentStreams</code> list, which allows metadata to be uniquely assigned to content.</p>
+<p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST store one or more documents"</a>. <br/>Instead of a single object, the <code>objects</code> list consists of several metadata records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated metadata record in the <code>contentStreams</code> list, which allows metadata to be uniquely assigned to content.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>metaDataBatch.json</b></div>
    <div>
