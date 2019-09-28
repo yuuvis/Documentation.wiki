@@ -1,5 +1,5 @@
 <h1>CMIS-Based Query Language</h1>
-<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a> ("POST search documents by search query" endpoint)"<br/>
+<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a> ("POST search documents by search query" endpoint)"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
 <p>The query language based on Content Management Interoperability Services (<a href="https://www.oasis-open.org/standards#cmisv1.1" target="_blank">CMIS</a>) serves to standardize requests using the yuuvis<sup>®</sup> API. It consists of a subset of the <a href="https://en.wikipedia.org/wiki/SQL-92" rel="nofollow" target="_blank">SQL-92 grammar</a>, augmented by a syntax for requesting fulltext. Thus, the CMIS query language provides a relational view of the data. A query is structured as follows ...</p>
@@ -12,7 +12,6 @@
    <li>It is possible to use the <em>SCORE()</em> function in the <em>virtual columns list</em></li>
 </ul>
 <p>The <em>virtual tables requested</em> in the <em>FROM</em> clause correspond to object types of the document management system (DMS)<br/>Note that currently only the query of a single object type is supported.</p>
-<p id="CMIS-BasedQueryLanguage-QueryLanguage-TableofContents"><b>Table of Contents</b></p>
 <div>
    <ul>
       <li><a href='#CMIS-BasedQueryLanguage-SimpleSELECTQueries'>Simple SELECT Queries</a></li>
@@ -25,7 +24,7 @@
       <li><a href='#CMIS-BasedQueryLanguage-Query-JSONformat'>Query - JSON format</a></li>
    </ul>
 </div>
-<h2 id="CMIS-BasedQueryLanguage-SimpleSELECTQueries">Simple SELECT Queries</h2>
+<h2 id="CMIS-BasedQueryLanguage-SimpleSELECTQueries">Simple SELECT Queries <a href="#top">&uarr;</a></h2>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select all objects of type 'email'</b></div>
    <div>
@@ -38,7 +37,7 @@
       <pre>SELECT custno,date FROM invoice;</pre>
    </div>
 </div>
-<h2 id="CMIS-BasedQueryLanguage-QuerieswithAliases">Queries with Aliases<br/></h2>
+<h2 id="CMIS-BasedQueryLanguage-QuerieswithAliases">Queries with Aliases <a href="#top">&uarr;</a></h2>
 <p>Properties can be queried with an alias name. The values of these properties are returned in the result with the alias name. The alias can be specified by a space separated behind the property name or with the key word <b>AS</b> between property name and alias name.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Alias without keyword: Select the customer ID (custno) with alias c and the date (date) with alias d of all invoices (invoice).</b></div>
@@ -52,8 +51,8 @@
       <pre>SELECT custno AS k,date AS d FROM invoice;</pre>
    </div>
 </div>
-<h2 id="CMIS-BasedQueryLanguage-QuerieswithConditions">Queries with Conditions</h2>
-<h3 id="CMIS-BasedQueryLanguage-Examples">Operators and Predicates</h3>
+<h2 id="CMIS-BasedQueryLanguage-QuerieswithConditions">Queries with Conditions <a href="#top">&uarr;</a></h2>
+<h3 id="CMIS-BasedQueryLanguage-Examples">Operators and Predicates <a href="#top">&uarr;</a></h3>
 <p>In the <strong>WHERE</strong> clause, conditions can be formulated and combined with logical operators. The following operators are supported:</p>
 <ul>
    <li>comparison operators: <strong>&lt;</strong>,<strong> &gt;</strong>,<strong> &lt;=</strong>,<strong> &gt;=</strong>,<strong> &lt;&gt;</strong>, <strong>=</strong></li>
@@ -78,7 +77,7 @@
       <pre>SELECT * FROM invoice WHERE (amount&gt;100 OR amount&lt;10) AND lieferant IN (&#39;ACME&#39;,&#39;OS&#39;,&#39;ICH&#39;);</pre>
    </div>
 </div>
-<h3 id="CMIS-BasedQueryLanguage-WildcardExample">Wildcards</h3>
+<h3 id="CMIS-BasedQueryLanguage-WildcardExample">Wildcards <a href="#top">&uarr;</a></h3>
 <p>Wildcard characters are used with the <strong>LIKE</strong> operator. There are two wildcards used in conjunction with the LIKE operator:</p>
 <ul>
    <li>% - The percent sign represents zero, one, or multiple characters</li>
@@ -90,7 +89,7 @@
       <pre>SELECT * FROM invoice WHERE lieferant LIKE &#39;ACM%&#39; AND amount NOT NULL;</pre>
    </div>
 </div>
-<h3 id="CMIS-BasedQueryLanguage-Full-TextSearchExamples">Full-Text Search</h3>
+<h3 id="CMIS-BasedQueryLanguage-Full-TextSearchExamples">Full-Text Search <a href="#top">&uarr;</a></h3>
 <p>At the moment, there is a shortlist of stop words that will <strong>NOT</strong> be indexed.</p>
 <p><b>Some Examples</b></p>
 <table style="width:15%">
@@ -111,7 +110,7 @@
    </tr>
 </table>
 <a href="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/API%20post%20call/stopwords_en-1.txt">
-   <h3>Full list of Stop Words</h3>
+   <h3>Full list of Stop Words <a href="#top">&uarr;</a></h3>
 </a>
 <p>To perform full-text search, use <strong>CONTAINS</strong> in the <strong>WHERE</strong> clause.</p>
 <div style="border-width: 1px;">
@@ -148,7 +147,7 @@
       <pre>SELECT *,SCORE() FROM invoice WHERE status CONTAINS(&#39;reminder discount delay&#39;);</pre>
    </div>
 </div>
-<h2 id="CMIS-BasedQueryLanguage-SortingwithORDERBY">Sorting with ORDER BY</h2>
+<h2 id="CMIS-BasedQueryLanguage-SortingwithORDERBY">Sorting with ORDER BY <a href="#top">&uarr;</a></h2>
 <p>To sort the result list, use the <strong>ORDER BY</strong> clause.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select all invoices (invoice) where the invoice amount (amount) is greater than 1000, with the result list sorted in descending order of the invoice amount.</b></div>
@@ -178,7 +177,7 @@
       <pre>SELECT *,SCORE() s FROM invoice WHERE status CONTAINS(&#39;reminder discount delay&#39;) ORDER BY s ASC;</pre>
    </div>
 </div>
-<h2 id="CMIS-BasedQueryLanguage-Aggregations(COUNT(*),GROUPBY)">Aggregations (COUNT(*), GROUP BY)</h2>
+<h2 id="CMIS-BasedQueryLanguage-Aggregations(COUNT(*),GROUPBY)">Aggregations (COUNT(*), GROUP BY) <a href="#top">&uarr;</a></h2>
 <p>To determine the number of objects with special properties, queries can be aggregated. All objects with the same entry in the field specified after the GROUP BY clause are summarized. The number of objects is returned to the field 'OBJECT_COUNT' without the assignment of aliases.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select the number of objects (enaio:object) with type specification, aggregated by the type of the object.</b></div>
@@ -222,7 +221,7 @@
       <pre>SELECT COUNT(*) c,type FROM enaio:object GROUP BY type ORDER BY c DESC;</pre>
    </div>
 </div>
-<h2 id="CMIS-BasedQueryLanguage-ProvideddatefunctionsinWHEREclause">Provided date functions in WHERE clause</h2>
+<h2 id="CMIS-BasedQueryLanguage-ProvideddatefunctionsinWHEREclause">Provided date functions in WHERE clause <a href="#top">&uarr;</a></h2>
 <p>The query language provides some frequently used time span functions for WHERE clauses.</p>
 <ul>
    <li><strong>today()</strong> - a date field contains a today's date</li>
@@ -249,7 +248,7 @@ SELECT * FROM document WHERE enaio:lastModificationDate IN today() AND enaio:cre
 SELECT COUNT(*) c, enaio:creationDate FROM enaio:object WHERE enaio:creationDate IN thisyear() GROUP BY enaio:creationDate ORDER BY c DESC;</pre>
    </div>
 </div>
-<h2 id="CMIS-BasedQueryLanguage-Queriesoncontentstreamfields">Queries on contentstream fields</h2>
+<h2 id="CMIS-BasedQueryLanguage-Queriesoncontentstreamfields">Queries on contentstream fields <a href="#top">&uarr;</a></h2>
 <p>Additional to property fields of a DMS object, all contentstream fields can be queried in SELECT statements as described above. The following queriable contentstream fields exist:</p>
 <ul>
    <li><strong>contentStreamId</strong>- the ID of the contentstream</li>
@@ -269,7 +268,7 @@ SELECT * FROM document WHERE mimeType&#39;message/rfc822&#39; ORDER BY title DES
 SELECT COUNT(*) c, fileName FROM enaio:object GROUP BY fileName ORDER BY c DESC;</pre>
    </div>
 </div>
-<h2 id="CMIS-BasedQueryLanguage-Query-JSONformat">Query - JSON format</h2>
+<h2 id="CMIS-BasedQueryLanguage-Query-JSONformat">Query - JSON format <a href="#top">&uarr;</a></h2>
 <p>A search can be called by HTTP POST Endpunkt /api/dms/objects/search by giving the following JSON-structure:</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Input JSON with use of parameters</b></div>
@@ -290,7 +289,7 @@ SELECT COUNT(*) c, fileName FROM enaio:object GROUP BY fileName ORDER BY c DESC;
    </div>
 </div>
 <p>The field <em>statement</em> contains the SQL query, <em>skipCount</em> (default: 0) defines the number of skipped objects, from with the <em>maxItems</em> (default: 50) number of found objects will be delivered. This defines the paging of the search call. The field <em>useCache</em> (default: true) defines if caching will be used. Within a default search, all objects marked as deleted will be excluded (<em>DELETED_DOCUMENTS_EXCLUDE</em>). By using the optional field <em>handleDeletedDocuments</em> this behaviour can be changed in including this objects  (<em>DELETED_DOCUMENTS_INCLUDE</em>) or delivering only deleted objects (<em>DELETED_DOCUMENTS_ONLY</em>).</p>
-<h3 id="CMIS-BasedQueryLanguage-Usingofparameters">Using of parameters</h3>
+<h3 id="CMIS-BasedQueryLanguage-Usingofparameters">Using of parameters <a href="#top">&uarr;</a></h3>
 <p>Within a SQL statement two predefined parameters can be referenced. By <em>@userId</em> the ID of the actual user (taken from the user session) and by <em>@userRoles</em> the roles of the actual user (also taken from the user session) can be referenced for replacement at runtime.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Input JSON with use of @userId and @userRoles parameters</b></div>
