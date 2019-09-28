@@ -34,7 +34,7 @@ String metadataResponseString = metadataResponse.body().string();</pre>
     </div>
 </div>
 <!-- Is this important to mention - the endpoints are not available in our endpoint list  - see also Versioning | Updating Documents by ID -->
-<p>If you want to request a specific version of the document, the endpoint to be called for the documents' metadata change to <code>/dms/objects/{objectId}/versions/{versionNr}</code> and for the documents' content to <code>/dms/objects/{objectId}/versions/{versionNr}/contents/file</code>. Please refer to <a href="/Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning">"Updating Documents .... | Versioning"</a>
+<p>If you want to request a specific version of the document, the endpoint to be called for the documents' metadata change to <code>/dms/objects/{objectId}/versions/{versionNr}</code> and for the documents' content to <code>/dms/objects/{objectId}/versions/{versionNr}/contents/file</code>. Please refer to <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning">"Updating Documents .... | Versioning"</a>
 <p><b>Responses</b></p>
 <table>
 <tr>
