@@ -30,4 +30,4 @@
             </tr>
 </table>
 &rarr; Read about "<a href="./Rendition-requests">What are Rendition Requests?</a>"<br/>
-&rarr; "<a href="https://yuuvis.io/apis//Endpoints/view-api" target="_blank">Try it out ...</a>"
+&rarr; "<a href="https://yuuvis.io/apis//Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"
