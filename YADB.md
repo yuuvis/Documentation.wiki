@@ -67,7 +67,7 @@
         </tr>
     </table>
     <hr/>
-    <h2 id="EndpointTag_Schema">Schema  <a href="#endpoint-overview">&uarr;</a></h2> &rarr; Read about "<a href="./Schema-definition">Schema Definition</a>"
+    <h2 id="EndpointTag_Schema">Schema  <a href="#top">&uarr;</a></h2> &rarr; Read about "<a href="./Schema-definition">Schema Definition</a>"
     <br/> &rarr; Further related endpoints see <a href="./Admin">"Schema administration endpoints"</a>
     <br/>
     <table>
@@ -76,7 +76,7 @@
             <td>... returns the applied schema of the tenant (JSON / XML) belonging to you as the logged on user. The applied schema is the tenant schema, enhanced by the global schema and the system properties.</td>
         </tr>
     </table>
-    <h2 id="EndpointTag_Versioning">Versioning <a href="#endpoint-overview">&uarr;</a></h2>
+    <h2 id="EndpointTag_Versioning">Versioning <a href="#top">&uarr;</a></h2>
     <table>
         <tr>
             <td>DEL | Delete document by ID (specified version)</td>
