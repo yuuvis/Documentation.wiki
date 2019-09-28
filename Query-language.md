@@ -1,5 +1,7 @@
 <h1>CMIS-Based Query Language</h1>
-<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsSearchPost?' target="_blank">XXXyuuvis<sup>®</sup> API, POST search documents by search query)</a></p>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a> ("POST search documents by search query" endpoint)"<br/>
+&rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
+<hr/>
 <p>The query language based on Content Management Interoperability Services (<a href="https://www.oasis-open.org/standards#cmisv1.1" target="_blank">CMIS</a>) serves to standardize requests using the yuuvis<sup>®</sup> API. It consists of a subset of the <a href="https://en.wikipedia.org/wiki/SQL-92" rel="nofollow" target="_blank">SQL-92 grammar</a>, augmented by a syntax for requesting fulltext. Thus, the CMIS query language provides a relational view of the data. A query is structured as follows ...</p>
 <p><b>Query structure</b>
    <em>SELECT [virtual column list] FROM [virtual table names] WHERE [<a href='#CMIS-BasedQueryLanguage-QuerieswithConditions'>conditions</a>] ORDER BY [sorting specification]</em>
