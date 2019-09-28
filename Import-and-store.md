@@ -42,7 +42,7 @@
 }</pre>
    </div>
 </div>
-<p>In this example, the schema contains an object type <code>document</code> with the <code>Name</code> property, which may or must have content. <br>The content is referenced in the <code>contentStreams</code> object by specifying a <code>cid</code> (multipart content ID). In the example, the <code>cid</code> references a multipart content with content ID <code>cid_63apple</code>.</p>
+<p>In this example, the schema contains an object type <code>document</code> with the <code>Name</code> property, which may or must have content. <br/>The content is referenced in the <code>contentStreams</code> object by specifying a <code>cid</code> (multipart content ID). In the example, the <code>cid</code> references a multipart content with content ID <code>cid_63apple</code>.</p>
 <p>A content file can be in different file formats. We recommend to specify the format correctly in the metadata and in the multipart request. If the content type is not specified, it is automatically determined during the content analysis. If the content type determination is not clear or the content analysis is switched off, the content type <code>application/octet-stream</code> is used.</p>
 <p>In the example we have chosen a text file (content-Type: <code>text/plain</code>).</p>
 <h3 id="ImportingDocumentsviaCoreAPI-Request">Request</h3>
@@ -61,7 +61,7 @@
         .build();</pre>
    </div>
 </div>
-<p>Use a <code>Request.Builder()</code> to create a request object with the multipart body, headers, and the URL. <br> The header <em>Ocp-Apim-Subscription-Key</em> is necessary because it contains the user information to access the endpoint.</p>
+<p>Use a <code>Request.Builder()</code> to create a request object with the multipart body, headers, and the URL. <br/> The header <em>Ocp-Apim-Subscription-Key</em> is necessary because it contains the user information to access the endpoint.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Building a POST Request for an Import</b></div>
    <div>
@@ -108,7 +108,7 @@
    </tr>
 </table>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">Importing and Storing Multiple Documents in Batch Mode</h2>
-<p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a>. <br>Instead of a single object, the <code>objects</code> list consists of several metadata records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated metadata record in the <code>contentStreams</code> list, which allows metadata to be uniquely assigned to content.</p>
+<p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"POST store one or more documents"</a>. <br/>Instead of a single object, the <code>objects</code> list consists of several metadata records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated metadata record in the <code>contentStreams</code> list, which allows metadata to be uniquely assigned to content.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>metaDataBatch.json</b></div>
    <div>
