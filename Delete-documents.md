@@ -1,5 +1,5 @@
 <h1>How to Delete Documents ...</h1>
-<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdDelete?' target="_blank">XXXyuuvis API, DELETE operation</a>)</p>
+<p>(<a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'">yuuvis API, DELETE operation</a>)</p>
 <p>This "How to" describes how to delete documents using yuuvis<sup>®</sup> API. This action requires basic knowledge of <a href="https://yuuvis.io/how-to/import">import and store documents</a> using the yuuvis<sup>®</sup> API.</p>
 <div>
    <div>
@@ -13,7 +13,7 @@
 </div>
 <hr/>
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteaDocument">Deleting a Document</h2>
-<p>To delete a document from the system, you send a DELETE request to the URL <code>/dms/objects/{objectId}</code> using the corresponding <i>objectId</i> (<a href= "https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdDelete?" target="_blank">"Delete document by ID"</a> endpoint). <br/> Your request will delete the metadata record and, if present, the content file itself.</p>
+<p>To delete a document from the system, you send a DELETE request to the URL <code>/dms/objects/{objectId}</code> using the corresponding <i>objectId</i> (<a href= "https://yuuvis.io/Apis/Endpoints/dms-core-api">"Delete document by ID"</a> endpoint). <br/> Your request will delete the metadata record and, if present, the content file itself.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Deleting a Document</b></div>
    <div>
