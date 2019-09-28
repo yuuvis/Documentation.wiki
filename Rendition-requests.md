@@ -1,6 +1,13 @@
 <h1>What are Rendition Requests?</h1>
 <p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"</p>
-<p>yuuvis® API offers methods to generate renditions from uploaded documents (objects). With the methods available, you can render native files into PDFs, PNG thumbnails, plain text, or receive a summary of an object’s rendition information.</p>
+<p>yuuvis® API offers methods to generate renditions from uploaded documents (objects). With the methods available, you can render native files into PDFs, PNG thumbnails, plain text, or receive a summary of an object’s rendition information.
+<ul>
+<li><a href="#RendtitionHowDoesItWork">How does it work?</a></li>
+<li><a href="#FileTypes">What file types can be passed into the API ...</a></li>
+<li><a href="#ExtractionService">Extraction service</a></li>
+</ul>
+
+</p>
 <h2 id="RendtitionHowDoesItWork">How does it work?</h2>
 <p>With yuuvis® API, you have different methods to get a rendition or rendition information via an document’s object ID.</p>
 <ul>
@@ -662,19 +669,15 @@
         </tbody>
     </table>
 -->
-<h2 id="title-heading">Extraction service</h2>
-<p>The extraction service can read out XMP, EXIF and other data from media and Office files. This data is then mapped to
-    OS tags. and standardized.</p>
-<h3 id="Extractionservice-MappingvonEXIF/XMPMetadatenaufgemeinsameOSTags">Mapping of EXIF and XMP metadata to OS tags
-</h3>
+<h2 id="ExtractionService">Extraction service</h2>
+<p id="Extractionservice-MappingvonEXIF/XMPMetadatenaufgemeinsameOSTags">The extraction service can read out XMP, EXIF and other data from media and Office files. This data is then mapped to OS tags and standardized.</p>
 <ul>
     <li><a href="#Extractionservice-Media-undOffice-Dateien">Media and Office Files</a></li>
     <li><a href="#Extractionservice-Emails">E-Mails</a></li>
     <li><a href="#Extractionservice-ErläuterungderE-MailAdressformate">Description of E-mail Address Formats</a></li>
     <li><a href="#Extractionservice-KonfigurationderMapping-Liste">Configuring the Mapping List</a></li>
 </ul>
-<p>The extraction service offers the following mappings of EXIF and XMP metadata to standard OS tags:</p>
-<h4 id="Extractionservice-Media-undOffice-Dateien">Media and Office Files</h4>
+<h3 id="Extractionservice-Media-undOffice-Dateien">Media and Office Files</h3>
 <div>
     <table style="border-collapse: separate; border-spacing: 5px 30px">
         <colgroup>
@@ -1691,7 +1694,7 @@
         </tbody>
     </table>
 </div>
-<h4 id="Extractionservice-Emails">E-Mails</h4>
+<h3 id="Extractionservice-Emails">E-Mails</h3>
 <div>
     <table style="border-collapse: separate; border-spacing: 5px 30px">
         <colgroup>
@@ -1888,7 +1891,7 @@
         </tbody>
     </table>
 </div>
-<h4 id="Extractionservice-ErläuterungderE-MailAdressformate">Description of E-mail Address Formats</h4>
+<h3 id="Extractionservice-ErläuterungderE-MailAdressformate">Description of E-mail Address Formats</h3>
 <p>For the processing of .msg files, the mappings OS:MailFrom, OS:MailTo, OS:MailCc, OS:MailBcc support different
     formats. All necessary information is extracted from the msg to be able to describe the participating mailboxes in
     the following formats:</p>
@@ -1900,7 +1903,7 @@
 </ul>
 <p>For the processing of .eml files, the above mentioned date are not prefilled and the next position is mapped (e.g.,
     'From' or 'Message-From').</p>
-<h4 id="Extractionservice-KonfigurationderMapping-Liste">Configuring the Mapping List</h4>
+<h3 id="Extractionservice-KonfigurationderMapping-Liste">Configuring the Mapping List</h3>
 <p>The mapping is configured in the <code>mapping.lst</code> file. You can add further metadata mappings by making
     additional entries in the <code>mapping.lst</code> file. The use of wildcards (*) is permitted. The mapping of
     metadata follows the first-wins principle, i.e. when processing the metadata of media and Office files, for each OS
