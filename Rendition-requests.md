@@ -4,7 +4,7 @@
 <ul>
 <li><a href="#RendtitionHowDoesItWork">How does it work?</a></li>
 <li><a href="#FileTypes">What file types can be passed into the API ...</a></li>
-<li><a href="#ExtractionService">Extraction service</a></li>
+<li><a href="#ExtractionService">Extraction service / mapping</a></li>
 </ul>
 
 </p>
