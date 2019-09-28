@@ -1,6 +1,6 @@
 <h1>yuuvis<sup>®</sup> API Intro Guide</h1>
-<p>Your blueprint to creating customized document management solutions quickly.</p>
-<h2>First things first...</h2>
+<p id="top">Your blueprint to creating customized document management solutions quickly.</p>
+<h2>First things first... <a href="#top">&uarr;</a></h2>
 <ol>
 <li style="padding-bottom:1%;">To get started with using the yuuvis API® you will need to add something to your instance, for this we will use the Postman App. If you don't have Postman already, you can download it here <a href="https://www.getpostman.com/downloads/" target="_blank">https://www.getpostman.com/downloads/</a><br/></li>
 <li>Next head over to our GitHub page <a href="https://github.com/yuuvis/Postman">https://github.com/yuuvis/Postman</a>; Fork it and Clone it. Or you can simply download the Zip file.<br/></li>
@@ -99,7 +99,7 @@ cid_63apple - is the Content-ID ("cid": "cid_63apple") in the contentStreams par
 <li>When you are ready, hit the send button and you will receive a 200 OK response status as well as the response content you searched for. <b>(8)</b> Congrats!!!<br/><br/><img src="https://user-images.githubusercontent.com/52103966/65373071-9a095580-dc78-11e9-9a38-dd7d6fe105b6.png" alt="figure 8"><br/><br/></li>
 </ol>
 <br/><p>Now that you've successfully created your first document object inside of yuuvis®, and tested it in the yuuvis<sup>®</sup> developer's portal, you should be ready to jump into testing the other available endpoints. Just like the above example, you'll find plenty of query information to help you along.</p>
-<h3>If you get stuck</h3>
+<h3>If you get stuck <a href="#top">&uarr;</a></h3>
 <p><b>Online:</b> Visit #tech-support at <a href="http://bit.ly/joinyuuvisonslack">http://bit.ly/joinyuuvisonslack</a></p>
 <p><b>At the Hackathon:</b> Come see one of our experts over at the yuuvis<sup>®</sup> Help Table</p>
 <p>Good Luck!<br/>
