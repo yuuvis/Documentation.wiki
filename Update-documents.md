@@ -33,7 +33,7 @@
     </div>
 </div>
 <p>The response returns the full, modified metadata with a new version number.</p>
-<p><b>Important</b><br>
+<p><b>Important</b><br/>
 Most of the system properties cannot be updated or are updated automatically. If the new metadata contains these properties, their values must match the values of the current version. Hence you can retrieve the current metadata using the <b>"GET document metadata by ID"</b> endpoint first, to use the result. Edit some properties and post it again using this endpoint.</p>
 
 <h3 id="UpdatingDocumentsviaCoreAPI-UpdateContent">Updating Content</h3>
