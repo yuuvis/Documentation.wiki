@@ -1,5 +1,5 @@
 <h1>How to Retrieve Documents ...</h1>
-<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"<br/>
+<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
 <p>This "How to" describes various ways to retrieve documents (objects) using the yuuvis<sup>®</sup> API. Note that to be able to access documents (objects), they must already be imported and stored in the system (<a href="./import-and-store">Import and Store Documents (Objects) ...</a>).</p>
@@ -9,7 +9,7 @@
             <li><a href='#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint'>Retrieving Documents via Search Endpoint</a></li>
     </ul>
 </div>
-<h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID">Retrieving Documents via Object ID</h2>
+<h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID">Retrieving Documents via Object ID <a href="#top">&uarr;</a></h2>
 <p>The direct access to a document (object) takes place via its unique identifier - the <i>objectId</i>.</p> 
 <p>To retrieve the current version of the document's metadata in JSON format, you send a GET request to the URL <code>/dms/objects/{objectId}</code> (<a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>Get document metadata by ID</a> endpoint).</p>
 <div style="border-width: 1px;">
@@ -56,7 +56,7 @@ String metadataResponseString = metadataResponse.body().string();</pre>
 <td>Not Found</td>
 </tr>
 </table>
-<h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">Retrieving Documents via Search Endpoint</h2>
+<h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">Retrieving Documents via Search Endpoint <a href="#top">&uarr;</a></h2>
 <p>The yuuvis<sup>®</sup> API provides a search endpoint (<code>/dms/objects/search</code>, <a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"Search documents by search query"</a> endpoint) that can process search queries written in the proprietary <a href="./Query-language">CMIS-Based Query Language</a>. The search query is sent to the search endpoint in JSON format in the body of a POST request.</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Query in JSON Format</b></div>
