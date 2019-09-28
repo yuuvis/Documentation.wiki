@@ -17,6 +17,7 @@
             <li><a href='#ImportingDocumentsviaCoreAPI-Response.1'>Response</a></li>
          </ul>
       </li>
+    <li><a href="#ImportingDocumentsviaCoreAPI-ImportCompoundDocuments">Importing Compound Documents</a></li>
    </ul>
 </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document</h2>
@@ -168,3 +169,5 @@
 <p>The assembly of the request object is identical to the normal import.</p>
 <h3 id="ImportingDocumentsviaCoreAPI-Response.1">Response</h3>
 <p>If successful, the response object contains a multi-element <code>objects</code> list that contains the metadata records of all documents (objects) imported in this batch import.</p>
+<h2 id="ImportingDocumentsviaCoreAPI-ImportCompoundDocuments">Importing Compound Documents</h2>
+<p>For importing compound documents please refer to <a href="./Compound-documents">"Compound Documents ..."</a>. It describes what compound documents are and what to consider when importing compound documents.</p>
