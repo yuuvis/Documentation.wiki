@@ -1,5 +1,5 @@
 <h1>How to Retrieve the History Entries of a Document ...</h1>
-<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"<br/>
+<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
 <p>This "How to" describes how to retrieve information on actions which have taken place around a document (object). Each action will be provided as single history entry for a stored document (object). In addition, the "How to" briefly describes which history entries are generated for a document (object) in general and what the structure looks like.</p>
@@ -11,7 +11,7 @@
      <li><a href='#RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?'>History Entry Types</a></li>
    </ul>
 </div>
-<h2 id="RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry">Structure of a History Entry</h2>
+<h2 id="RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry">Structure of a History Entry <a href="#top">&uarr;</a></h2>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>How does the structure looks like ... </b></div>
     <div>
@@ -63,7 +63,7 @@
     <p>Furthermore there are <code>properties</code> like <code>createdBy</code>, <code>detail</code> or <code>versionNumber</code>, which indicate in what user context the entry was created, what happened and which version number the corresponding document has after the logged action.</p>
     <p>The time of the action (<code>creationDate</code>) and the associated trace ID (<code>traceId</code>) are also saved to ensure traceability.</p>
 </div>
-<h2 id="RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument">Retrieving History Entries of a Document</h2>
+<h2 id="RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument">Retrieving History Entries of a Document <a href="#top">&uarr;</a></h2>
 <p>To retrieve the entire history of a stored document (object), you send a GET request to the URL <code>/dms/objects/{objectId}/history</code> with the <code>objectId</code> (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"GET operation for a list of history entries by ID"</a>) endpoint).</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Retrieving History Entries of a Document</b></div>
@@ -104,7 +104,7 @@ System.out.println(response.body().string());</pre>
 <td>Not Found</td>
 </tr>
 </table>
-<h2 id="RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?">History Entry Types</h2>
+<h2 id="RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?">History Entry Types <a href="#top">&uarr;</a></h2>
 <p>For the various actions, such as import, retrieve, update, and delete, there are the following history entries:</p>
 <p><strong>Import</strong></p>
 <ul>
