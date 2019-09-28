@@ -159,7 +159,7 @@ IOUtils.closeQuietly(bos);</pre>
    </div>
 </div>
 <h2 id="CompoundDocuments-ImportingCompoundDocuments">Importing Compound Documents</h2>
-<p>Importing a compound document with the DMS API works in the same way as <a href="Importing-Documents-via-Core-API_20744884.html">regular imports</a> via POST of a multipart body with metadata and content to the endpoint <code>/api/dms/objects</code>.</p>
+<p>Importing a compound document with the DMS API works in the same way as <a href="./Import-and-store">regular imports</a> via POST of a multipart body with metadata and content to the endpoint <code>/api/dms/objects</code>.</p>
 <div class="code panel pdl" style="border-width: 1px;">
    <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Importing a Compound Document</b></div>
    <div class="codeContent panelContent pdl">
