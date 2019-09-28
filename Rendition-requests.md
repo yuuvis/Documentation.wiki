@@ -1,5 +1,7 @@
 <h1>What are Rendition Requests?</h1>
-<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"</p>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"<br/>
+&rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
+<hr/>
 <p>yuuvis® API offers methods to generate renditions from uploaded documents (objects). With the methods available, you can render native files into PDFs, PNG thumbnails, plain text, or receive a summary of an object’s rendition information.
 <ul>
 <li><a href="#RendtitionHowDoesItWork">How does it work?</a></li>
