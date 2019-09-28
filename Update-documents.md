@@ -1,5 +1,7 @@
 <h1>How to Update Documents ....</h1>
-<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"</p>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"<br/>
+&rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
+<hr/>
 <p>This "How to" describes how to update documents (objects) in your schema using yuuvis<sup>®</sup> API operations.</p>
     <div>
         <ul>
