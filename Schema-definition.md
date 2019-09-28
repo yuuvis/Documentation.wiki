@@ -7,7 +7,6 @@
                 <li><a href='#SchemaDefinition-Structure'>Schema Structure</a></li>
             </ul>
         </div>
-        <hr/>
         <h2 id="SchemaDefinition-Endpoints">Endpoint Overview</h2>
         <div>
             <ul>
