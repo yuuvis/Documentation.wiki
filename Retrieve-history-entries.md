@@ -128,6 +128,6 @@ System.out.println(response.body().string());</pre>
 <p><strong>Delete</strong></p>
 <ul>
     <li>201 - DELETE (content file was deleted)</li>
-    <li>MARKED_FOR_DELETION</li>
+    <li>202 - MARKED_FOR_DELETION</li>
 </ul>
 <p>If a deletion action is triggered, the document to be deleted is first marked as deleted so that it can no longer be found. Only then are metadata and content file actually deleted, and a corresponding entry is made in the history of the document.</p>
