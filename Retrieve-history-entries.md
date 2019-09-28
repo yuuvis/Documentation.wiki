@@ -109,7 +109,7 @@ System.out.println(response.body().string());</pre>
 <p><strong>Import</strong></p>
 <ul>
     <li>100 - CREATE_METADATA (only metadata - document without document file - imported)</li>
-    <li>CREATE_METADATA_WITH_CONTENT (document including metadata and content simultaneously imported)</li>
+    <li>101 - CREATE_METADATA_WITH_CONTENT (document including metadata and content simultaneously imported)</li>
 </ul>
 <p><strong>Retrieve</strong></p>
 <ul>
