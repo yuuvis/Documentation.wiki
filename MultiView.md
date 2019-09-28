@@ -1,4 +1,8 @@
 <h1 id="MultiView">Rendition services endpoints</h1>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"<br/>
+&rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a><br/>
+&rarr; Read about "<a href="./Rendition-requests">What are Rendition Requests?</a>"</p>
+<hr/>
 <table>
             <tr>
               <td>GET | Extraction rendition</td>
@@ -29,5 +33,3 @@
               <td>... generates and returns a text rendition of the content version matching the versionNr parameter of the document (object) that matches the objectId parameter.</td>
             </tr>
 </table>
-&rarr; Read about "<a href="./Rendition-requests">What are Rendition Requests?</a>"<br/>
-&rarr; "<a href="https://yuuvis.io/apis//Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"
