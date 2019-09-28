@@ -1,6 +1,6 @@
 <h1>How to Retrieve Documents ...</h1>
-<p>(<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-file?' target="_blank">XXXyuuvis API, GET document content by ID</a>)</p>
-<p>This "How to" describes various ways to retrieve documents (objects) using the yuuvis<sup>®</sup> API. Note that to be able to access documents (objects), they must already be imported and stored in the system (<a href="https://yuuvis.io/how-to/import" target="_blank">XXXImport and Store Documents (Objects)...</a>).</p>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"</p>
+<p>This "How to" describes various ways to retrieve documents (objects) using the yuuvis<sup>®</sup> API. Note that to be able to access documents (objects), they must already be imported and stored in the system (<a href="./import-and-store">Import and Store Documents (Objects)...</a>).</p>
 <div>
     <ul>
             <li><a href='#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID'>Retrieving Documents via Object ID</a></li>
@@ -9,7 +9,7 @@
 </div>
 <h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID">Retrieving Documents via Object ID</h2>
 <p>The direct access to a document (object) takes place via its unique identifier - the <i>objectId</i>.</p> 
-<p>To retrieve the current version of the document's metadata in JSON format, you send a GET request to the URL <code>/dms/objects/{objectId}</code> (<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsByObjectIdGet?' target="_blank">Get document metadata by ID</a> endpoint).</p>
+<p>To retrieve the current version of the document's metadata in JSON format, you send a GET request to the URL <code>/dms/objects/{objectId}</code> (<a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>Get document metadata by ID</a> endpoint).</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Retrieving Current metadata</b></div>
     <div>
@@ -23,7 +23,7 @@ String metadataResponseString = metadataResponse.body().string();</pre>
     </div>
 </div>
 <p></p>
-<p>To retrieve the current content file of a document (object), you send a GET request to the URL <code>/dms/objects/{objectId}/contents/file</code> (<a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-file?' target="_blank">GET document content by ID</a> endpoint).</p>
+<p>To retrieve the current content file of a document (object), you send a GET request to the URL <code>/dms/objects/{objectId}/contents/file</code> (<a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>GET document content by ID</a> endpoint).</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Retrieving Current Content File</b></div>
     <div>
@@ -34,7 +34,7 @@ String metadataResponseString = metadataResponse.body().string();</pre>
     </div>
 </div>
 <!-- Is this important to mention - the endpoints are not available in our endpoint list  - see also Versioning | Updating Documents by ID -->
-<p>If you want to request a specific version of the document, the endpoint to be called for the documents' metadata change to <code>/dms/objects/{objectId}/versions/{versionNr}</code> and for the documents' content to <code>/dms/objects/{objectId}/versions/{versionNr}/contents/file</code>. Please refer to <a href="https://yuuvis.io/how-to/update#UpdatingDocumentsviaCoreAPI-Versioningversioning" target="_blank">"Updating Documents .... | Versioning"</a>
+<p>If you want to request a specific version of the document, the endpoint to be called for the documents' metadata change to <code>/dms/objects/{objectId}/versions/{versionNr}</code> and for the documents' content to <code>/dms/objects/{objectId}/versions/{versionNr}/contents/file</code>. Please refer to <a href="/Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning">"Updating Documents .... | Versioning"</a>
 <p><b>Responses</b></p>
 <table>
 <tr>
@@ -55,7 +55,7 @@ String metadataResponseString = metadataResponse.body().string();</pre>
 </tr>
 </table>
 <h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">Retrieving Documents via Search Endpoint</h2>
-<p>The yuuvis<sup>®</sup> API provides a search endpoint (<code>/dms/objects/search</code>, <a href='https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsSearchPost?' target="_blank">"Search documents by search query"</a> endpoint) that can process search queries written in the proprietary <a href="https://yuuvis.io/how-to/CMIS" rel="nofollow" target="_blank">CMIS-Based Query Language</a>. The search query is sent to the search endpoint in JSON format in the body of a POST request.</p>
+<p>The yuuvis<sup>®</sup> API provides a search endpoint (<code>/dms/objects/search</code>, <a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"Search documents by search query"</a> endpoint) that can process search queries written in the proprietary <a href="./Query-language">CMIS-Based Query Language</a>. The search query is sent to the search endpoint in JSON format in the body of a POST request.</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Query in JSON Format</b></div>
     <div>
