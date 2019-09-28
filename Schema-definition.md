@@ -7,7 +7,7 @@
                 <li><a href='#SchemaDefinition-Structure'>Schema Structure</a></li>
             </ul>
         </div>
-        <hr>
+        <hr/>
         <h2 id="SchemaDefinition-Endpoints">Endpoint Overview</h2>
         <div>
             <ul>
@@ -108,10 +108,8 @@ System.out.println(validationResponseAsString);</pre>
 }</pre>
             </div>
         </div>
-
         <h3 id="SchemaDefinition-UpdateSchema">Update your Schema</h3>
-        <p>To bring in your schema modifications update your tenant-specific schema using the <a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/post-admin-schema?" target="_blank">"Update the tenant schema"</a> endpoint. This endpoint validates your new schema first, before it will completely overwrite the existing one.<p>
-                <hr>
+        <p>To bring in your schema modifications update your tenant-specific schema using the <a href="https://yuuvis.io/docs/services/yuuvis-admin/operations/post-admin-schema?" target="_blank">"Update the tenant schema"</a> endpoint. This endpoint validates your new schema first, before it will completely overwrite the existing one.</p>
 <p><b>Responses</b></p>
 <table>
 <tr>
