@@ -1,4 +1,8 @@
 <h1 id="Admin">Schema administration endpoints</h1>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/admin-api">Try it out - API Component "Admin" ...</a>"<br/>
+&rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a><br/>
+&rarr; Read about "<a href="./Schema-definition">Schema Definition</a>"</p>
+<hr/>
 <table>
             <tr>
               <td>GET | Retrieve your Schema</td>
@@ -13,6 +17,3 @@
               <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place</td>
             </tr>
 </table>
-&rarr; Read about "<a href="./Schema-definition">Schema Definition</a>"<br/>
-&rarr; "<a href="https://yuuvis.io/apis/endpoints/yuuvis-admin-api" target="_blank">Try it out ...</a>"
-<hr/>
