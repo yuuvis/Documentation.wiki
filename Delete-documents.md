@@ -7,7 +7,7 @@
          <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaDocument'>Deleting a Document</a></li>
          <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument'>Deleting a Version of a Document</a></li>
          <li><a href='#DeletingDocumentsviaCoreAPI-DeleteaReferencingDocument'>Deleting a Link Document</a></li>
-         <li><a href='#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments'>Deleting Compound Documents</a></li>
+         <li><a href='#DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments'>Deleting a Compound Document</a></li>
       </ul>
    </div>
 </div>
