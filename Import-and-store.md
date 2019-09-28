@@ -22,7 +22,7 @@
 </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document</h2>
 <h3 id="MultiPartImport">Import using multipart requests</h3>
-<p>To import and store a document (object), you must have at least the metadata ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is required, optional or not allowed - <a href="./Schema-definition/#contentStreamAllowed">"Object Type Definitions"</a>).</p>
+<p>To import and store a document (object), you must have at least the metadata ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is required, optional or not allowed - <a href="./Schema-definition/#SchemaDefinition-DocumentObjectTypeDefinitions">"Document Object Type Definitions, contentStreamAllowed"</a>).</p>
 <p>Format for the metadata file:</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>metaData.json</b></div>
@@ -110,7 +110,7 @@
    </tr>
 </table>
 <h3 id="TwoPartPartImport">Import using two HTTP POST requests</h3>
-<p>Using the content type <code>'multipart/form-data'</code> with purely binary body parts can be tricky to implement with certain languages or libraries (i.e. C++; JavaScript Axios…). If you are struggling with the multipart requests, you should consider using our alternative import method consisting of two HTTP POST requests, in which metadata is imported first and content is updated to the created object second. Be aware that this option is only available if the object you are trying to create is of a type that allows for missing content (<a href="./Schema-definition/#contentStreamAllowed">"Object Type Definitions"</a>)</p>
+<p>Using the content type <code>'multipart/form-data'</code> with purely binary body parts can be tricky to implement with certain languages or libraries (i.e. C++; JavaScript Axios…). If you are struggling with the multipart requests, you should consider using our alternative import method consisting of two HTTP POST requests, in which metadata is imported first and content is updated to the created object second. Be aware that this option is only available if the object you are trying to create is of a type that allows for missing content (<a href="./Schema-definition/#SchemaDefinition-DocumentObjectTypeDefinitions">"Document Object Type Definitions, contentStreamAllowed"</a>)</p>
 
 <p>To import metadata without content, we simply post the metadata .json file to the /dms/objects endpoint of the yuuvis® API. From the response of our HTTP POST request, we retrieve the objectId of our new metadata object.</p>
 
