@@ -21,7 +21,8 @@
    </ul>
 </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document</h2>
-<p>To import and store a document (object), you must have at least the metadata ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is mandatory, optional or not allowed).</p>
+<h3 id="MultiPartImport">Import using multipart requests</h3>
+<p>To import and store a document (object), you must have at least the metadata ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is required, optional or not allowed - <a href="./Schema-definition/#contentStreamAllowed">"Object Type Definitions"</a>).</p>
 <p>Format for the metadata file:</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>metaData.json</b></div>
@@ -46,7 +47,7 @@
 <p>In this example, the schema contains an object type <code>document</code> with the <code>Name</code> property, which may or must have content. <br/>The content is referenced in the <code>contentStreams</code> object by specifying a <code>cid</code> (multipart content ID). In the example, the <code>cid</code> references a multipart content with content ID <code>cid_63apple</code>.</p>
 <p>A content file can be in different file formats. We recommend to specify the format correctly in the metadata and in the multipart request. If the content type is not specified, it is automatically determined during the content analysis. If the content type determination is not clear or the content analysis is switched off, the content type <code>application/octet-stream</code> is used.</p>
 <p>In the example we have chosen a text file (content-Type: <code>text/plain</code>).</p>
-<h3 id="ImportingDocumentsviaCoreAPI-Request">Request</h3>
+<h4 id="ImportingDocumentsviaCoreAPI-Request">Request</h4>
 <p>To import and store a document (object) in the system, you send a POST request to the URL <code>/dms/objects</code> with a multipart body consisting of metadata and, if applicable, a content file to be stored (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST store one or more documents"</a> endpoint). To construct such a request, use a <code>MultipartBody.Builder()</code>, which allows you to build the request body from several FORM parts as follows.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Building the Multipart Body with OkHttp3</b></div>
@@ -73,7 +74,7 @@
         .build();</pre>
    </div>
 </div>
-<h3 id="ImportingDocumentsviaCoreAPI-Response">Response</h3>
+<h4 id="ImportingDocumentsviaCoreAPI-Response">Response</h4>
 <p>To display the response of the yuuvis<sup>®</sup> API to the console, create an associated response object when the request is executed. Please note that an IOException can be thrown by the OkHttpClient when creating the response object.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Handling any IOException</b></div>
@@ -108,6 +109,14 @@
       <td>Invalid Metadata</td>
    </tr>
 </table>
+<h3 id="TwoPartPartImport">Import using two HTTP POST requests</h3>
+<p>Using the content type <code>'multipart/form-data'</code> with purely binary body parts can be tricky to implement with certain languages or libraries (i.e. C++; JavaScript Axios…). If you are struggling with the multipart requests, you should consider using our alternative import method consisting of two HTTP POST requests, in which metadata is imported first and content is updated to the created object second. Be aware that this option is only available if the object you are trying to create is of a type that allows for missing content (<a href="./Schema-definition/#contentStreamAllowed">"Object Type Definitions"</a>)</p>
+
+<p>To import metadata without content, we simply post the metadata .json file to the /dms/objects endpoint of the yuuvis® API. From the response of our HTTP POST request, we retrieve the objectId of our new metadata object.</p>
+
+<p>Using this objectId, we can construct the URL for our content update, to which we post our content file with an appropriate content type. (This update is similar to the content update described in the “Updating Documents” tutorial) Once the update is completed, we’ll end up with our complete (metadata + content) document. Note that the version number will have incremented during the update, so the initial version of our complete document would be ‘2’.</p>
+
+
 <h2 id="ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">Importing and Storing Multiple Documents in Batch Mode</h2>
 <p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST store one or more documents"</a>. <br/>Instead of a single object, the <code>objects</code> list consists of several metadata records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated metadata record in the <code>contentStreams</code> list, which allows metadata to be uniquely assigned to content.</p>
 <div style="border-width: 1px;">
