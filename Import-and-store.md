@@ -1,5 +1,4 @@
 <h1>How to Import and Store Documents ...</h1>
-<hr/>
 <p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <p>This "How to" describes how to import and store documents (objects) using the yuuvis<sup>®</sup> API.</p>
