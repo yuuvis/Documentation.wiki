@@ -51,7 +51,7 @@
    <li><a href="./Glossary"><b>Glossary ...</b></a></li>
 </ol>
 <!-- <h2>Getting ready ....</h2> -->
-<!-- <p>Just getting started with our yuuvis<sup>®</sup> API, or considering trying it for the first time? We've put together a list of requirements to help you get ready. </br>Dive right in and get started on your own.</p> -->
+<!-- <p>Just getting started with our yuuvis<sup>®</sup> API, or considering trying it for the first time? We've put together a list of requirements to help you get ready. <br/>Dive right in and get started on your own.</p> -->
 <!-- <ol>
    <li><a href="https://yuuvis.io/how-to/buildtool" target="_blank">Let a Build Tool Support you ...</a></li>
    <li><a href="https://yuuvis.io/how-to/requests" target="_blank">Configure your Client for HTTP Requests ...</a></li>
