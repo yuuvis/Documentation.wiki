@@ -1,6 +1,6 @@
 <h1>Glossary ...</h1>
 <p>[<a href='#C'>C</a>]  [<a href='#D'>D</a>]  [<a href='#E'>E</a>]  [<a href='#H'>H</a>] [<a href='#M'>M</a>] [<a href='#R'>R</a>]  [<a href='#S'>S</a>]  [<a href='#T'>T</a>]</p>
-<hr>
+<hr/>
 <h2 id="C">C</h2>
 <ul>
     <li>
@@ -22,8 +22,7 @@
 		<br/>>> <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsActionsValidateDigestByObjectIdGet?" target="_blank">"Endpoint | Validate content digest by ID ..."</a></div>
     </li>
 </ul>
-
-<hr>
+<hr/>
 <h2 id="D">D</h2>
 <ul>
     <li>
@@ -33,8 +32,7 @@
 			<br/>>> <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsPost?" target="_blank">"Endpoint | Store one or more documents ..."</a></div>
     </li>
 </ul>
-
-<hr>
+<hr/>
 <h2 id="E">E</h2>
 <ul>
     <li>
@@ -43,8 +41,7 @@
 		<br/>An endpoint is one end of a communication channel you use as touchpoint for interacting with the yuuvis<sup>®</sup> API from your web application, for example. It can include a URL of a server or service and is the location from which the resources can be accessed to carry out their function.</div>
     </li>
 </ul>
-
-<hr>
+<hr/>
 <h2 id="H">H</h2>
 <ul>
     <li>
@@ -53,8 +50,7 @@
 		<br/>>> <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/ObjectsHistoryByObjectIdGet?" target="_blank">"Endpoint | Get a list of history entries by ID"</a></div>
     </li>
 </ul>
-
-<hr>
+<hr/>
 <h2 id="M">M</h2>
 <ul>
     <li>
@@ -67,8 +63,7 @@
         <div>For transferring data of several types (e.g. a binary file along with a JSON object) in a single request you typically use multipart body. This type of request combines one or more sets of data, separated by boundaries, into a single body.</div>
     </li>
 </ul>
-
-<hr>
+<hr/>
 <h2 id="R">R</h2>
 <ul>
     <li>
@@ -77,8 +72,7 @@
 		<br/>>> <a href="https://yuuvis.io/docs/services/yuuvis-dms-core/operations/get-dms-objects-objectid-contents-renditions-pdf?" target="_blank">"Endpoint | Get a PDF rendition"</a></div>
     </li>
 </ul>
-
-<hr>
+<hr/>
 <h2 id="S">S</h2>
 <ul>
     <li>
@@ -86,8 +80,7 @@
         <div>A subscription is an agreement to use one or more yuuvis<sup>®</sup> products.</div>
     </li>
 </ul>
-
-<hr>
+<hr/>
 <h2 id="T">T</h2>
 <ul>
     <li>
