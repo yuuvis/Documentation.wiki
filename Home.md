@@ -18,13 +18,8 @@
 <p>Please note that we use Java code samples for our "How to ..." descriptions.</p>
 <ol>
    <li><a href="./Import-and-store"><b>Import and Store Documents ...</b></a> 
-      (<a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportaSingleDocument">single</a> / <a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">multiple</a>)
+      (<a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportaSingleDocument">single</a> / <a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">multiple</a> / <a href="./Compound-documents">compound document</a>)
    </li>
-   <!--
-   <ul>
-      <li><a href="./Compound-documents">Compound Documents ...</a></li>
-   </ul>
-   -->
    <li><a href="./Retrieve-documents"><b>Retrieve Documents ...</b></a> 
       (<a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID">via ObjectID</a> / <a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">search endpoint</a> using <a href="./Query-language">query language</a>)
    </li>
