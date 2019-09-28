@@ -12,7 +12,7 @@
             <li><a href='#ImportingDocumentsviaCoreAPI-Response'>Response</a></li>
           </ul>
         </li>
-        <li><a href='#TwoPartPartImport'>Import using two HTTP POST requests</a></li>
+        <li><a href='#TwoPartPartImport'>Import using two POST requests</a></li>
       </li>
       <li>
          <a href='#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode'>Importing and Storing Multiple Documents in Batch Mode</a>
@@ -113,7 +113,7 @@
       <td>Invalid Metadata</td>
    </tr>
 </table>
-<h3 id="TwoPartPartImport">Import using two HTTP POST requests</h3>
+<h3 id="TwoPartPartImport">Import using two POST requests</h3>
 <p>Using the content type <code>'multipart/form-data'</code> with purely binary body parts can be tricky to implement with certain languages or libraries (i.e. C++; JavaScript Axios…). If you are struggling with the multipart requests, you should consider using the alternative import method consisting of two HTTP POST requests, in which metadata is imported first and content is updated to the created object second.</p>
 <p><b>Note</b> that this option is only available if the object you are trying to create is of a type that allows for missing content (<a href="./Schema-definition/#SchemaDefinition-DocumentObjectTypeDefinitions">"Document Object Type Definitions, contentStreamAllowed"</a>).</p>
 <p>To import metadata without content, you simply post the metadata.json file to the <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST Update document index data by ID" endpoint</a>, (<code>/dms/objects</code>) of the yuuvis<sup>®</sup> API. From the response of your HTTP POST request, you retrieve the <code>objectId</code> of your new metadata object.</p>
