@@ -1,5 +1,5 @@
 <h1>How to Delete Documents ...</h1>
-<p>This "How to" describes how to delete documents using yuuvis<sup>®</sup> API. This action requires basic knowledge of <a href="./import-store">import and store documents</a> using the yuuvis<sup>®</sup> API.</p>
+<p>This "How to" describes how to delete documents using yuuvis<sup>®</sup> API. This action requires basic knowledge of <a href="./Import-and-store">import and store documents</a> using the yuuvis<sup>®</sup> API.</p>
 <div>
    <div>
       <ul>
