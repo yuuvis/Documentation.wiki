@@ -105,11 +105,22 @@ System.out.println(response.body().string());</pre>
 </tr>
 </table>
 <h2 id="RetrievingtheHistoryEntriesofaDocument-WhichHistoryEntriesAreThere?">History Entry Types <a href="#top">&uarr;</a></h2>
-<p>For the various actions, such as import, retrieve, update, and delete, there are the following history entries:</p>
+<p>For the various actions, such as import, retrieve, update, and delete, there are the following history entries (action field values):</p>
 <p><strong>Import</strong></p>
 <ul>
     <li>100 - CREATE_METADATA (only metadata - document without document file - imported)</li>
     <li>101 - CREATE_METADATA_WITH_CONTENT (document including metadata and content simultaneously imported)</li>
+</ul>
+<p><strong>Delete</strong></p>
+<ul>
+    <li>201 - DELETE (content file was deleted)</li>
+    <li>202 - MARKED_FOR_DELETION</li>
+</ul>
+<p><strong>Update</strong></p>
+<ul>
+    <li>300 - UPDATE_METADATA (metadata has been updated)</li>
+    <li>301 - UPDATE_CONTENT (content file has been updated)</li>
+    <li>302 - UPDATE_METADATA_WITH_CONTENT (metadata and content file have been updated)
 </ul>
 <p><strong>Retrieve</strong></p>
 <ul>
@@ -118,16 +129,5 @@ System.out.println(response.body().string());</pre>
     <li>402 - GET_TEXT_RENDITION (text preview retrieved)</li>
     <li>403 - GET_PDF_RENDITION (PDF rendition of the content file retrieved)</li>
     <li>404 - GET_THUMBNAIL_RENDITION (Thumbnail preview has been retrieved)</li>
-</ul>
-<p><strong>Update</strong></p>
-<ul>
-    <li>300 - UPDATE_METADATA (metadata has been updated)</li>
-    <li>301 - UPDATE_CONTENT (content file has been updated)</li>
-    <li>302 - UPDATE_METADATA_WITH_CONTENT (metadata and content file have been updated)
-</ul>
-<p><strong>Delete</strong></p>
-<ul>
-    <li>201 - DELETE (content file was deleted)</li>
-    <li>202 - MARKED_FOR_DELETION</li>
 </ul>
 <p>If a deletion action is triggered, the document to be deleted is first marked as deleted so that it can no longer be found. Only then are metadata and content file actually deleted, and a corresponding entry is made in the history of the document.</p>
