@@ -24,6 +24,7 @@
          </ul>
       </li>
     <li><a href="#ImportingDocumentsviaCoreAPI-ImportCompoundDocuments">Importing Compound Documents</a></li>
+    <li><a href="#ImportingDocumentsviaCoreAPI-ContentDigestGeneration">Content Digest Generation</a></li>
    </ul>
 </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document <a href="#top">&uarr;</a></h2>
@@ -250,3 +251,27 @@ public class SimpleTwoPartImport {
 <p>If successful, the response object contains a multi-element <code>objects</code> list that contains the metadata records of all documents (objects) imported in this batch import.</p>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportCompoundDocuments">Importing Compound Documents <a href="#top">&uarr;</a></h2>
 <p>For importing compound documents please refer to <a href="./Compound-documents">"Compound Documents ..."</a>. It describes what compound documents are and what to consider when importing compound documents.</p>
+
+<h2 id="ImportingDocumentsviaCoreAPI-ContentDigestGeneration">Content Digest Generation <a href="#top">&uarr;</a></h2>
+<p>For already imported documents, using the <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST store one or more documents"</a> endpoint, a content digest is automatically generated and stored (<a href="https://tools.ietf.org/html/rfc6234" target="_blank">"Secure Hash Algorythm, SHA256"</a>)</p>
+<p>To validate the content digest for a stored document, you use the "Validate content digest by ID" endpoint. Send a request with the <i>objectId</i> which generates a new content digest based on the currently stored document. This newly generated content digest is compared with the formerly generated and stored one.</p>
+<p>To validate the content digest of a specific document (object) version, simply add a <code>/versions/{versionNr}</code> between the <i>objectId</i> and the suffix beginning with <code>/actions</code>.
+<h3>Responses <a href="#top">&uarr;</a></h3>
+<table>
+    <tr>
+      <th>Status Code</th>
+      <th>Meaning</th>
+    </tr>
+    <tr>
+     <td>200</td>
+     <td>OK - The value of the content digest of the specified version stored in the index data is still correct.</td>
+   </tr>
+    <tr>
+     <td>404</td>
+     <td>Not Found - The document (object) with this objectId and this version number can not be found.</td>
+   </tr>
+    <tr>
+     <td>409</td>
+     <td>Conflict - The generated content digest of the specified version does not match the value stored in the index data.</td>
+   </tr>
+</table>
