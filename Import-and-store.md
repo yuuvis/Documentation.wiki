@@ -170,7 +170,7 @@ public class SimpleTwoPartImport {
                     .getJSONObject("enaio:objectId")
                     .getString("value");
 
-            //wait for index service to catch up
+            //our backend is eventually consistent, so a timer ensures that the system has converged to the latest current state
             TimeUnit.SECONDS.sleep(1);
             //finally update the content to the /contents/file endpoint of our object
             Request updateContentRequest = new Request.Builder()
