@@ -29,7 +29,7 @@
 </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document <a href="#top">&uarr;</a></h2>
 <h3 id="MultiPartImport">Import using multipart requests <a href="#top">&uarr;</a></h3>
-<p>To import and store a document (object), you must have at least the metadata ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is required, optional or not allowed - <a href='./Schema-definition/#Schema-definition#document-object-type-definitions'>"Document Object Type Definitions"</a>, contentStreamAllowed).</p>
+<p>To import and store a document (object), you must have at least the metadata ready - the content file itself is optional unless you have modified the schema (per document type you define whether a content file is required, optional or not allowed - <a href='./Schema-definition/SchemaDefinition-DocumentObjectTypeDefinitions'>"Document Object Type Definitions"</a>, contentStreamAllowed).</p>
 <p>Format for the metadata file:</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>metaData.json</b></div>
