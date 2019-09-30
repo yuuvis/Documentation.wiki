@@ -145,7 +145,7 @@ System.out.println(validationResponseAsString);</pre>
                         </li>
                         <li><a href='#SchemaDefinition-ObjectTypeDefinitions'>Object Type Definitions</a>
                             <ul>
-                                <li><a href='#SchemaDefinition-DocumentObjectTypeDefinitions'>Document Object Type Definitions</a></li>
+                                <li><a href='#SchemaDefinition-DOTD'>Document Object Type Definitions</a></li>
                                 <li><a href='#SchemaDefinition-FolderObjectTypeDefinitions'>Folder Object Type Definitions</a></li>
                                 <li><a href='#SchemaDefinition-SecondaryObjectTypeDefinitions'>Secondary Object Type Definitions</a></li>
                             </ul>
@@ -496,7 +496,7 @@ System.out.println(validationResponseAsString);</pre>
                     </table>
                 </div>
                 <p>A tenant-specific object type can have references to both tenant-specific and global properties.</p>
-                <h4 id="SchemaDefinition-DocumentObjectTypeDefinitions">Document Object Type Definitions</h4>
+                <h4 id="SchemaDefinition-DOTD">Document Object Type Definitions</h4>
                 <p>Document object types are the elementary object types. To store objects with content, the object's type must be a document type.
                     <br/>
                 </p>
