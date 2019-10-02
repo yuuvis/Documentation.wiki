@@ -5,15 +5,18 @@
 <hr/>
 <table>
             <tr>
-              <td>GET | Retrieve your Schema</td>
+              <td>GET</td>
+              <td>Retrieve your Schema</td>
               <td>... returns the raw schema of the tenant (XML) belonging to you as the logged on user</td>
             </tr>
             <tr>
-              <td>POST | Validate your Schema</td>
+              <td>POST</td>
+              <td>Validate your Schema</td>
               <td>... validates a schema and returns a list of validation error messages, if any</td>
             </tr>
             <tr>
-              <td>POST | Update your Schema</td>
+              <td>POST</td>
+              <td>Update your Schema</td>
               <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place</td>
             </tr>
 </table>
