@@ -1,5 +1,5 @@
-<h1>How to Delete Documents ...</h1>
-<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"<br/>
+<h1>How to Delete Documents</h1>
+<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB"</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
 <p>This "How to" describes how to delete documents using yuuvis<sup>®</sup> API. This action requires basic knowledge of <a href="./Import-and-store">import and store documents</a> using the yuuvis<sup>®</sup> API.</p>
@@ -60,4 +60,4 @@ Response deleteVersionResponse = client.newCall(deleteVersionRequest).execute();
 <p>Stored documents (objects) usually consist of the content file and the metadata record. During the import you can also create so called link document: the <code>contentStreams</code> object refers to existing content in the system. Thus it just refers to an already stored content file but has its own metadata record.</p>
 <p>Note that if you delete such a link document (object) the corresponding content file is deleted in the entire system and is also no longer available for the originally imported document.</p>
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteCompoundDocuments">Deleting Compound Documents <a href="#top">&uarr;</a></h2>
-<p>For deleting compound documents please refer to <a href="./Compound-documents">"Compound Documents ..."</a>. It describes what compound documents are and what to consider when deleting compound documents.</p>
+<p>For deleting compound documents please refer to <a href="./Compound-documents">"Compound Documents"</a>. It describes what compound documents are and what to consider when deleting compound documents.</p>
