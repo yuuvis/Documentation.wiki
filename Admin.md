@@ -1,5 +1,5 @@
 <h1 id="Admin">Schema administration endpoints</h1>
-<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/admin-api">Try it out - API Component "Admin"</a>"<br/>
+<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/admin-api">Try it out - API Component "Admin"</a><br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a><br/>
 &rarr; Read about "<a href="./Schema-definition">Schema Definition</a>"</p>
 <hr/>
