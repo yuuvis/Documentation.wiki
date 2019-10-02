@@ -1,6 +1,6 @@
 <h1>yuuvis<sup>®</sup> API Intro Guide</h1>
 <p id="top">Your blueprint to creating customized document management solutions quickly.</p>
-<h2>First things first... <a href="#top">&uarr;</a></h2>
+<h2>First things first <a href="#top">&uarr;</a></h2>
 <ol>
 <li style="padding-bottom:1%;">To get started with using the yuuvis API® you will need to add something to your instance, for this we will use the Postman App. If you don't have Postman already, you can download it here <a href="https://www.getpostman.com/downloads/" target="_blank">https://www.getpostman.com/downloads/</a><br/></li>
 <li>Next head over to our GitHub page <a href="https://github.com/yuuvis/Postman">https://github.com/yuuvis/Postman</a>; Fork it and Clone it. Or you can simply download the Zip file.<br/></li>
