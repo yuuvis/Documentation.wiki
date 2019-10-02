@@ -1,5 +1,5 @@
-<h1>How to Import and Store Documents ...</h1>
-<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"<br/>
+<h1>How to Import and Store Documents</h1>
+<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB"</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
 <p>This "How to" describes how to import and store documents (objects) using the yuuvis<sup>®</sup> API.</p>
@@ -251,7 +251,7 @@ public class SimpleTwoPartImport {
 <h3 id="ImportingDocumentsviaCoreAPI-Response.1">Response <a href="#top">&uarr;</a></h3>
 <p>If successful, the response object contains a multi-element <code>objects</code> list that contains the metadata records of all documents (objects) imported in this batch import.</p>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportCompoundDocuments">Importing Compound Documents <a href="#top">&uarr;</a></h2>
-<p>For importing compound documents please refer to <a href="./Compound-documents">"Compound Documents ..."</a>. It describes what compound documents are and what to consider when importing compound documents.</p>
+<p>For importing compound documents please refer to <a href="./Compound-documents">"Compound Documents"</a>. It describes what compound documents are and what to consider when importing compound documents.</p>
 
 <h2 id="ImportingDocumentsviaCoreAPI-ContentDigestGeneration">Content Digest - Generation and Validation <a href="#top">&uarr;</a></h2>
 <p>For already imported documents, using the <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST store one or more documents"</a> endpoint, a content digest is automatically generated and stored (<a href="https://tools.ietf.org/html/rfc6234" target="_blank">"Secure Hash Algorythm, SHA256"</a>)</p>
