@@ -1,31 +1,31 @@
 <p><a href="./">Home</a></p>
 <hr/>
-<p><b>Getting started ...</b></p>
+<p><b>Getting started</b></p>
 <ul>
-    <li> <a href="https://yuuvis.io/">Sign Up ...</a></li>
-    <li> <a href="./Quick-start">Quick Start ...</a></li>
-    <li> <a href="./Got-stuck">If you get stuck ...</a></li>
+    <li> <a href="https://yuuvis.io/">Sign Up</a></li>
+    <li> <a href="./Quick-start">Quick Start</a></li>
+    <li> <a href="./Got-stuck">If you get stuck</a></li>
 </ul>
 <hr/>
-<p><b>Endpoint overview ...</b></p>
+<p><b>Endpoint overview</b></p>
 <ul>
-    <li> <a href="./Admin">Admin ...</a></li>
-    <li> <a href="./MultiView">MultiView ...</a></li>
-    <li> <a href="./YADB">YADB ...</a></li>
+    <li> <a href="./Admin">Admin</a></li>
+    <li> <a href="./MultiView">MultiView</a></li>
+    <li> <a href="./YADB">YADB</a></li>
 </ul>
 <hr/>
-<p><b>How to ...</b></p>
+<p><b>How to</b></p>
 <ul>
-    <li> <a href="./Import-and-store">Import/Store ...</a></li>
-    <li> <a href="./Retrieve-documents">Retrieve ...</a></li>
+    <li> <a href="./Import-and-store">Import/Store</a></li>
+    <li> <a href="./Retrieve-documents">Retrieve</a></li>
     <ul>
-        <li> <a href="./Query-language">Query Language ...</a></li>
+        <li> <a href="./Query-language">Query Language</a></li>
     </ul>
-    <li> <a href="./Retrieve-history-entries">Retrieve the History Entries ...</a></li>
-    <li> <a href="./Update-documents">Update ...</a></li>
-    <li> <a href="./Delete-documents">Delete ...</a></li>
-    <li> <a href="./Rendition-requests">Rendition Requests ...</a></li>
-    <li> <a href="./Schema-definition">Schema Definition ...</a></li>
+    <li> <a href="./Retrieve-history-entries">Retrieve the History Entries</a></li>
+    <li> <a href="./Update-documents">Update</a></li>
+    <li> <a href="./Delete-documents">Delete</a></li>
+    <li> <a href="./Rendition-requests">Rendition Requests</a></li>
+    <li> <a href="./Schema-definition">Schema Definition</a></li>
 </ul>
 <hr/>
 <p><a href="./Glossary">Glossary</a></p>
