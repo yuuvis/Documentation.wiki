@@ -1,11 +1,11 @@
 <h1>What are Rendition Requests?</h1>
-<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView" ...</a>"<br/>
+<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView"</a><br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
 <p>yuuvis® API offers methods to generate renditions from uploaded documents (objects). With the methods available, you can render native files into PDFs, PNG thumbnails, plain text, or receive a summary of an object’s rendition information.
 <ul>
 <li><a href="#RendtitionHowDoesItWork">How does it work?</a></li>
-<li><a href="#FileTypes">What file types can be passed into the API ...</a></li>
+<li><a href="#FileTypes">What file types can be passed into the API</a></li>
 <li><a href="#ExtractionService">Extraction service / mapping</a></li>
 </ul>
 
@@ -63,7 +63,7 @@
 }</pre>
     </div>
 -->
-<h2 id=FileTypes>What file types can be passed into the API ... <a href="#top">&uarr;</a></h2>
+<h2 id=FileTypes>What file types can be passed into the API<a href="#top">&uarr;</a></h2>
 <p>...while remaining compatible with the rendering and searching functionalities? </p>
 <p>Rendering (rendition) relies on the TextExtractor service, which decides whether or not to create a rendition based on the suffix of a file (i.e. .txt files can be read and re-rendered, whereas .json files will be ignored). Full-text-searching for file contents also works for a limited variety of supported document formats by our content-analyzer service. It determines, based on the content structure, whether full text indexing is possible. The content-analyzer as well as the rendition service can theoretically be configured to accept additional content types ...</p>
 <div style="border-width: 1px;">
