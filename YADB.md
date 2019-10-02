@@ -92,7 +92,7 @@
         </tr>
     </table>
     <h2 id="EndpointTag_Versioning">Versioning <a href="#top">&uarr;</a></h2>
-&rarr; Read about "<a href="./Update-documents#versioning">Versioning</a>"<br/>
+&rarr; Read about "<a href="./Update-documents#UpdatingDocumentsviaCoreAPI-Versioningversioning">Versioning</a>"<br/>
    <table>
          <tr>
             <td>GET</td>
