@@ -92,7 +92,8 @@
         </tr>
     </table>
     <h2 id="EndpointTag_Versioning">Versioning <a href="#top">&uarr;</a></h2>
-    <table>
+&rarr; Read about "<a href="./Update-documents#versioning">Versioning</a>"<br/>
+   <table>
          <tr>
             <td>GET</td>
 			<td>Get document metadata by ID (specified version)</td>
