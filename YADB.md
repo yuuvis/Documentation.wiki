@@ -5,6 +5,7 @@
 <p>[<a href='#EndpointTag_Objects'>Objects</a>] | [<a href='#EndpointTag_Schema'>Schema</a>] | [<a href='#EndpointTag_Versioning'>Versioning</a>]
 <hr/>
 <h2 id="EndpointTag_Objects">Objects <a href="#top">&uarr;</a></h2>
+&rarr; Read about "<a href="./Import-and-store">Import/Store</a>" | "<a href="./Retrieve-documents">Retrieve</a>" | "<a href="./Update-documents">Update</a>" | "<a href="./Delete-documents">Delete</a>"
     <table>
 	        <tr>
             <td>GET</td>
