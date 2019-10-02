@@ -1,5 +1,5 @@
-<h1>How to Retrieve the History Entries of a Document ...</h1>
-<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB" ...</a>"<br/>
+<h1>How to Retrieve the History Entries of a Document</h1>
+<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB"</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
 <p>This "How to" describes how to retrieve information on actions which have taken place around a document (object). Each action will be provided as single history entry for a stored document (object). In addition, the "How to" briefly describes which history entries are generated for a document (object) in general and what the structure looks like.</p>
@@ -13,7 +13,7 @@
 </div>
 <h2 id="RetrievingtheHistoryEntriesofaDocument-TheHistoryEntry">Structure of a History Entry <a href="#top">&uarr;</a></h2>
 <div style="border-width: 1px;">
-    <div style="border-bottom-width: 1px;"><b>How does the structure looks like ... </b></div>
+    <div style="border-bottom-width: 1px;"><b>How does the structure looks like</b></div>
     <div>
         <pre>{
     &quot;properties&quot;: {
