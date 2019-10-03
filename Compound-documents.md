@@ -11,9 +11,6 @@
       <li><a href='#CompoundDocuments-ImportingCompoundDocuments'>Importing Compound Documents</a></li>
       <li><a href='#CompoundDocuments-ImportingLargeCompoundDocuments'>Importing Large Compound Documents</a></li>
       <li><a href='#CompoundDocuments-DeletingCompoundDocuments'>Deleting Compound Documents</a></li>
-      <ul>
-         <li><a href='#CompoundDocuments-CoreAPIAuthentication'>Core API Authentication</a></li>
-      </ul>
    </ul>
 </div>
 <h2 id="CompoundDocuments-Introduction">Introduction <a href="#top">&uarr;</a></h2>
