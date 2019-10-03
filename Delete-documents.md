@@ -15,7 +15,7 @@
 </div>
 <hr/>
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteaDocument">Deleting a Document <a href="#top">&uarr;</a></h2>
-<p>To delete a document from the system, you send a DELETE request to the URL <code>.../dms-core/objects/{objectId}</code> using the corresponding <i>objectId</i> (<a href= "https://yuuvis.io/Apis/Endpoints/dms-core-api">"Delete document by ID"</a> endpoint). <br/> Your request will delete the metadata record and, if present, the content file itself.</p>
+<p>To delete a document from the system, you send a DELETE request to the URL <code>/dms-core/objects/{objectId}</code> using the corresponding <i>objectId</i> (<a href= "https://yuuvis.io/Apis/Endpoints/dms-core-api">"Delete document by ID"</a> endpoint). <br/> Your request will delete the metadata record and, if present, the content file itself.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Deleting a Document</b></div>
    <div>
@@ -45,7 +45,7 @@
    </tr>
 </table>
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteaVersionofaDocument">Deleting a Version of a Document <a href="#top">&uarr;</a></h2>
-<p>To delete a version of a document from the system, you send a DELETE request to the URL <code>.../dms-core/objects/{objectId}/versions/{versionNr}</code> using the corresponding <i>objectId</i> as well as the <i>versionNr</i>. <br/> The used version number must exist for the document (object). Note that if the version number indicates the current version of the document, the entire document - including all its versions - will be deleted.</p>
+<p>To delete a version of a document from the system, you send a DELETE request to the URL <code>/dms-core/objects/{objectId}/versions/{versionNr}</code> using the corresponding <i>objectId</i> as well as the <i>versionNr</i>. <br/> The used version number must exist for the document (object). Note that if the version number indicates the current version of the document, the entire document - including all its versions - will be deleted.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Deleting a Version of a Document</b></div>
    <div>
