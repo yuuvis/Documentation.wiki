@@ -55,7 +55,7 @@
 <p>A content file can be in different file formats. We recommend to specify the format correctly in the metadata and in the multipart request. If the content type is not specified, it is automatically determined during the content analysis. If the content type determination is not clear or the content analysis is switched off, the content type <code>application/octet-stream</code> is used.</p>
 <p>In the example we have chosen a text file (content-Type: <code>text/plain</code>).</p>
 <h4 id="ImportingDocumentsviaCoreAPI-Request">Request</h4>
-<p>To import and store a document (object) in the system, you send a POST request to the URL <code>/dms/objects</code> with a multipart body consisting of metadata and, if applicable, a content file to be stored (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST store one or more documents"</a> endpoint). To construct such a request, use a <code>MultipartBody.Builder()</code>, which allows you to build the request body from several FORM parts as follows.</p>
+<p>To import and store a document (object) in the system, you send a POST request to the URL <code>/dms-core/objects</code> with a multipart body consisting of metadata and, if applicable, a content file to be stored (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST store one or more documents"</a> endpoint). To construct such a request, use a <code>MultipartBody.Builder()</code>, which allows you to build the request body from several FORM parts as follows.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Building the Multipart Body with OkHttp3</b></div>
    <div>
@@ -76,7 +76,7 @@
    <div>
       <pre>Request request = new Request.Builder()
         .header(&quot;Ocp-Apim-Subscription-Key&quot;, key)
-        .url(baseUrl + &quot;/dms/objects&quot;)
+        .url(baseUrl + &quot;/dms-core/objects&quot;)
         .post(requestBody)
         .build();</pre>
    </div>
@@ -119,7 +119,7 @@
 <h3 id="TwoPartPartImport">Import using two POST requests <a href="#top">&uarr;</a></h3>
 <p>Using the content type <code>'multipart/form-data'</code> with purely binary body parts can be tricky to implement with certain languages or libraries (i.e. C++; JavaScript Axios…). If you are struggling with the multipart requests, you should consider using the alternative import method consisting of two HTTP POST requests, in which metadata is imported first and content is updated to the created object second.</p>
 <p><b>Note</b> that this option is only available if the object you are trying to create is of a type that allows for missing content (<a href="./Schema-definition/#SchemaDefinition-DocumentObjectTypeDefinitions">"Document Object Type Definitions, contentStreamAllowed"</a>).</p>
-<p>To import metadata without content, you simply post the metadata.json file to the <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST Update document index data by ID" endpoint</a>, (<code>/dms/objects</code>) of the yuuvis<sup>®</sup> API. From the response of your HTTP POST request, you retrieve the <code>objectId</code> of your new metadata object.</p>
+<p>To import metadata without content, you simply post the metadata.json file to the <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST Update document index data by ID" endpoint</a>, (<code>/dms-core/objects</code>) of the yuuvis<sup>®</sup> API. From the response of your HTTP POST request, you retrieve the <code>objectId</code> of your new metadata object.</p>
 <p>Using this <code>objectId</code>, you can construct the URL for updating you content, to which you post your content file with an appropriate content type. This update is similar to the content update described in the <a href=",/Update-documents">"Update Documents"</a>. Once your update is completed, you will end up with a complete (metadata + content) document.
 <p><b>Important:</b> if you use the two HTTP POST requests the version number will have incremented during the update, so the initial version of our complete document would be '2' instead of '1' for documents imported using a multipart request.</p>
 <div style="border-width: 1px;">
@@ -153,7 +153,7 @@ public class SimpleTwoPartImport {
             //first, only import Metadata
             Request importMetadataRequest = new Request.Builder()
                     .header("Ocp-Apim-Subscription-Key", key)
-                    .url(baseUrl+"/dms/objects")
+                    .url(baseUrl+"/dms-core/objects")
                     .post(RequestBody.create(JSON, new File(metadataFilePath)))
                     .build();
 
@@ -177,7 +177,7 @@ public class SimpleTwoPartImport {
             Request updateContentRequest = new Request.Builder()
                     .header("Ocp-Apim-Subscription-Key", key)
                     .header("Content-Disposition", "attachment; filename=\"test.txt\"")
-                    .url(baseUrl+"/dms/objects/"+objectId+"/contents/file")
+                    .url(baseUrl+"/dms-core/objects/"+objectId+"/contents/file")
                     .post(RequestBody.create(PLAINTEXT, new File(contentFilePath)))
                     .build();
             Response updateContentResponse = client.newCall(updateContentRequest).execute();
