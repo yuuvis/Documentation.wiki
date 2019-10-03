@@ -130,7 +130,7 @@ IOUtils.closeQuietly(bos);</pre>
 }</pre>
    </div>
 </div>
-<p>If subdocuments are to be imported later, the <code>contentStreams</code> object in the subdocument’s metadata comprises the <code>contentStreamId</code> and <code>repositoryId</code> from the DMS API response of the import of the compound document, the &quot;mimeType&quot; attribute befitting that subdocument and the same &quot;<code>range</code>&quot; attribute as with the concurrent import.</p>
+<p>If subdocuments are to be imported later, the <code>contentStreams</code> object in the subdocument’s metadata comprises the <code>contentStreamId</code> and <code>repositoryId</code> from the yuuvis<sup>®</sup> API response of the import of the compound document, the &quot;mimeType&quot; attribute befitting that subdocument and the same &quot;<code>range</code>&quot; attribute as with the concurrent import.</p>
 <div class="code panel pdl" style="border-width: 1px;">
    <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Metadata for Subsequent Import of Subdocuments</b></div>
    <div class="codeContent panelContent pdl">
@@ -159,7 +159,7 @@ IOUtils.closeQuietly(bos);</pre>
    </div>
 </div>
 <h2 id="CompoundDocuments-ImportingCompoundDocuments">Importing Compound Documents <a href="#top">&uarr;</a></h2>
-<p>Importing a compound document with the yuuvis<sup>®</sup> API works in the same way as <a href="./Import-and-store">regular imports</a> via POST of a multipart body with metadata and content to the endpoint <code>/api/dms/objects</code>.</p>
+<p>Importing a compound document with the yuuvis<sup>®</sup> API works in the same way as <a href="./Import-and-store">regular imports</a> via POST of a multipart body with metadata and content to the endpoint <code>.../objects</code>.</p>
 <div class="code panel pdl" style="border-width: 1px;">
    <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Importing a Compound Document</b></div>
    <div class="codeContent panelContent pdl">
