@@ -64,14 +64,14 @@
     <p>The time of the action (<code>creationDate</code>) and the associated trace ID (<code>traceId</code>) are also saved to ensure traceability.</p>
 </div>
 <h2 id="RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument">Retrieving History Entries of a Document <a href="#top">&uarr;</a></h2>
-<p>To retrieve the entire history of a stored document (object), you send a GET request to the URL <code>/dms/objects/{objectId}/history</code> with the <code>objectId</code> (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"GET operation for a list of history entries by ID"</a>) endpoint).</p>
+<p>To retrieve the entire history of a stored document (object), you send a GET request to the URL <code>/dms-core/objects/{objectId}/history</code> with the <code>objectId</code> (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"GET operation for a list of history entries by ID"</a>) endpoint).</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Retrieving History Entries of a Document</b></div>
     <div>
         <pre>String objectId = &quot;1234567890&quot;; //example-objectId
 Request request = new Request.Builder()
 	.header(&quot;Ocp-Apim-Subscription-Key&quot;, key)
-    .url(baseUrl + &quot;/dms/objects/&quot; + objectId + &quot;/history&quot;)
+    .url(baseUrl + &quot;/dms-core/objects/&quot; + objectId + &quot;/history&quot;)
     .get()
     .build();</pre>
     </div>
