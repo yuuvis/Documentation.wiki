@@ -269,7 +269,7 @@ SELECT COUNT(*) c, fileName FROM enaio:object GROUP BY fileName ORDER BY c DESC;
    </div>
 </div>
 <h2 id="CMIS-BasedQueryLanguage-Query-JSONformat">Query - JSON format <a href="#top">&uarr;</a></h2>
-<p>A search can be called by HTTP POST Endpunkt /api/dms/objects/search by giving the following JSON-structure:</p>
+<p>A search can be called by HTTP POST Endpunkt /api/dms-core/objects/search by giving the following JSON-structure:</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Input JSON with use of parameters</b></div>
    <div>
