@@ -5,9 +5,9 @@
 <hr/>
 <table>
             <tr>
-              <td>GET</td>
-              <td>Retrieve your Schema</td>
-              <td>... returns the raw schema of the tenant (XML) belonging to you as the logged on user<br/><code>.../admin/schema</code></td>
+              <td width=100>GET</td>
+              <td width=200>Retrieve your Schema</td>
+              <td width=50 >... returns the raw schema of the tenant (XML) belonging to you as the logged on user<br/><code>.../admin/schema</code></td>
             </tr>
             <tr>
               <td>POST</td>
