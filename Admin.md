@@ -7,16 +7,16 @@
             <tr>
               <td>GET</td>
               <td>Retrieve your Schema</td>
-              <td>... returns the raw schema of the tenant (XML) belonging to you as the logged on user<br/><code>.../schema</code></td>
+              <td>... returns the raw schema of the tenant (XML) belonging to you as the logged on user<br/><code>.../admin/schema</code></td>
             </tr>
             <tr>
               <td>POST</td>
               <td>Validate your Schema</td>
-              <td>... validates a schema and returns a list of validation error messages, if any<br/><code>.../schema</code></td>
+              <td>... validates a schema and returns a list of validation error messages, if any<br/><code>.../admin/schema</code></td>
             </tr>
             <tr>
               <td>POST</td>
               <td>Update your Schema</td>
-              <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place<br/><code>.../schema/validate</code></td>
+              <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place<br/><code>.../admin/schema/validate</code></td>
             </tr>
 </table>
