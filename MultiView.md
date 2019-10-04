@@ -6,8 +6,8 @@
 <table>
             <tr>
               <td width=5%>GET</td>
-			  <td width=25%>PDF rendition <br/>(specified version)</td>
-              <td width=75%>... generates and returns a PDF rendition of the content version matching the versionNr of the document (object) that matches the objectId parameter.<br/><code>.../dms-view/objects/{objectId}/versions/{versionNr}/contents/renditions/pdf</code></td>
+			  <td width=20%>PDF rendition <br/>(specified version)</td>
+              <td width=80%>... generates and returns a PDF rendition of the content version matching the versionNr of the document (object) that matches the objectId parameter.<br/><code>.../dms-view/objects/{objectId}/versions/{versionNr}/contents/renditions/pdf</code></td>
             </tr>
 			<tr>
               <td>GET</td>
@@ -16,7 +16,7 @@
             </tr>
 			<tr>
               <td>GET</td>
-			  <td>Image rendition (specified version)</td>
+			  <td>Image rendition <br/>(specified version)</td>
               <td>... generates and returns a PNG file of the content's first page of version matching the versionNr of the document (object) that matches the objectId parameter. This PNG file is a small preview with the maximum dimensions 256x256.<br/><code>.../dms-view/objects/{objectId}/versions/{versionNr}/contents/renditions/slide</code></td>
             </tr>
 			<tr>
