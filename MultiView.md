@@ -5,13 +5,13 @@
 <hr/>
 <table>
             <tr>
-              <td>GET</td>
-			  <td>PDF rendition (specified version)</td>
-              <td>... generates and returns a PDF rendition of the content version matching the versionNr of the document (object) that matches the objectId parameter.<br/><code>.../dms-view/objects/{objectId}/versions/{versionNr}/contents/renditions/pdf</code></td>
+              <td width=5%>GET</td>
+			  <td width=25%>PDF rendition <br/>(specified version)</td>
+              <td width=75%>... generates and returns a PDF rendition of the content version matching the versionNr of the document (object) that matches the objectId parameter.<br/><code>.../dms-view/objects/{objectId}/versions/{versionNr}/contents/renditions/pdf</code></td>
             </tr>
 			<tr>
               <td>GET</td>
-			  <td>Text rendition (specified version)</td>
+			  <td>Text rendition <br/>(specified version)</td>
               <td>... generates and returns a text rendition of the content version matching the versionNr parameter of the document (object) that matches the objectId parameter.<br/><code>.../dms-view/objects/{objectId}/versions/{versionNr}/contents/renditions/text</code></td>
             </tr>
 			<tr>
