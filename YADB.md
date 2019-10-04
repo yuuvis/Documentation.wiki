@@ -8,9 +8,9 @@
 &rarr; Read about "<a href="./Import-and-store">Import/Store</a>" | "<a href="./Retrieve-documents">Retrieve</a>" | "<a href="./Update-documents">Update</a>" | "<a href="./Delete-documents">Delete</a>"
     <table>
 	        <tr>
-            <td>GET</td>
-			<td>Get document metadata by ID</td>
-            <td>... returns the metadata related to the document (object) that matches the <i>objectId</i> parameter.<br/><code>.../dms-core/objects/{objectId}</code></td>
+            <td width=5%>GET</td>
+			<td width=25%>Get document metadata by ID</td>
+            <td width=70%>... returns the metadata related to the document (object) that matches the <i>objectId</i> parameter.<br/><code>.../dms-core/objects/{objectId}</code></td>
         </tr>
         <tr>
             <td>POST</td>
