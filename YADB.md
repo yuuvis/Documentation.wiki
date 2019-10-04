@@ -39,8 +39,7 @@
             <td>POST</td>
 			<td>Update document content by ID</td>
             <td>... updates the content file of the document (object) that matches the <i>objectId</i> parameter.
-                <br/>You can name the content by passing the file name over to the <i>Content-Disposition</i> header.<br/><code>...
-​/objects​/{objectId}​/contents​/file</code></td>
+                <br/>You can name the content by passing the file name over to the <i>Content-Disposition</i> header.<br/><code>...​/dms-core/objects​/{objectId}​/contents​/file</code></td>
         </tr>
        <tr>
             <td>GET</td>
@@ -72,7 +71,7 @@
             <td>Store one or more documents</td>
             <td>... requires a multipart body with a metadata parameter as well as a binary content parameter.
                 <br/> Save your metadata as file (e.g. metadata.json) and use it for the <i>data</i> parameter. For the binary content, the <i>cid_63apple</i> parameter, you can use any file you'd like to store. If the request is successful, the metadata of the previously stored document will be returned in JSON format.<br/><code>...
-​/objects</code></td>
+​/dms-core/objects</code></td>
         </tr>
         <tr>
             <td>POST</td>
