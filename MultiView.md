@@ -7,7 +7,7 @@
             <tr>
               <td width=5%>GET</td>
 			  <td width=20%>PDF rendition <br/>(specified version)</td>
-              <td width=80%>... generates and returns a PDF rendition of the content version matching the versionNr of the document (object) that matches the objectId parameter.<br/><code>.../dms-view/objects/{objectId}/versions/{versionNr}/contents/renditions/pdf</code></td>
+              <td width=75%>... generates and returns a PDF rendition of the content version matching the versionNr of the document (object) that matches the objectId parameter.<br/><code>.../dms-view/objects/{objectId}/versions/{versionNr}/contents/renditions/pdf</code></td>
             </tr>
 			<tr>
               <td>GET</td>
