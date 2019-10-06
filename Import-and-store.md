@@ -254,7 +254,7 @@ public class SimpleTwoPartImport {
 <p>For importing compound documents please refer to <a href="./Compound-documents">"Compound Documents"</a>. It describes what compound documents are and what to consider when importing compound documents.</p>
 
 <h2 id="ImportingDocumentsviaCoreAPI-ContentDigestGeneration">Content Digest - Generation and Validation <a href="#top">&uarr;</a></h2>
-<p>For already imported documents, using the <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST Store one or more documents"</a> endpoint, a content digest is automatically generated and stored (<a href="https://tools.ietf.org/html/rfc6234" target="_blank">"Secure Hash Algorythm, SHA256"</a>)</p>
+<p>For already imported documents, using the <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"Store one or more documents (POST)"</a> endpoint, a content digest is automatically generated and stored (<a href="https://tools.ietf.org/html/rfc6234" target="_blank">"Secure Hash Algorythm, SHA256"</a>)</p>
 <p>To validate the content digest for a stored document, you use the "Validate content digest by ID" endpoint. Send a request with the <i>objectId</i> which generates a new content digest based on the currently stored document. This newly generated content digest is compared with the formerly generated and stored one.</p>
 <p>To validate the content digest of a specific document (object) version, simply add a <code>/versions/{versionNr}</code> between the <i>objectId</i> and the suffix beginning with <code>/actions</code>.
 <h3>Responses <a href="#top">&uarr;</a></h3>
