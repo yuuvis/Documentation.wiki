@@ -92,7 +92,7 @@
 <h3 id="CMIS-BasedQueryLanguage-Full-TextSearchExamples">Full-Text Search <a href="#top">&uarr;</a></h3>
 <p>At the moment, there is a shortlist of stop words that will <strong>NOT</strong> be indexed.</p>
 <p><b>Some Examples</b></p>
-<table style="width:25%">
+<table style="width:50%">
    <tr>
       <td>and</td>
       <td>is</td>
