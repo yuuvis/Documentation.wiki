@@ -110,7 +110,7 @@
    </tr>
 </table>
 <a href="https://apimgmtsthowrvtr8afgvonq.blob.core.windows.net/content/MediaLibrary/API%20post%20call/stopwords_en-1.txt">
-<h3>Full list of Stop Words <a href="#top">&uarr;</a></h3>
+<p>Full list of Stop Words <a href="#top">&uarr;</a></p>
 <p>To perform full-text search, use <strong>CONTAINS</strong> in the <strong>WHERE</strong> clause.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select all invoices (invoice) where in fulltext either 'reminder', 'discount' or 'delay' was found.</b></div>
