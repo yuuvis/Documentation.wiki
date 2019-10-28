@@ -55,7 +55,7 @@
 <ul>
     <li>
         <div><b>Metadata</b></div>
-        <div>In yuuvis<sup>®</sup>, metadata are either object properties that are determined by the system, e. g., the creator or creation time of an object or describe the specific properties of a <a href='#Document'>business object</a>, e. g., the sender and recipient of an email. These properties can be used as search parameters to find business objects in the system.
+        <div>In yuuvis<sup>®</sup>, metadata are either object properties that are determined by the system, e. g., the creator or creation time of an object or describe the specific properties of a <a href='#D'>business object</a>, e. g., the sender and recipient of an email. These properties can be used as search parameters to find business objects in the system.
         <br/>>> <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"Endpoint | Get document metadata by ID"</a></div>
     </li>
     <li>
