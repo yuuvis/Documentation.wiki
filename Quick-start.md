@@ -100,7 +100,4 @@ cid_63apple is the content ID ("cid": "cid_63apple") in the contentStreams part 
 </ol>
 <br/><p>Now that you've successfully created your first document object inside of yuuvis®, and tested it in the yuuvis<sup>®</sup> developer's portal, you should be ready to jump into testing the other available endpoints. Just like the above example, you'll find plenty of query information to help you along.</p>
 <h3>If you get stuck <a href="#top">&uarr;</a></h3>
-<p><b>Online:</b> Visit #tech-support at <a href="https://yuuvis.slack.com/join/shared_invite/enQtNTgzOTkwNTQ3OTI2LWZhM2YwNjc1N2IwNmE4NWVkZjc5NzkyMTc0ZTFjOTg0MjFiY2QxZjRjMmI3NzgzNDM0NmQyYTI2ZDI4ZWJmNDQ">http://bit.ly/joinyuuvisonslack</a></p>
-<p><b>At the Hackathon:</b> Come see one of our experts over at the yuuvis<sup>®</sup> Help Table</p>
-<p>Good Luck!<br/>
-<p>- The yuuvis<sup>®</sup> Team -</p>
+<p><b>Email:</b><a href="mailto: support@yuuvis.com? subject="yuuvis tech support">support@yuuvis.com</a></p>
