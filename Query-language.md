@@ -262,7 +262,7 @@ SELECT COUNT(*) c, enaio:creationDate FROM enaio:object WHERE enaio:creationDate
    <div style="border-bottom-width: 1px;"><b>Examples</b></div>
    <div>
       <pre>SELECT contentStreamId, fileName, repositoryId FROM enaio:object;
-SELECT * FROM document WHERE mimeType&#39;message/rfc822&#39; ORDER BY title DESC;
+SELECT * FROM document WHERE mimeType=&#39;message/rfc822&#39; ORDER BY title DESC;
 SELECT COUNT(*) c, fileName FROM enaio:object GROUP BY fileName ORDER BY c DESC;</pre>
    </div>
 </div>
