@@ -1,5 +1,5 @@
 <h1>Dive into the yuuvis<sup>®</sup> API</h1>
-<p>The yuuvis<sup>®</sup> API lets you build new or enhance existing information management / document management solutions. Take the time to familiarize yourself with how the API and what it can do for you. :)</p>
+<p>The yuuvis<sup>®</sup> API lets you build new or enhance existing information management / document management solutions. Take the time to familiarize yourself with how the API and what it can do for you. </p>
 <p>The following information provides the foundation for you to work with the yuuvis<sup>®</sup> API.</p>
 <h2>Getting started</h2>
 <ol>
