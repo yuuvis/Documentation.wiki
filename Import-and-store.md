@@ -37,7 +37,7 @@
       <pre>{
     &quot;objects&quot;: [{
         &quot;properties&quot;: {
-            &quot;enaio:objectTypeId&quot;: {
+            &quot;system:objectTypeId&quot;: {
                 &quot;value&quot;: &quot;document&quot;
             },
             &quot;Name&quot;: {
@@ -167,7 +167,7 @@ public class SimpleTwoPartImport {
                     .getJSONArray("objects")
                     .getJSONObject(0)
                     .getJSONObject("properties")
-                    .getJSONObject("enaio:objectId")
+                    .getJSONObject("system:objectId")
                     .getString("value");
 
             //our backend is eventually consistent, so a timer ensures that the system ...
@@ -197,7 +197,7 @@ public class SimpleTwoPartImport {
       <pre>{
     &quot;objects&quot;: [{
         &quot;properties&quot;: {
-            &quot;enaio:objectTypeId&quot;: {
+            &quot;system:objectTypeId&quot;: {
                 &quot;value&quot;: &quot;document&quot;
             },
             &quot;Name&quot;: {
@@ -210,7 +210,7 @@ public class SimpleTwoPartImport {
     },
     {
       &quot;properties&quot;: {
-            &quot;enaio:objectTypeId&quot;: {
+            &quot;system:objectTypeId&quot;: {
                 &quot;value&quot;: &quot;document&quot;
             },
             &quot;Name&quot;: {
