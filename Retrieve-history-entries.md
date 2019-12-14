@@ -17,22 +17,22 @@
     <div>
         <pre>{
     &quot;properties&quot;: {
-        &quot;enaio:objectId&quot;: {
+        &quot;system:objectId&quot;: {
             &quot;value&quot;: 223439898
         },
-        &quot;enaio:objectTypeId&quot;: {
-            &quot;value&quot;: &quot;enaio:audit&quot;
+        &quot;system:objectTypeId&quot;: {
+            &quot;value&quot;: &quot;system:audit&quot;
         },
-        &quot;enaio:baseTypeId&quot;: {
+        &quot;system:baseTypeId&quot;: {
             &quot;value&quot;: &quot;item&quot;
         },
-        &quot;enaio:createdBy&quot;: {
+        &quot;system:createdBy&quot;: {
             &quot;value&quot;: &quot;353c631e-6a61-4e89-9512-8d275c826ce5&quot;
         },
-        &quot;enaio:tenant&quot;: {
+        &quot;system:tenant&quot;: {
             &quot;value&quot;: &quot;default&quot;
         },
-        &quot;enaio:creationDate&quot;: {
+        &quot;system:creationDate&quot;: {
             &quot;value&quot;: &quot;2018-12-21T12:23:34.510Z&quot;
         },
         &quot;description&quot;: {
@@ -50,7 +50,7 @@
         &quot;traceId&quot;: {
             &quot;value&quot;: &quot;b279402aa9a2073b&quot;
         },
-        &quot;enaio:versionNumber&quot;: {
+        &quot;system:versionNumber&quot;: {
             &quot;value&quot;: 1
         }
     }
