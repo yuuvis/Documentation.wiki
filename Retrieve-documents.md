@@ -64,13 +64,13 @@ String metadataResponseString = metadataResponse.body().string();</pre>
         <pre>{
 	&quot;query&quot;: {
 		&quot;maxItems&quot;: 50,
-		&quot;statement&quot;: &quot;SELECT * FROM enaio:object WHERE CONTAINS(&#39;European&#39;) AND Name Like &#39;E%&#39;&quot;,
+		&quot;statement&quot;: &quot;SELECT * FROM system:object WHERE CONTAINS(&#39;European&#39;) AND Name Like &#39;E%&#39;&quot;,
 		&quot;skipCount&quot;: 0
 	}
 }</pre>
     </div>
 </div>
-<p>This example query searches for all documents (objects) of type <em>enaio:object</em> whose content contains the string &quot;<em>European&quot;</em> and whose value of attribute <em>Name</em> begins with the character '<em>E'</em>.</p>
+<p>This example query searches for all documents (objects) of type <em>system:object</em> whose content contains the string &quot;<em>European&quot;</em> and whose value of attribute <em>Name</em> begins with the character '<em>E'</em>.</p>
 <table>
 <tr>
 <th>Status Code</th>
@@ -113,7 +113,7 @@ String metadataResponseString = metadataResponse.body().string();</pre>
     queryObject.put(&quot;query&quot;, queryAttributes);
     return queryObject.toString();
 }
-String query = createQueryJSON(&quot;SELECT * FROM enaio:object WHERE CONTAINS(&#39;Europan&#39;) AND Name Like &#39;E%&#39;&quot;, 0, 50);
+String query = createQueryJSON(&quot;SELECT * FROM system:object WHERE CONTAINS(&#39;Europan&#39;) AND Name Like &#39;E%&#39;&quot;, 0, 50);
 Request attributeSearchRequest = new Request.Builder()
         .header(&quot;Ocp-Apim-Subscription-Key&quot;, key)
         .url(baseUrl + &quot;/dms-core/objects/search&quot;)
