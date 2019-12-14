@@ -1,14 +1,15 @@
 <p><a href="./">Home</a></p>
 <hr/>
-<p><b>News</b></p>
-<ul>
-    <li> <a href="./Breaking-changes">Breaking changes <br/>(13th Dec 2019)</a></li>
-</ul>
 <p><b>Getting started</b></p>
 <ul>
     <li> <a href="https://yuuvis.io/">Sign Up</a></li>
     <li> <a href="./Quick-start">Quick Start</a></li>
     <li> <a href="./Got-stuck">If you get stuck</a></li>
+</ul>
+<hr/>
+<p><b>News</b></p>
+<ul>
+    <li> <a href="./Breaking-changes">Breaking changes <br/>(13th Dec 2019)</a></li>
 </ul>
 <hr/>
 <p><b>Endpoint overview</b></p>
