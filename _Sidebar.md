@@ -2,7 +2,7 @@
 <hr/>
 <p><b>News</b></p>
 <ul>
-    <li> <a href="./Breaking-changes">Breaking changes (13th Dec 2019)</a></li>
+    <li> <a href="./Breaking-changes">Breaking changes <br/>(13th Dec 2019)</a></li>
 </ul>
 <p><b>Getting started</b></p>
 <ul>
