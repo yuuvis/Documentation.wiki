@@ -193,7 +193,7 @@ System.out.println(validationResponseAsString);</pre>
         &lt;/propertyDateTimeDefinition&gt;
 	&lt;typeDocumentDefinition&gt;
             &lt;id&gt;email&lt;/id&gt;
-            &lt;baseId&gt;enaio:document&lt;/baseId&gt;
+            &lt;baseId&gt;system:document&lt;/baseId&gt;
             &lt;propertyReference&gt;from&lt;/propertyReference&gt;
             &lt;propertyReference&gt;to&lt;/propertyReference&gt;
             &lt;propertyReference&gt;received&lt;/propertyReference&gt;
@@ -476,11 +476,11 @@ System.out.println(validationResponseAsString);</pre>
                                 <td>
                                     <p>This indicates the base type of this object type. The following object types are supported: </p>
                                     <ul>
-                                        <li><code>enaio:document</code></li>
-                                        <li><code>enaio:folder</code>
+                                        <li><code>system:document</code></li>
+                                        <li><code>system:folder</code>
                                             <br/>
                                         </li>
-                                        <li><code>enaio:secondary</code>
+                                        <li><code>system:secondary</code>
                                             <br/>
                                         </li>
                                     </ul>
@@ -583,20 +583,20 @@ System.out.println(validationResponseAsString);</pre>
 	&lt;/propertyStringDefinition&gt;
         &lt;typeDocumentDefinition&gt;
             &lt;id&gt;documentType1&lt;/id&gt;
-            &lt;baseId&gt;enaio:document&lt;/baseId&gt;
+            &lt;baseId&gt;system:document&lt;/baseId&gt;
             &lt;propertyReference&gt;str1&lt;/propertyReference&gt;
             &lt;contentStreamAllowed&gt;required&lt;/contentStreamAllowed&gt;
 	    &lt;fileable&gt;true&lt;/fileable&gt;
         &lt;/typeDocumentDefinition&gt;
     	&lt;typeFolderDefinition&gt;
     	    &lt;id&gt;folderA&lt;/id&gt;
-            &lt;baseId&gt;enaio:folder&lt;/baseId&gt;
+            &lt;baseId&gt;system:folder&lt;/baseId&gt;
        	    &lt;propertyReference&gt;str1&lt;/propertyReference&gt;
             &lt;propertyReference queryableOnChildren="true"&gt;str2&lt;/propertyReference&gt;
     	&lt;/typeFolderDefinition&gt;
     	&lt;typeFolderDefinition&gt;
             &lt;id&gt;folderB&lt;/id&gt;
-            &lt;baseId&gt;enaio:folder&lt;/baseId&gt;
+            &lt;baseId&gt;system:folder&lt;/baseId&gt;
             &lt;propertyReference queryableOnChildren="true"&gt;str1&lt;/propertyReference&gt;
             &lt;propertyReference queryableOnChildren="false"&gt;str2&lt;/propertyReference&gt;
             &lt;propertyReference queryableOnChildren="true"&gt;str3&lt;/propertyReference&gt;
@@ -607,7 +607,7 @@ System.out.println(validationResponseAsString);</pre>
                 <h4 id="SchemaDefinition-SecondaryObjectTypeDefinitions">Secondary Object Type Definitions</h4>
                 <p>Secondary object types are abstract. This means that secondary object types cannot be instantiated. Secondary object types allow you to design a more complex schema. In a way the concept of secondary object types is similar to the concept of inheritance.</p>
                 <p>Secondary object types can be used to group properties and then assign these property groups to other object types. Like other object types, a secondary object type can have references to properties. Document object types can in turn reference secondary object types, which gives them their properties.</p>
-                <p>Document object types have a property <em>enaio:secondaryObjectTypeIds</em> that contains the secondary object types associated with the document object type in the schema. This allows secondary object types to be taken into account during the search. The property <em>enaio:secondaryObjectTypeIds</em> is set by the repository using the schema.</p>
+                <p>Document object types have a property <em>system:secondaryObjectTypeIds</em> that contains the secondary object types associated with the document object type in the schema. This allows secondary object types to be taken into account during the search. The property <em>system:secondaryObjectTypeIds</em> is set by the repository using the schema.</p>
                 <p>Secondary object types can also be without properties. Their use can then be understood as categorization of document types (tagging).</p>
                 <div style="border-width: 1px;">
                     <div style="border-bottom-width: 1px;">
@@ -637,19 +637,19 @@ System.out.println(validationResponseAsString);</pre>
         &lt;/propertyStringDefinition&gt;
         &lt;typeDocumentDefinition&gt;
             &lt;id&gt;documentType1&lt;/id&gt;
-            &lt;baseId&gt;enaio:document&lt;/baseId&gt;
+            &lt;baseId&gt;system:document&lt;/baseId&gt;
             &lt;propertyReference&gt;str1&lt;/propertyReference&gt;
             &lt;contentStreamAllowed&gt;required&lt;/contentStreamAllowed&gt;
             &lt;secondaryObjectTypeId&gt;secondaryA&lt;/secondaryObjectTypeId&gt;
         &lt;/typeDocumentDefinition&gt;
         &lt;typeSecondaryDefinition&gt;
             &lt;id&gt;secondaryA&lt;/id&gt;
-            &lt;baseId&gt;enaio:secondary&lt;/baseId&gt;
+            &lt;baseId&gt;system:secondary&lt;/baseId&gt;
             &lt;propertyReference&gt;str2&lt;/propertyReference&gt;
         &lt;/typeSecondaryDefinition&gt;
         &lt;typeSecondaryDefinition&gt;
             &lt;id&gt;secondaryB&lt;/id&gt;
-            &lt;baseId&gt;enaio:secondary&lt;/baseId&gt;
+            &lt;baseId&gt;system:secondary&lt;/baseId&gt;
             &lt;propertyReference&gt;str2&lt;/propertyReference&gt;
             &lt;propertyReference&gt;str3&lt;/propertyReference&gt;
         &lt;/typeSecondaryDefinition&gt;
@@ -668,16 +668,16 @@ System.out.println(validationResponseAsString);</pre>
     "objects": [
         {
             "properties": {
-                "enaio:objectId": {
+                "system:objectId": {
                     "value": "7bce6618-2b0e-4abf-af26-e4137e6b0461"
                 },
-                "enaio:baseTypeId": {
-                    "value": "enaio:document"
+                "system:baseTypeId": {
+                    "value": "system:document"
                 },
-                "enaio:objectTypeId": {
+                "system:objectTypeId": {
                     "value": "documentType1"
                 },
-                "enaio:secondaryObjectTypeIds": {
+                "system:secondaryObjectTypeIds": {
                     "value": [
                         "secondaryA"
                     ]
@@ -699,4 +699,4 @@ System.out.println(validationResponseAsString);</pre>
                     </div>
                 </div>
                 <h3 id="SchemaDefinition-SystemProperties">System Properties <a href="#top">&uarr;</a></h3>
-                <p>In addition to the properties assigned to the object types in the schema, each object type has a set of system properties (e.g. <em>enaio:objectId</em>, <em>enaio:createdBy</em>, <em>enaio:creationDate</em>). The values of system properties are set by the system.</p>
+                <p>In addition to the properties assigned to the object types in the schema, each object type has a set of system properties (e.g. <em>system:objectId</em>, <em>system:createdBy</em>, <em>system:creationDate</em>). The values of system properties are set by the system.</p>
