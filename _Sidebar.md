@@ -1,8 +1,8 @@
 <p><a href="./">Home</a></p>
 <hr/>
-<p><b>Breaking changes</b></p>
+<p><b>News</b></p>
 <ul>
-    <li> <a href="./Breaking-changes">Breaking changes</a></li>
+    <li> <a href="./Breaking-changes as of 13th Dec 2019">Breaking changes</a></li>
 </ul>
 <p><b>Getting started</b></p>
 <ul>
