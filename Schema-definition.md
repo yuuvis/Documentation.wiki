@@ -1,3 +1,5 @@
+<p><font color="red"><b>Important</b></font> &rarr; <a href="./Breaking-Changes">Please check out the breaking changes as of 13th December 2019</a></p>
+</hr>
 <h1>Schema definition</h1>
 <p id="top">Your personal, tenant-specific schema, consists of unchangeable system properties, and the global schema. It determines the attributes and properties that objects must or may have. This basic information provides details about the general structure of the schema. Note that the mentioned expect a schema in XML format.
     <p>
@@ -7,7 +9,7 @@
                 <li><a href='#SchemaDefinition-Structure'>Schema Structure</a></li>
             </ul>
         </div>
-        <h2 id="SchemaDefinition-Endpoints">Endpoint Overview <a href="#top">&uarr;</a></h2>
+<h2 id="SchemaDefinition-Endpoints">Endpoint Overview <a href="#top">&uarr;</a></h2>
 <p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/admin-api">Try it out - API Component "Admin"</a><br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
         <div>
