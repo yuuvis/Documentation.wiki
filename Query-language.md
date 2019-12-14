@@ -178,45 +178,45 @@
 <h2 id="CMIS-BasedQueryLanguage-Aggregations(COUNT(*),GROUPBY)">Aggregations (COUNT(*), GROUP BY) <a href="#top">&uarr;</a></h2>
 <p>To determine the number of objects with special properties, queries can be aggregated. All objects with the same entry in the field specified after the GROUP BY clause are summarized. The number of objects is returned to the field 'OBJECT_COUNT' without the assignment of aliases.</p>
 <div style="border-width: 1px;">
-   <div style="border-bottom-width: 1px;"><b>Select the number of objects (enaio:object) with type specification, aggregated by the type of the object.</b></div>
+   <div style="border-bottom-width: 1px;"><b>Select the number of objects (system:object) with type specification, aggregated by the type of the object.</b></div>
    <div>
-      <pre>SELECT COUNT(*),type FROM enaio:object GROUP BY type;</pre>
+      <pre>SELECT COUNT(*),type FROM system:object GROUP BY type;</pre>
    </div>
 </div>
 <br/>
 <p>It is also possible to aggregate several fields. In this case, all combinations of the fields mentioned are returned.</p>
 <div style="border-width: 1px;">
-   <div style="border-bottom-width: 1px;"><b>Select the number of objects (enaio:object) with type and title specification, aggregated by the type and title of the object.</b></div>
+   <div style="border-bottom-width: 1px;"><b>Select the number of objects (system:object) with type and title specification, aggregated by the type and title of the object.</b></div>
    <div>
-      <pre>SELECT COUNT(*),type,title FROM enaio:object GROUP BY type,title;</pre>
+      <pre>SELECT COUNT(*),type,title FROM system:object GROUP BY type,title;</pre>
    </div>
 </div>
 <br/>
 <p>The <strong>GROUP BY</strong> function can be used without the <strong>COUNT(*)</strong> function. Then all combinations of the mentioned fields are returned without their numbers.</p>
 <div style="border-width: 1px;">
-   <div style="border-bottom-width: 1px;"><b>Select 'type' of all objects (enaio:object), aggregated by the type of the object.</b></div>
+   <div style="border-bottom-width: 1px;"><b>Select 'type' of all objects (system:object), aggregated by the type of the object.</b></div>
    <div>
-      <pre>SELECT type FROM enaio:object GROUP BY type;</pre>
+      <pre>SELECT type FROM system:object GROUP BY type;</pre>
    </div>
 </div>
 <br/>
 <p>To sort the result list of an aggregation, use the  <strong>ORDER BY</strong> clause, with or without alias.<br/></p>
 <div style="border-width: 1px;">
-   <div style="border-bottom-width: 1px;"><b>Select the number of objects (enaio:object) with type specification, aggregated by the type of the object, with the result list sorted in ascending order of 'type'.</b></div>
+   <div style="border-bottom-width: 1px;"><b>Select the number of objects (system:object) with type specification, aggregated by the type of the object, with the result list sorted in ascending order of 'type'.</b></div>
    <div>
-      <pre>SELECT COUNT(*),type FROM enaio:object GROUP BY type ORDER BY type ASC;</pre>
+      <pre>SELECT COUNT(*),type FROM system:object GROUP BY type ORDER BY type ASC;</pre>
    </div>
 </div>
 <div style="border-width: 1px;">
-   <div style="border-bottom-width: 1px;"><b>With alias: Select the number and 'type' with alias 't' of all objects (enaio:object), aggregated by 'type', with the result list sorted in descending order of alias t (type).</b></div>
+   <div style="border-bottom-width: 1px;"><b>With alias: Select the number and 'type' with alias 't' of all objects (system:object), aggregated by 'type', with the result list sorted in descending order of alias t (type).</b></div>
    <div>
-      <pre>SELECT COUNT(*),type t FROM enaio:object GROUP BY type ORDER BY t DESC;</pre>
+      <pre>SELECT COUNT(*),type t FROM system:object GROUP BY type ORDER BY t DESC;</pre>
    </div>
 </div>
 <div style="border-width: 1px;">
-   <div style="border-bottom-width: 1px;"><b>Select the number with alias 'c' and 'type' of all objects (enaio:object), aggregated by 'type', with the result list sorted in descending order of alias c (number of objects).</b></div>
+   <div style="border-bottom-width: 1px;"><b>Select the number with alias 'c' and 'type' of all objects (system:object), aggregated by 'type', with the result list sorted in descending order of alias c (number of objects).</b></div>
    <div>
-      <pre>SELECT COUNT(*) c,type FROM enaio:object GROUP BY type ORDER BY c DESC;</pre>
+      <pre>SELECT COUNT(*) c,type FROM system:object GROUP BY type ORDER BY c DESC;</pre>
    </div>
 </div>
 <h2 id="CMIS-BasedQueryLanguage-ProvideddatefunctionsinWHEREclause">Provided date functions in WHERE clause <a href="#top">&uarr;</a></h2>
@@ -234,16 +234,16 @@
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Usage</b></div>
    <div>
-      <pre>SELECT ... FROM ... WHERE enaio:creationDate IN today();
+      <pre>SELECT ... FROM ... WHERE system:creationDate IN today();
 </pre>
    </div>
 </div>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Examples</b></div>
    <div>
-      <pre>SELECT contentStreamId, fileName, repositoryId FROM enaio:object WHERE enaio:creationDate IN lastmonth();
-SELECT * FROM document WHERE enaio:lastModificationDate IN today() AND enaio:creationDate IN lastyear() ORDER BY enaio:creationDate DESC;
-SELECT COUNT(*) c, enaio:creationDate FROM enaio:object WHERE enaio:creationDate IN thisyear() GROUP BY enaio:creationDate ORDER BY c DESC;</pre>
+      <pre>SELECT contentStreamId, fileName, repositoryId FROM system:object WHERE system:creationDate IN lastmonth();
+SELECT * FROM document WHERE system:lastModificationDate IN today() AND system:creationDate IN lastyear() ORDER BY system:creationDate DESC;
+SELECT COUNT(*) c, system:creationDate FROM system:object WHERE system:creationDate IN thisyear() GROUP BY system:creationDate ORDER BY c DESC;</pre>
    </div>
 </div>
 <h2 id="CMIS-BasedQueryLanguage-Queriesoncontentstreamfields">Queries on contentstream fields <a href="#top">&uarr;</a></h2>
@@ -261,9 +261,9 @@ SELECT COUNT(*) c, enaio:creationDate FROM enaio:object WHERE enaio:creationDate
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Examples</b></div>
    <div>
-      <pre>SELECT contentStreamId, fileName, repositoryId FROM enaio:object;
+      <pre>SELECT contentStreamId, fileName, repositoryId FROM system:object;
 SELECT * FROM document WHERE mimeType=&#39;message/rfc822&#39; ORDER BY title DESC;
-SELECT COUNT(*) c, fileName FROM enaio:object GROUP BY fileName ORDER BY c DESC;</pre>
+SELECT COUNT(*) c, fileName FROM system:object GROUP BY fileName ORDER BY c DESC;</pre>
    </div>
 </div>
 <h2 id="CMIS-BasedQueryLanguage-Query-JSONformat">Query - JSON format <a href="#top">&uarr;</a></h2>
@@ -294,7 +294,7 @@ SELECT COUNT(*) c, fileName FROM enaio:object GROUP BY fileName ORDER BY c DESC;
    <div>
       <pre>{
   &quot;query&quot; : {
-    &quot;statement&quot; : &quot;SELECT * from enaio:object WHERE enaio:createdBy = @userId AND enaio:roles IN @userRoles&quot;
+    &quot;statement&quot; : &quot;SELECT * from system:object WHERE system:createdBy = @userId AND system:roles IN @userRoles&quot;
  }
 }</pre>
    </div>
@@ -305,7 +305,7 @@ SELECT COUNT(*) c, fileName FROM enaio:object GROUP BY fileName ORDER BY c DESC;
 <div>
    <pre>{
   &quot;query&quot; : {
-    &quot;statement&quot; : &quot;SELECT * from enaio:object WHERE email = @emailAddress AND email:from IN @from&quot;,
+    &quot;statement&quot; : &quot;SELECT * from system:object WHERE email = @emailAddress AND email:from IN @from&quot;,
  	&quot;parameters&quot;: {													// optional, only if @ Parameter occurs in statement 
 		&quot;emailAddress&quot;: &quot;info@optimal-systems.de&quot;,
 		&quot;from&quot;: &quot;(&#39;hallo@huhu.de&#39;,&#39;info@huhu.de&#39;)&quot;
