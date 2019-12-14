@@ -9,7 +9,7 @@
 <hr/>
 <p><b>News</b></p>
 <ul>
-    <li> <a href="./Breaking-Changes">Breaking changes <br/>(13th Dec 2019)</a></li>
+    <li> <a href="./Breaking-Changes"><font color="red">Breaking changes <br/>(13th Dec 2019)</font></a></li>
 </ul>
 <hr/>
 <p><b>Endpoint overview</b></p>
