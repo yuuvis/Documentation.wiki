@@ -1,5 +1,9 @@
 <p><a href="./">Home</a></p>
 <hr/>
+<p><b>Breaking changes</b></p>
+<ul>
+    <li> <a href="./Breaking-changes">Breaking changes</a></li>
+</ul>
 <p><b>Getting started</b></p>
 <ul>
     <li> <a href="https://yuuvis.io/">Sign Up</a></li>
