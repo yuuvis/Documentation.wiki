@@ -161,9 +161,9 @@ System.out.println(validationResponseAsString);</pre>
                         <b>A valid example schema</b>
                     </div>
                     <div>
-                        <pre>&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v4.0/" 
+                        <pre>&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v5.0/" 
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-        xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v4.0/ dmsCloud-schema.xsd"&gt;
+        xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v5.0/ dmsCloud-schema.xsd"&gt;
         &lt;propertyStringDefinition&gt;
             &lt;id&gt;from&lt;/id&gt;
             &lt;propertyType&gt;string&lt;/propertyType&gt;
@@ -394,9 +394,9 @@ System.out.println(validationResponseAsString);</pre>
                     </div>
                     <div>
                         <pre>
-&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v4.0/" 
+&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v5.0/" 
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-        xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v4.0/ dmsCloud-schema.xsd"&gt;
+        xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v5.0/ dmsCloud-schema.xsd"&gt;
         &lt;propertyTableDefinition&gt;
             &lt;id&gt;aTableProperty&lt;/id&gt;
             &lt;propertyType&gt;table&lt;/propertyType&gt;
@@ -560,9 +560,9 @@ System.out.println(validationResponseAsString);</pre>
                         <b>A schema containing folder object types</b>
                     </div>
                     <div>
-                        <pre>&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v4.0/" 
+                        <pre>&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v5.0/" 
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-        xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v4.0/ dmsCloud-schema.xsd"&gt;
+        xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v5.0/ dmsCloud-schema.xsd"&gt;
         &lt;propertyStringDefinition&gt;
             &lt;id&gt;str1&lt;/id&gt;
             &lt;propertyType&gt;string&lt;/propertyType&gt;
@@ -614,9 +614,9 @@ System.out.println(validationResponseAsString);</pre>
                         <b>A schema containing secondary object types</b>
                     </div>
                     <div>
-                        <pre>&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v4.0/" 
+                        <pre>&lt;schema xmlns="http://optimal-systems.org/ns/dmscloud/schema/v5.0/" 
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-        xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v4.0/ dmsCloud-schema.xsd"&gt;
+        xsi:schemaLocation="http://optimal-systems.org/ns/dmscloud/schema/v5.0/ dmsCloud-schema.xsd"&gt;
         &lt;propertyStringDefinition&gt;
             &lt;id&gt;str1&lt;/id&gt;
             &lt;propertyType&gt;string&lt;/propertyType&gt;
