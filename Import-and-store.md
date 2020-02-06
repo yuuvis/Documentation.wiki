@@ -14,7 +14,7 @@
             <li><a href='#ImportingDocumentsviaCoreAPI-Response'>Response</a></li>
           </ul>
         </li>
-   
+   </ul>
       </li>
       <li>
          <a href='#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode'>Importing and Storing Multiple Documents in Batch Mode</a>
