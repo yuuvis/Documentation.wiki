@@ -14,7 +14,7 @@
             <li><a href='#ImportingDocumentsviaCoreAPI-Response'>Response</a></li>
           </ul>
         </li>
-        <li><a href='#TwoPartPartImport'>Import using two POST requests</a></li>
+   
       </li>
       <li>
          <a href='#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode'>Importing and Storing Multiple Documents in Batch Mode</a>
@@ -116,79 +116,7 @@
       <td>Invalid Metadata</td>
    </tr>
 </table>
-<h3 id="TwoPartPartImport">Import using two POST requests <a href="#top">&uarr;</a></h3>
-<p>Using the content type <code>'multipart/form-data'</code> with purely binary body parts can be tricky to implement with certain languages or libraries (i.e. C++; JavaScript Axios…). If you are struggling with the multipart requests, you should consider using the alternative import method consisting of two HTTP POST requests, in which metadata is imported first and content is updated to the created object second.</p>
-<p><b>Note</b> that this option is only available if the object you are trying to create is of a type that allows for missing content (<a href="./Schema-definition#SchemaDefinition-DocumentObjectTypeDefinitions">"Document Object Type Definitions, contentStreamAllowed"</a>).</p>
-<p>To import metadata without content, you simply post the metadata.json file to the <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST Update document index data by ID" endpoint</a>, (<code>/dms-core/objects</code>) of the yuuvis<sup>®</sup> API. From the response of your HTTP POST request, you retrieve the <code>objectId</code> of your new metadata object.</p>
-<p>Using this <code>objectId</code>, you can construct the URL for updating you content, to which you post your content file with an appropriate content type. This update is similar to the content update described in the <a href="./Update-documents">"Update Documents"</a>. Once your update is completed, you will end up with a complete (metadata + content) document.
-<p><b>Important:</b> if you use the two HTTP POST requests the version number will have incremented during the update, so the initial version of our complete document would be '2' instead of '1' for documents imported using a multipart request.</p>
-<div style="border-width: 1px;">
-   <div style="border-bottom-width: 1px;"><b>Two POST requests with OkHttp3</b></div>
-   <div>
-      <pre>
-import okhttp3.*;
-import okhttp3.MediaType;
-import org.json.JSONObject;
 
-import java.io.File;
-import java.net.CookieManager;
-import java.net.CookiePolicy;
-import java.util.concurrent.TimeUnit;
-
-public class SimpleTwoPartImport {
-    public static final MediaType JSON = MediaType.parse("application/json; charset=utf-8");
-    public static final MediaType PLAINTEXT = MediaType.parse("text/plain; charset=utf-8");
-    public static final String key = "";
-    public static final String baseUrl = "https://api.yuuvis.io";
-
-    public static String metadataFilePath = "D:\\Projects\\metaData.json";
-    public static String contentFilePath = "D:\\Projects\\test.txt";
-
-    public static void main(String[] args) {
-        try{
-            OkHttpClient.Builder builder = new OkHttpClient.Builder();
-            builder.cookieJar(new JavaNetCookieJar(new CookieManager(null, CookiePolicy.ACCEPT_ALL)));
-            OkHttpClient client = builder.build();
-
-            //first, only import Metadata
-            Request importMetadataRequest = new Request.Builder()
-                    .header("Ocp-Apim-Subscription-Key", key)
-                    .url(baseUrl+"/dms-core/objects")
-                    .post(RequestBody.create(JSON, new File(metadataFilePath)))
-                    .build();
-
-            Response importMetadataResponse = client.newCall(importMetadataRequest).execute();
-            String importMetadataResponseBodyString = importMetadataResponse.body().string();
-            System.out.println(importMetadataResponseBodyString);
-
-            //then extract the objectID from the response
-            JSONObject importResponseJsonObject = new JSONObject(importMetadataResponseBodyString);
-            String objectId = importResponseJsonObject
-                    .getJSONArray("objects")
-                    .getJSONObject(0)
-                    .getJSONObject("properties")
-                    .getJSONObject("system:objectId")
-                    .getString("value");
-
-            //our backend is eventually consistent, so a timer ensures that the system ...
-            // ... has converged to the latest current state
-            TimeUnit.SECONDS.sleep(1);
-            //finally update the content to the /contents/file endpoint of our object
-            Request updateContentRequest = new Request.Builder()
-                    .header("Ocp-Apim-Subscription-Key", key)
-                    .header("Content-Disposition", "attachment; filename=\"test.txt\"")
-                    .url(baseUrl+"/dms-core/objects/"+objectId+"/contents/file")
-                    .post(RequestBody.create(PLAINTEXT, new File(contentFilePath)))
-                    .build();
-            Response updateContentResponse = client.newCall(updateContentRequest).execute();
-            System.out.println(updateContentResponse.code());
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
-    }
-}</pre>
-</div>
-</div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">Importing and Storing Multiple Documents in Batch Mode <a href="#top">&uarr;</a></h2>
 <p>If you would like to import and store multiple documents (objects) at the same time, you can use the same endpoint: <a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"POST store one or more documents"</a>. <br/>Instead of a single object, the <code>objects</code> list consists of several metadata records. The individual content files of the objects then each require a unique <code>cid</code> as the name of the FormDataParts in the multipart request. This <code>cid</code> is referenced in the associated metadata record in the <code>contentStreams</code> list, which allows metadata to be uniquely assigned to content.</p>
 <div style="border-width: 1px;">
