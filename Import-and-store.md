@@ -235,7 +235,7 @@
 <p>There are two ways to set an object under retention:</p>
 <ol>
     <li>The object can first be imported with an expiration date or</li>
-    <li>an expiration date can be added to a previously existing object using a <a href='#UpdatingDocumentsviaCoreAPI-UpdateMetadata'>metadata update</a>.</li>
+    <li>an expiration date can be added to a previously existing object using a <a href='./Update-documents/#UpdatingDocumentsviaCoreAPI-UpdateMetadata'>metadata update</a>.</li>
 </ol>
 <p>Some conditions to the values of these retention properties are if an object has an expiration date, its value must come before the creation date. Also, if the expiration date is null, the start of retention and the destruction date must be null as well. Lastly, if a destruction date is set, it must either equal to or surpass the expiration date.</p>
 <h3>Effects of Retentions<a href="#top">&uarr;</a></h3>
