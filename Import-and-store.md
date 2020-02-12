@@ -25,6 +25,7 @@
       </li>
     <li><a href="#ImportingDocumentsviaCoreAPI-ImportCompoundDocuments">Importing Compound Documents</a></li>
     <li><a href="#ImportingDocumentsviaCoreAPI-ContentDigestGeneration">Content Digest - Generation and Validation</a></li>
+    <li><a href="#Retention">Retention - Protect your documents from being deleted or changed</a></li>
    </ul>
 </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document <a href="#top">&uarr;</a></h2>
@@ -203,4 +204,41 @@
      <td>409</td>
      <td>Conflict - The generated content digest of the specified version does not match the value stored in the index data.</td>
    </tr>
+<h2 id="Retention">Retention - Protect your documents from being deleted or changed<a href="#top">&uarr;</a></h2>
+<p>Retentions can be used to customize and ensure documents are not deleted or changed through setting proper times/dates. An object is under retention if it has the property system:rmExpirationDate and if the value of this property lies in the future. The object's life can be extended up to an infinite amount of years for the sake of your archiving needs.</p>
+<h3>Precondition<a href="#top">&uarr;</a></h3>
+<p>There is a secondary object type system:rmDestructionRetention. To use retentions, the schema must contain an object type that uses this secondary object type. Objects of this type can have retentions.</p>
+<div style="border-width: 1px;">
+    <div style="border-bottom-width: 1px;"><b>Properties of system:rmDestructionRetention</b></div>
+    <div>
+       <pre>
+        &lt;propertyDateTimeDefinition&gt;
+            &lt;id&gt;system:rmExpirationDate&lt;/id&gt;
+            &lt;propertyType&gt;datetime&lt;/propertyType&gt;
+            &lt;cardinality&gt;single&lt;/cardinality&gt;
+            &lt;required&gt;false&lt;/required&gt;
+        &lt;/propertyDateTimeDefinition&gt;
+        &lt;propertyDateTimeDefinition&gt;
+            &lt;id&gt;system:rmStartOfRetention&lt;/id&gt;
+            &lt;propertyType&gt;datetime&lt;/propertyType&gt;
+            &lt;cardinality&gt;single&lt;/cardinality&gt;
+            &lt;required&gt;false&lt;/required&gt;
+        &lt;/propertyDateTimeDefinition&gt;
+        &lt;propertyDateTimeDefinition&gt;
+            &lt;id&gt;system:rmDestructionDate&lt;/id&gt;
+            &lt;propertyType&gt;datetime&lt;/propertyType&gt;
+            &lt;cardinality&gt;single&lt;/cardinality&gt;
+            &lt;required&gt;false&lt;/required&gt;
+        &lt;/propertyDateTimeDefinition&gt;</pre>
+    </div>
+ </div>
+<p>There are two ways to set an object under retention:</p>
+<ol>
+    <li>The object can first be imported with an expiration date or</li>
+    <li>an expiration date can be added to a previously existing object using a metadata update.</li>
+</ol>
+<p>Some conditions to the values of these retention properties are if an object has an expiration date, its value must come before the creation date. Also, if the expiration date is null, the start of retention and the destruction date must be null as well. Lastly, if a destruction date is set, it must either equal to or surpass the expiration date.</p>
+<h3>Effects of Retentions<a href="#top">&uarr;</a></h3>
+<p>If an expiration date has been set, it is not possible to change its content or delete the object before its expiration date. The other two properties have no particular uses provided by the system. Also, if an object is under retention, it is still possible to update its metadata; however, the expiration date cannot be removed or replaced by an earlier date.</p>
+<p>An Object under retention cannot be deleted or changed even by users that have a write or delete permission; retentions are stronger than write or delete permissions.</p>
 </table>
