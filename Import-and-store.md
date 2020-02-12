@@ -205,7 +205,7 @@
      <td>Conflict - The generated content digest of the specified version does not match the value stored in the index data.</td>
    </tr></table>
 <h2 id="Retention">Retention - Protect your documents from being deleted or changed<a href="#top">&uarr;</a></h2>
-<p>Retentions can be used to customize and ensure documents are not deleted or changed through setting proper times/dates. An object is under retention if it has the property system:rmExpirationDate and if the value of this property lies in the future. The object's life can be extended up to an infinite amount of years for the sake of your archiving needs.</p>
+<p>Retentions can be used to customize and ensure documents are not deleted or changed through setting proper times/dates. An object is under retention if it has the property <code>system:rmExpirationDate</code> and if the value of this property lies in the future. The object's life can be extended up to an infinite amount of years for the sake of your archiving needs.</p>
 <h3>Precondition<a href="#top">&uarr;</a></h3>
 <p>There is a secondary object type system:rmDestructionRetention. To use retentions, the schema must contain an object type that uses this secondary object type (<a href='./Schema-definition#SchemaDefinition-Structure'>"Schema Structure"</a>). Objects of this type can have retentions.</p>
 <div style="border-width: 1px;">
@@ -234,7 +234,7 @@
  </div>
 <p>There are two ways to set an object under retention:</p>
 <ol>
-    <li>The object can first be imported with an expiration date or</li>
+    <li>the object can first be imported with an expiration date or</li>
     <li>an expiration date can be added to a previously existing object using a <a href='./Update-documents/#UpdatingDocumentsviaCoreAPI-UpdateMetadata'>metadata update</a>.</li>
 </ol>
 <p>Some conditions to the values of these retention properties are if an object has an expiration date, its value must come before the creation date. Also, if the expiration date is null, the start of retention and the destruction date must be null as well. Lastly, if a destruction date is set, it must either equal to or surpass the expiration date.</p>
