@@ -23,9 +23,9 @@
             <li><a href='#ImportingDocumentsviaCoreAPI-Response.1'>Response</a></li>
          </ul>
       </li>
-    <li><a href="#ImportingDocumentsviaCoreAPI-ImportCompoundDocuments">Importing Compound Documents</a></li>
-    <li><a href="#ImportingDocumentsviaCoreAPI-ContentDigestGeneration">Content Digest - Generation and Validation</a></li>
-    <li><a href="#Retention">Retention - Protect your documents from being deleted or changed</a></li>
+    <li><a href='#ImportingDocumentsviaCoreAPI-ImportCompoundDocuments'>Importing Compound Documents</a></li>
+    <li><a href='#ImportingDocumentsviaCoreAPI-ContentDigestGeneration'>Content Digest - Generation and Validation</a></li>
+    <li><a href='#Retention'>Retention - Protect your documents from being deleted or changed</a></li>
    </ul>
 </div>
 <h2 id="ImportingDocumentsviaCoreAPI-ImportaSingleDocument">Importing and Storing a Single Document <a href="#top">&uarr;</a></h2>
