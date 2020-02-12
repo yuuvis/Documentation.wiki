@@ -208,6 +208,7 @@
 <p>Retentions can be used to customize and ensure documents are not deleted or changed through setting proper times/dates. An object is under retention if it has the property system:rmExpirationDate and if the value of this property lies in the future. The object's life can be extended up to an infinite amount of years for the sake of your archiving needs.</p>
 <h3>Precondition<a href="#top">&uarr;</a></h3>
 <p>There is a secondary object type system:rmDestructionRetention. To use retentions, the schema must contain an object type that uses this secondary object type. Objects of this type can have retentions.</p>
+<p><a href='#SchemaDefinition-Structure'>Schema Structure</a></p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Properties of system:rmDestructionRetention</b></div>
     <div>
