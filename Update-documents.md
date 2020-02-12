@@ -7,7 +7,7 @@
         <ul>
             <li><a href='#UpdatingDocumentsviaCoreAPI-UpdatingDocuments'>Updating Documents</a>
                 <ul>
-                    <li><a href='#UpdatingDocumentsviaCoreAPI-UpdateMetadata'>Updatíng Metadata</a></li>
+                    <li><a href='#UpdatingDocumentsviaCoreAPI-UpdateMetadata'>Updating Metadata</a></li>
                     <li><a href='#UpdatingDocumentsviaCoreAPI-UpdateContent'>Updating Content</a></li>
                 </ul>
             </li>
