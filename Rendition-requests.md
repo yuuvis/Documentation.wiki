@@ -11,7 +11,7 @@
 
 </p>
 <h2 id="RendtitionHowDoesItWork">How does it work? <a href="#top">&uarr;</a></h2>
-<p>With yuuvis® Ultimate, you have different methods to get a rendition or rendition information via an document’s object ID.</p>
+<p>With yuuvis<sup>®</sup> Ultimate, you have different methods to get a rendition or rendition information via an document’s object ID.</p>
 <ul>
 <li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get PDF rendition</a>" endpoint (GET …/pdf) | 
     "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get PDF rendition (specified version)</a>" endpoint (GET …/versions/…/pdf)
