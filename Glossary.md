@@ -5,7 +5,7 @@
 <ul>
     <li>
         <div><b>CMIS</b></div>
-        <div>The CMIS-Based Query Language serves to standardize DMS requests with the yuuvis<sup>®</sup> API. It consists of a subset of the SQL-92 grammar, augmented by a syntax for requesting full text. Thus, the CMIS query language provides a relational view of the data. The virtual tables requested in the FROM clause correspond to DMS object types and the virtual columns requested in SELECT correspond to the CMIS properties (metadata).
+        <div>The CMIS-Based Query Language serves to standardize DMS requests with the yuuvis<sup>®</sup> Ultimate. It consists of a subset of the SQL-92 grammar, augmented by a syntax for requesting full text. Thus, the CMIS query language provides a relational view of the data. The virtual tables requested in the FROM clause correspond to DMS object types and the virtual columns requested in SELECT correspond to the CMIS properties (metadata).
         <br/>>> <a href="./Query-language">"How to ... | CMIS-Based Query Language"</a></div>
     </li>
 	<li>
