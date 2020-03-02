@@ -2,7 +2,7 @@
 <p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView"</a><br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
-<p>yuuvis® Ultimate offers methods to generate renditions from uploaded documents (objects). With the methods available, you can render native files into PDFs, PNG thumbnails, plain text, or receive a summary of an object’s rendition information.
+<p>yuuvis<sub>®</sub> Ultimate offers methods to generate renditions from uploaded documents (objects). With the methods available, you can render native files into PDFs, PNG thumbnails, plain text, or receive a summary of an object’s rendition information.
 <ul>
 <li><a href="#RendtitionHowDoesItWork">How does it work?</a></li>
 <li><a href="#FileTypes">What file types can be passed into the API</a></li>
@@ -11,7 +11,7 @@
 
 </p>
 <h2 id="RendtitionHowDoesItWork">How does it work? <a href="#top">&uarr;</a></h2>
-<p>With yuuvis® API, you have different methods to get a rendition or rendition information via an document’s object ID.</p>
+<p>With yuuvis® Ultimate, you have different methods to get a rendition or rendition information via an document’s object ID.</p>
 <ul>
 <li>"<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get PDF rendition</a>" endpoint (GET …/pdf) | 
     "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Get PDF rendition (specified version)</a>" endpoint (GET …/versions/…/pdf)
