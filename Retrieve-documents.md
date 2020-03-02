@@ -57,7 +57,7 @@ String metadataResponseString = metadataResponse.body().string();</pre>
 </tr>
 </table>
 <h2 id="RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">Retrieving Documents via Search Endpoint <a href="#top">&uarr;</a></h2>
-<p>The yuuvis<sup>®</sup> API provides a search endpoint (<code>/dms-core/objects/search</code>, <a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"Search documents by search query"</a> endpoint) that can process search queries written in the proprietary <a href="./Query-language">CMIS-Based Query Language</a>. The search query is sent to the search endpoint in JSON format in the body of a POST request.</p>
+<p>yuuvis<sup>®</sup> Ultimate provides a search endpoint (<code>/dms-core/objects/search</code>, <a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"Search documents by search query"</a> endpoint) that can process search queries written in the proprietary <a href="./Query-language">CMIS-Based Query Language</a>. The search query is sent to the search endpoint in JSON format in the body of a POST request.</p>
 <div style="border-width: 1px;">
     <div style="border-bottom-width: 1px;"><b>Query in JSON Format</b></div>
     <div>
