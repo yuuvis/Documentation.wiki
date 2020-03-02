@@ -37,8 +37,8 @@
 <ul>
     <li>
         <div><b>Endpoint (operation)</b></div>
-        <div>The various yuuvis<sup>®</sup> API products provide a set of endpoints (functions) related to the context of the product. E.g., the yuuvis<sup>®</sup> API Convert offers endpoints to deal with renditions.
-		<br/>An endpoint is one end of a communication channel you use as touchpoint for interacting with the yuuvis<sup>®</sup> API from your web application, for example. It can include a URL of a server or service and is the location from which the resources can be accessed to carry out their function.</div>
+        <div>The yuuvis<sup>®</sup> Ultimate product provides a set of endpoints (functions).
+		<br/>An endpoint is one end of a communication channel you use as touchpoint for interacting with  yuuvis<sup>®</sup> Ultimate from your web application, for example. It can include a URL of a server or service and is the location from which the resources can be accessed to carry out their function.</div>
     </li>
 </ul>
 <hr/>
