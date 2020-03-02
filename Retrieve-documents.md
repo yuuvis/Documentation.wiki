@@ -2,7 +2,7 @@
 <p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB"</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
-<p>This "How to" describes various ways to retrieve documents (objects) using the yuuvis<sup>®</sup> API. Note that to be able to access documents (objects), they must already be imported and stored in the system (<a href="./import-and-store">Import and Store Documents (Objects)</a>).</p>
+<p>This "How to" describes various ways to retrieve documents (objects) using yuuvis<sup>®</sup> Ultimate. Note that to be able to access documents (objects), they must already be imported and stored in the system (<a href="./import-and-store">Import and Store Documents (Objects)</a>).</p>
 <div>
     <ul>
             <li><a href='#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID'>Retrieving Documents via Object ID</a></li>
