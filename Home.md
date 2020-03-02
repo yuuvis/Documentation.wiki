@@ -14,7 +14,7 @@
 </ol>
 &rarr; "<a href="https://yuuvis.io/apis/" target="_blank">Try it out</a>"
 <h2>How to</h2>
-<p>The following descriptions provide an introduction to the yuuvis<sup>®</sup> API. Learn how to upload documents (objects) into your centralized storage, retrieve and manage them. If you are new to content services and document management systems, please go through them in the order in which they are listed below. This order represents a logical progression in the knowledge of the product.</p>
+<p>The following descriptions provide an introduction to yuuvis<sup>®</sup> Ultimate. Learn how to upload documents (objects) into your centralized storage, retrieve and manage them. If you are new to content services and document management systems, please go through them in the order in which they are listed below. This order represents a logical progression in the knowledge of the product.</p>
 <p>Please note that we use Java code samples for our "How to" descriptions.</p>
 <ol>
    <li><a href="./Import-and-store"><b>Import and Store Documents</b></a> 
