@@ -1,8 +1,8 @@
-<h1>yuuvis<sup>®</sup> API Intro Guide</h1>
+<h1>yuuvis<sup>®</sup> Ultimate Intro Guide</h1>
 <p id="top">Your blueprint to creating customized document management solutions quickly.</p>
 <h2>First things first <a href="#top">&uarr;</a></h2>
 <ol>
-<li style="padding-bottom:1%;">To get started with using the yuuvis API® you will need to add something to your instance. For this we will use the Postman App. If you don't have Postman already installed, you can download it here <a href="https://www.getpostman.com/downloads/" target="_blank">https://www.getpostman.com/downloads/</a><br/></li>
+<li style="padding-bottom:1%;">To get started with using yuuvis<sup>®</sup> Ultimate you will need to add something to your instance. For this we will use the Postman App. If you don't have Postman already installed, you can download it here <a href="https://www.getpostman.com/downloads/" target="_blank">https://www.getpostman.com/downloads/</a><br/></li>
 <li>Head over to our GitHub page <a href="https://github.com/yuuvis/Postman">https://github.com/yuuvis/Postman</a>; Fork it and clone it, or simply download the Zip file.<br/></li>
 <li>Open Postman and select <i>File | Import</i> to import the repository into your Postman Collection <b>(1)</b>.<br/><br/><img src="https://user-images.githubusercontent.com/52103966/65336224-43434380-dbc6-11e9-9565-abc519207615.png" alt="figure 1"><br/><br/></li>
 <li>To make things easier for yourself, you should set up an environment. Select Manage Environments <b>(2)</b> from the settings icon in the top right corner. From there you can name your Managed Environment and add your variables and the values for each <b>(3)</b>. Click the Add button to confirm.<br/><img src="https://user-images.githubusercontent.com/52103966/65337968-7e934180-dbc9-11e9-88f5-c47d0f73176d.png" alt="figure 2"><br/><img src="https://user-images.githubusercontent.com/52103966/65338114-cd40db80-dbc9-11e9-8cd8-dd601ea738c3.png" alt="figure 3"><br/><br/></li>
