@@ -2,7 +2,7 @@
 <p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB"</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
-<p>This "How to" describes how to import and store documents (objects) using the yuuvis<sup>®</sup> API.</p>
+<p>This "How to" describes how to import and store documents (objects) using yuuvis<sup>®</sup> Ultimate.</p>
 <div>
    <ul>
       <li>
@@ -83,7 +83,7 @@
    </div>
 </div>
 <h4 id="ImportingDocumentsviaCoreAPI-Response">Response</h4>
-<p>To display the response of the yuuvis<sup>®</sup> API to the console, create an associated response object when the request is executed. Please note that an IOException can be thrown by the OkHttpClient when creating the response object.</p>
+<p>To display the response of yuuvis<sup>®</sup> Ultimate to the console, create an associated response object when the request is executed. Please note that an IOException can be thrown by the OkHttpClient when creating the response object.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Handling any IOException</b></div>
    <div>
