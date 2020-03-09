@@ -135,7 +135,7 @@ System.out.println(validationResponseAsString);</pre>
                 <h2 id="SchemaDefinition-Structure">Schema Structure <a href="#top">&uarr;</a></h2>
                 <div>
                     <ul>
-                        <li><a href='#SchemaDefinition-Typ-Ids'>Typ-Ids</a></li>
+                        <li><a href='#SchemaDefinition-Type-Ids'>Type-Ids</a></li>
                         <li><a href='#SchemaDefinition-PropertyDefinitions'>Property Definitions</a>
                             <ul>
                                 <li><a href='#SchemaDefinition-IntegerPropertyDefinitions'>Integer Property Definitions</a></li>
@@ -205,7 +205,7 @@ System.out.println(validationResponseAsString);</pre>
                 <p>By default the maximum number of property definitions in a tenant-specific schema is 20. A system integrator can change this limit via the parameter <code>schema.tenant.properties.limit</code> in the system service. If you want to increase this limit it is recommended to increase the maximum number of fields in your elasticsearch index as well.
                     <br/>
                 </p>
-                <h3 id="SchemaDefinition-Typ-Ids">Typ-Ids <a href="#top">&uarr;</a></h3>
+                <h3 id="SchemaDefinition-Type-Ids">Type-Ids <a href="#top">&uarr;</a></h3>
                 <p>In every property definition and every object type definition the attribute <em>id</em> is required. It is used to identify the object type or property. An id is a string of at most 63 characters and must match the regular expression<b>([a-zA-Z][a-zA-Z0-9]*:)?[a-zA-Z][a-zA-Z0-9]*</b>.</p>
                 <p>Type-ids are also used as the name of the type, e.g. in query operations. Hence, it is recommended to choose meaningful values for type-ids.</p>
                 <p>The part before the ':' is the prefix. In tenant-specific types the prefix is always &quot;ten&quot;+&lt;tenant name&gt;. Almost always you can omit the prefix when designing a schema or importing objects or creating search queries. The prefix is added automatically.</p>
