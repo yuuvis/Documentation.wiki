@@ -12,7 +12,7 @@
    "objects":[ 
       { 
          "properties":{ 
-            "enaio:objectTypeId":{ 
+            "system:objectTypeId":{ 
                "value":"document"
             },
             "Name":{ 
@@ -33,46 +33,46 @@
         <li>"cid_63apple" : "select your content file"</li>
     <br/></ul>
 cid_63apple is the content ID ("cid": "cid_63apple") in the contentStreams part of the metadata. This content ID appears again below in the multipart request body and represents the content.<br/><br/><img src="https://user-images.githubusercontent.com/52103966/65338326-39234400-dbca-11e9-9ac5-c210e241ec92.png" alt="figure 5"><br/><br/></li>
-<li>Finally, click the Send button. You should receive a 200 response and see a response JSON payload similar to the following response data in JSON format. It is directly related to the metadata file that you imported with each object. The "enaio: objectId" is the ID that will be associated with the recently stored object and you can use it for future uses.<br/><br/> 
+<li>Finally, click the Send button. You should receive a 200 response and see a response JSON payload similar to the following response data in JSON format. It is directly related to the metadata file that you imported with each object. The "system: objectId" is the ID that will be associated with the recently stored object and you can use it for future uses.<br/><br/> 
 <div style="border-width: 1px;">
 <pre>
 { 
    "objects":[ 
       { 
          "properties":{ 
-            "enaio:objectId":{ 
+            "system:objectId":{ 
                "value":"8ea46fdd-9aeb-40ff-b6af-6611647db38c"
             },
-            "enaio:baseTypeId":{ 
-               "value":"enaio:document"
+            "system:baseTypeId":{ 
+               "value":"system:document"
             },
-            "enaio:objectTypeId":{ 
+            "system:objectTypeId":{ 
                "value":"document"
             },
-            "enaio:secondaryObjectTypeIds":{ 
+            "system:secondaryObjectTypeIds":{ 
                "value":[ 
-                  "enaio:rmDestructionRetention"
+                  "system:rmDestructionRetention"
                ]
             },
-            "enaio:createdBy":{ 
+            "system:createdBy":{ 
                "value":"5d13335ff761b91aecbc4322"
             },
-            "enaio:creationDate":{ 
+            "system:creationDate":{ 
                "value":"2019-07-10T05:17:36.540Z"
             },
-            "enaio:lastModifiedBy":{ 
+            "system:lastModifiedBy":{ 
                "value":"5d13335ff761b91aecbc4322"
             },
-            "enaio:lastModificationDate":{ 
+            "system:lastModificationDate":{ 
                "value":"2019-07-10T05:17:36.540Z"
             },
-            "enaio:versionNumber":{ 
+            "system:versionNumber":{ 
                "value":1
             },
-            "enaio:tenant":{ 
+            "system:tenant":{ 
                "value":"1"
             },
-            "enaio:traceId":{ 
+            "system:traceId":{ 
                "value":"104f28d8483cfa2b"
             },
             "Name":{ 
@@ -95,7 +95,7 @@ cid_63apple is the content ID ("cid": "cid_63apple") in the contentStreams part 
 }
 </pre></div></li>
 <li>Now that you have sent your first multipart body POST request item to yuuvis<sup>®</sup> Ultimate, you can try a GET (e.g. 'Get document content by ID' endpoint) on something you have posted. <b>(6)</b><br/><br/><img src="https://user-images.githubusercontent.com/52103966/65373005-b658c280-dc77-11e9-9614-6a9df176a831.png" alt="figure 6"><br/><br/></li>
-<li>Use your "enaio:objectId" from the response data value (see point 7) to make the GET request for your content. This is the id value for the document that you added to your instance. <b>(7)</b><br/><br/><img src="https://user-images.githubusercontent.com/52103966/65373035-16e7ff80-dc78-11e9-9955-093f4ab710f2.png" alt="figure 7"><br/><br/></li>
+<li>Use your "system:objectId" from the response data value (see point 7) to make the GET request for your content. This is the id value for the document that you added to your instance. <b>(7)</b><br/><br/><img src="https://user-images.githubusercontent.com/52103966/65373035-16e7ff80-dc78-11e9-9955-093f4ab710f2.png" alt="figure 7"><br/><br/></li>
 <li>When you are ready, click the Send button and you will receive a 200 OK response status as well as the response content you searched for. <b>(8)</b> Congrats!!!<br/><br/><img src="https://user-images.githubusercontent.com/52103966/65373071-9a095580-dc78-11e9-9a38-dd7d6fe105b6.png" alt="figure 8"><br/><br/></li>
 </ol>
 <br/><p>Now that you've successfully created your first document object inside of yuuvis®, and tested it in the yuuvis<sup>®</sup> developer's portal, you should be ready to jump into testing the other available endpoints. Just like the above example, you'll find plenty of query information to help you along.</p>
