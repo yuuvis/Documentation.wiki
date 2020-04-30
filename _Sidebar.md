@@ -10,6 +10,7 @@
 <p><b>News</b></p>
 <ul>
     <li> <a href="./Breaking-Changes"><font color="red">Breaking changes <br/>(13th Dec 2019)</font></a></li>
+    <li> <a href="./Release"><font color="red">Release <br/>(30th Apr 2020)</font></a></li>
 </ul>
 <hr/>
 <p><b>Endpoint overview</b></p>
