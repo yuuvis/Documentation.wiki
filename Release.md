@@ -6,4 +6,4 @@
 Using the new endpoint we offer – PATCH /objects/{objectId} – you to only provide the properties of your metadata you want to be updated for a given object, which allows you to be agnostic the current values of all other properties of the metadata set, thus skipping the need to aquire these beforehands via a GET request, saving you the data roundtrip.
 </p>
 
-<p>&rarr; <a href="./Update-documents">How to Update Documents</a></p>
+<p>&rarr; <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-UpdateMetadata">How to Update Documents</a></p>
