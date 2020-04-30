@@ -4,6 +4,6 @@
 <h3>Additional PATCH endpoint for for lean updates of metadata</h3>
 <p>Using the new endpoint <a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"PATCH update document metadata by ID"</a>, you can update values of selected properties of an objects metadata, leaving the values of the other properties unchanged.
 </p>
-<p>This allows for very lean updates in case you just want to set a certain property of an object to some value, since any (non-system) property not submitted is left unchanged. In contrast, the <a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"POST update document metadata by ID"</a> requires a complete set of properties, thus typically requiring a <a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"GET object by ID"</a> beforehands.
+<p>This allows for very lean updates in case you just want to set a certain property of an object to some value, since any (non-system) property not submitted is left unchanged. In contrast, the <a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"POST update document metadata by ID"</a> requires a complete set of properties, thus typically requiring a <a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"GET document metadata by ID"</a> beforehands.
 </p>
 <p>&rarr; <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-UpdateMetadata">How to Update Documents</a></p>
