@@ -15,8 +15,15 @@
         <tr>
             <td>POST</td>
 			<td>Update document metadata <br/>by ID</td>
-            <td>... updates the metadata of the document (object) that matches the <i>objectId</i> parameter.
+            <td>... updates the metadata of the document (object) that matches the <i>objectId</i> path parameter.
                 <br/>To update the metadata send the request with the new metadata as request body and the ID of the document (object) as <i>objectId</i>. If one of the properties is missing in the new metadata, it will be removed from the document (object).<br/><code>.../dms-core/objects/{objectId}</code></td>
+        </tr>
+        <tr>
+            <td>PATCH</td>
+			<td>Update document metadata <br/>by ID</td>
+            <td>... updates only the values of the metadata properties included in the request body of the document (object) that matches the <i>objectId</i> path parameter.
+                <br/>To update the metadata send the request with the new metadata as request body and the ID of the document (object) as <i>objectId</i>. A property value can be removed by sending null as the new value. 
+                <br/><code>.../dms-core/objects/{objectId}</code></td>
         </tr>	
         <tr>
             <td>DEL</td>
