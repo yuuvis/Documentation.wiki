@@ -21,7 +21,7 @@
     </div>
 <h2 class="auto-cursor-target" id="UpdatingDocumentsviaCoreAPI-UpdatingDocuments">Updating Documents <a href="#top">&uarr;</a></h2>
 <h3 id="UpdatingDocumentsviaCoreAPI-UpdateMetadata">Updating Metadata <a href="#top">&uarr;</a></h3>
-<p>To update the metadata of a stored document (object), you can choose from two endpoints yuuvis offers for that purpose, one using the PATCH and the other using the POST method. The POST method is a complete update and thus requires a complete set of the values of all non-system properties to be provided, while the PATCH method allows you to update the values of some properties of a metadata set while leaving any other values unchanged. Typically, you perform a GET before a POST when updating, while PATCH can be used to change a value without further knowledge of the other properties.</p>
+<p>To update the metadata of a stored document (object), you can choose from two endpoints yuuvis offers for that purpose, one using the PATCH and the other using the POST method. The POST method is a complete update and thus requires a complete set of the values of all non-system properties to be provided, while the PATCH method allows you to update the values of some properties of a metadata set while leaving any other values unchanged. Typically, you perform a GET before a POST when updating, while PATCH can be used to change a value without further knowledge of the other properties.
 <p>The syntax for POST and PATCH is the same.</p>
 <p>For a partial update of an objects metadata, you thus send a PATCH request to the URL <code>/dms-core/objects/{objectId}</code> with the new metadata values in its body (<a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"PATCH update document metadata by ID"</a> endpoint.)</p>
 <p>For a complete update of an objects metadata, you thus send a POST request to the URL <code>/dms-core/objects/{objectId}</code> with the new metadata values in its body (<a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"POST update document metadata by ID"</a> endpoint.)</p>
@@ -38,8 +38,8 @@
     </div>
 </div>
 <p>The response returns the full, modified metadata with a new version number.</p>
-<p><b>Remark</b><br/>
-Most of the system properties cannot be updated or are updated automatically. If the new metadata contains these properties, their values must match the values of the current version.</p>
+<b>Note</b></br>
+<p>Most of the system properties cannot be updated or are updated automatically. If the new metadata contains these properties, their values must match the values of the current version.</p>
 
 <h3 id="UpdatingDocumentsviaCoreAPI-UpdateContent">Updating Content <a href="#top">&uarr;</a></h3>
 <p>To update the content file of a stored document (object), you send a POST request to the URL <code>/dms-core/objects/{objectId}/contents/file</code> with the new content file in its body (<a href='https://yuuvis.io/Apis/Endpoints/dms-core-api'>"POST update document content by ID"</a> endpoint). Specify the file name of the content file via the <i>Content-Disposition</i> header.</p>
