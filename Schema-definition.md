@@ -324,10 +324,10 @@ System.out.println(validationResponseAsString);</pre>
                                 <th>Description</th>
                             </tr>
                             <tr>
-                                <td>-</td>
-                                <td>-</td>
-                                <td>-</td>
-                                <td>-</td>
+                                <td>resolution</td>
+                                <td>Enum</td>
+                                <td>no</td>
+                                <td>The sole supported value is date. If the resolution is set to date the property can only store values without time portion and these values meet the format yyy-MM-dd.</td>
                             </tr>
                         </tbody>
                     </table>
