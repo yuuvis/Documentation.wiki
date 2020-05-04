@@ -20,7 +20,7 @@
         </tr>
         <tr>
             <td>PATCH</td>
-			<td>Update document metadata <br/>by ID</td>
+			<td>Patch Update document metadata <br/>by ID</td>
             <td>... updates only the values of the metadata properties included in the request body of the document (object) that matches the <i>objectId</i> path parameter.
                 <br/>To update the metadata send the request with the new metadata as request body and the ID of the document (object) as <i>objectId</i>. A property value can be removed by sending null as the new value. 
                 <br/><code>.../dms-core/objects/{objectId}</code></td>
