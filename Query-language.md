@@ -220,7 +220,7 @@
    </div>
 </div>
 <h2 id="CMIS-BasedQueryLanguage-ProvideddatefunctionsinWHEREclause">Provided date functions in WHERE clause <a href="#top">&uarr;</a></h2>
-<p>The query language provides some frequently used time span functions for WHERE clauses.</p>
+<p>The query language provides some frequently used time and time span functions for WHERE clauses.</p>
 <ul>
    <li><strong>today()</strong> - a date field contains a today's date</li>
    <li><strong>yesterday()</strong> - a date field contains a yesterday's date</li>
