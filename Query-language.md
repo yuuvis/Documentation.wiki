@@ -315,7 +315,7 @@ SELECT COUNT(*) c, fileName FROM system:object GROUP BY fileName ORDER BY c DESC
    </div>
 </div>
 <p>The field <em>statement</em> contains the SQL query, <em>skipCount</em> (default: 0) defines the number of skipped objects, from with the <em>maxItems</em> (default: 50) number of found objects will be delivered. This defines the paging of the search call. The field <em>useCache</em> (default: true) defines if caching will be used. Within a default search, all objects marked as deleted will be excluded (<em>DELETED_DOCUMENTS_EXCLUDE</em>). By using the optional field <em>handleDeletedDocuments</em> this behaviour can be changed in including this objects  (<em>DELETED_DOCUMENTS_INCLUDE</em>) or delivering only deleted objects (<em>DELETED_DOCUMENTS_ONLY</em>).</p>
-<h3 id="CMIS-BasedQueryLanguage-Usingofparameters">Using of parameters <a href="#top">&uarr;</a></h3>
+<h3 id="CMIS-BasedQueryLanguage-UsageOfParameters">Usage of parameters <a href="#top">&uarr;</a></h3>
 <p>Within a SQL statement two predefined parameters can be referenced. By <em>@userId</em> the ID of the actual user (taken from the user session) and by <em>@userRoles</em> the roles of the actual user (also taken from the user session) can be referenced for replacement at runtime.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Input JSON with use of @userId and @userRoles parameters</b></div>
