@@ -1,1 +1,1 @@
-© Copyright OPTIMAL SYSTEMS 2019. | [Legal and Data Privacy](https://www.optimal-systems.de/en/legal-data-privacy/)
+© Copyright OPTIMAL SYSTEMS 2020. | [Legal and Data Privacy](https://www.optimal-systems.de/en/legal-data-privacy/)
