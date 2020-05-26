@@ -25,6 +25,7 @@
    </ul>
 </div>
 <h2 id="CMIS-BasedQueryLanguage-SimpleSELECTQueries">Simple SELECT Queries <a href="#top">&uarr;</a></h2>
+<h3 id="CMIS-BasedQueryLanguage-QueriesOnObjectTypes">Queries on Object Types <a href="#top">&uarr;</a></h3>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select all objects of type 'email'</b></div>
    <div>
@@ -35,6 +36,13 @@
    <div style="border-bottom-width: 1px;"><b>Select the customer ID (custno) and the date (date) of all invoices (invoice).</b></div>
    <div>
       <pre>SELECT custno,date FROM invoice;</pre>
+   </div>
+</div>
+<h3 id="CMIS-BasedQueryLanguage-QueriesOnSecondaryObjectTypes">Queries on Secondary Object Types (SOT) <a href="#top">&uarr;</a></h3>
+<div style="border-width: 1px;">
+   <div style="border-bottom-width: 1px;"><b>Select all objects of secondary object type 'system:rmRetention'.</b></div>
+   <div>
+      <pre>SELECT * FROM system:rmRetention;</pre>
    </div>
 </div>
 <h2 id="CMIS-BasedQueryLanguage-QuerieswithAliases">Queries with Aliases <a href="#top">&uarr;</a></h2>
@@ -222,14 +230,34 @@
 <h2 id="CMIS-BasedQueryLanguage-ProvideddatefunctionsinWHEREclause">Provided date functions in WHERE clause <a href="#top">&uarr;</a></h2>
 <p>The query language provides some frequently used time and time span functions for WHERE clauses.</p>
 <ul>
-   <li><strong>today()</strong> - a date field contains a today's date</li>
-   <li><strong>yesterday()</strong> - a date field contains a yesterday's date</li>
-   <li><strong>thisweek()</strong> - a date field contains a this week's date, a week starts on moday and ends on sunday</li>
-   <li><strong>lastweek()</strong> - a date field contains a last week's date, a week starts on moday and ends on sunday</li>
-   <li><strong>thismonth()</strong> - a date field contains a this month's date</li>
-   <li><strong>lastmonth()</strong> - a date field contains a last month's date</li>
-   <li><strong>thisyear()</strong> - a date field contains a this year's date</li>
-   <li><strong>lastyear()</strong> - a date field contains alast year's date</li>
+   <li><strong>now()</strong> - a date field contains the current exact time stamp (down to the milisecond)</li>
+   <li><strong>today()</strong> - a date field contains today's date</li>
+   <li><strong>yesterday()</strong> - a date field contains yesterday's date</li>
+   <li><strong>thisweek()</strong> - a date field contains this week's date, a week starts on moday and ends on sunday</li>
+   <li><strong>lastweek()</strong> - a date field contains last week's date, a week starts on moday and ends on sunday</li>
+   <li><strong>thismonth()</strong> - a date field contains this month's date</li>
+   <li><strong>lastmonth()</strong> - a date field contains last month's date</li>
+   <li><strong>thisyear()</strong> - a date field contains this year's date</li>
+   <li><strong>lastyear()</strong> - a date field contains last year's date</li>
+   <li><strong>dateadd(interval,number,date)</strong> - a date field contains a date, modified by a number of years, month, weeks, hours and the like. </li>
+        <ul>
+            <li><em>date</em> is a valid ISO8601 date value or a function which delivers a valid ISO8601 date value</li>
+            <li><em>number</em> can be a positiv or negative integer value</li>
+            <li>valid <em>interval</em> values are:</li>
+                <ul>
+                    <li>year, yyyy, yy = Year</li>
+                    <li>quarter, qq, q = Quarter</li>
+                    <li>month, mm, m = month</li>
+                    <li>dayofyear = Day of the year</li>
+                    <li>day, dy, y = Day</li>
+                    <li>week, ww, wk = Week</li>
+                    <li>weekday, dw, w = Weekday</li>
+                    <li>hour, hh = hour</li>
+                    <li>minute, mi, n = Minute</li>
+                    <li>second, ss, s = Second</li>
+                    <li>millisecond, ms = Millisecond</li>
+            </ul>
+        </ul>
 </ul>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Usage</b></div>
