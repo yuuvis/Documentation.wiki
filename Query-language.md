@@ -239,7 +239,7 @@
    <li><strong>lastmonth()</strong> - a date field contains last month's date</li>
    <li><strong>thisyear()</strong> - a date field contains this year's date</li>
    <li><strong>lastyear()</strong> - a date field contains last year's date</li>
-   <li><strong>dateadd(interval,number,date)</strong> - a date field contains a date, modified by a number of years, month, weeks, hours and the like. </li>
+   <li><strong>dateadd(interval,number,date)</strong> - this function offsets an input <em>date</em> value by a specified <em>number</em> value (as a signed integer) of a given <em>interval</em> type, and then returns that modified value.</li>
         <ul>
             <li><em>date</em> is a valid ISO8601 date value or a function which delivers a valid ISO8601 date value</li>
             <li><em>number</em> can be a positiv or negative integer value</li>
@@ -262,14 +262,14 @@
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Usage</b></div>
    <div>
-      <pre>SELECT ... FROM ... WHERE system:creationDate IN today();
-</pre>
+      <pre>SELECT ... FROM ... WHERE system:creationDate IN today();</pre>
    </div>
 </div>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Examples</b></div>
    <div>
       <pre>SELECT contentStreamId, fileName, repositoryId FROM system:object WHERE system:creationDate IN lastmonth();
+SELECT * FROM document WHERE system:creationDate in dateadd(day,3,now());
 SELECT * FROM document WHERE system:lastModificationDate IN today() AND system:creationDate IN lastyear() ORDER BY system:creationDate DESC;
 SELECT COUNT(*) c, system:creationDate FROM system:object WHERE system:creationDate IN thisyear() GROUP BY system:creationDate ORDER BY c DESC;</pre>
    </div>
