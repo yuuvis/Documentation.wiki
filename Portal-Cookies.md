@@ -2,18 +2,10 @@
 <p>Cookies used by <a href="developer.yuuvis.com" target="_blank">http://developer.yuuvis.com</a><p>
 <table>
  <tr>
-  <td WIDTH=20%>
-  <p><b>Name</b></p>
-  </td>
-  <td WIDTH=20%>
-  <p><b>Provider</b></p>
-  </td>
-  <td WIDTH=50%>
-  <p><b>Purpose</b></p>
-  </td>
-  <td WIDTH=10%>
-  <p><b>Expiry date</b></p>
-  </td>
+  <td WIDTH=15%><b>Name</b></td>
+  <td WIDTH=15%><b>Provider</b></td>
+  <td WIDTH=60%><b>Purpose</b></td>
+  <td WIDTH=10%><b>Expiry date</b></td>
  </tr>
  <tr>
   <td>
