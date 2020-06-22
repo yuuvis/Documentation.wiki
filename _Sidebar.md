@@ -34,5 +34,5 @@
     <li> <a href="./Schema-definition">Schema Definition</a></li>
 </ul>
 <hr/>
-<p><a href="./Glossary">Glossary</a></p>
-<p><a href="./Portal-Cookies">Portal cookies</a></p>
+<p><a href="./Glossary">Glossary</a><br>
+<a href="./Portal-Cookies">Portal cookies</a></p>
