@@ -1,5 +1,5 @@
 <h1>Portal cookies</h1>
-<p>Cookies used by <a href="developer.yuuvis.com" target="_blank">http://developer.yuuvis.com</a><p>
+<p>Cookies used by <a href="http://developer.yuuvis.com" target="_blank">developer.yuuvis.com</a><p>
 <table>
  <tr>
   <td WIDTH=15%><b>Name</b></td>
