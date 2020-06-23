@@ -15,8 +15,8 @@
   <p>developer.yuuvis.com</p>
   </td>
   <td>
-  <p>Functional cookie that stores whether user has
-  accepted the cookie policy</p>
+  <p>Functional cookie that stores whether the user has
+  accepted the cookie policy.</p>
   </td>
   <td>
   <p>10 years</p>
@@ -30,7 +30,7 @@
   <p>developer.yuuvis.com</p>
   </td>
   <td>
-  <p>Functional cookie used to affinitize a client to an instance of an Azure Web Ap</p>
+  <p>Functional cookie used to affinitize a client to an instance of an Azure Web App.</p>
   </td>
   <td>
   <p>Session</p>
@@ -44,7 +44,7 @@
   <p>developer.yuuvis.com</p>
   </td>
   <td>
-  <p>Functional cookie that forwards user to production instance of portal</p>
+  <p>Functional cookie that forwards the user to a production instance of the portal.</p>
   </td>
   <td>
   <p>1 day</p>
@@ -58,7 +58,7 @@
   <p>developer.yuuvis.com</p>
   </td>
   <td>
-  <p>Functional cookie that enables or disables &quot;Testing in Production&quot;  (TipMix) on Azure websites</p>
+  <p>Functional cookie that enables or disables &quot;Testing in Production&quot;  (TipMix) on Azure websites.</p>
   </td>
   <td>
   <p>1 day</p>
@@ -72,7 +72,7 @@
   <p>developer.yuuvis.com</p>
   </td>
   <td>
-  <p>Session cookie, stored for security purposes.</p>
+  <p>Session cookie that is stored for security purposes.</p>
   </td>
   <td>
   <p>Session</p>
@@ -86,7 +86,7 @@
   <p>developer.yuuvis.com</p>
   </td>
   <td>
-  <p>Functional cookie: Stripe is used to making credit card payments. Stripe uses a cookie to remember who you are and to enable the website to process payments without storing any credit card information on its own servers.</p>
+  <p>Functional cookie: Stripe is used to make credit card payments. Stripe uses a cookie to remember who you are and to enable the website to process payments without storing any credit card information on its own servers.</p>
   </td>
   <td>
   <p>1 year</p>
@@ -100,7 +100,7 @@
   <p>Stripe</p>
   </td>
   <td>
-  <p>Functional cookie: Stripe is used to making credit card payments. Stripe uses a cookie to remember who you are and to enable the website to process payments without storing any credit card information on its own servers.</p>
+  <p>Functional cookie: Stripe is used to make credit card payments. Stripe uses a cookie to remember who you are and to enable the website to process payments without storing any credit card information on its own servers.</p>
   </td>
   <td>
   <p>1 year</p>
@@ -114,7 +114,7 @@
   <p>developer.yuuvis.com</p>
   </td>
   <td>
-  <p>Functional cookie: Stripe is used to making credit card payments. Stripe uses a cookie to remember who you are and to enable the website to process payments without storing any credit card information on its own servers.</p>
+  <p>Functional cookie: Stripe is used to make credit card payments. Stripe uses a cookie to remember who you are and to enable the website to process payments without storing any credit card information on its own servers.</p>
   </td>
   <td>
   <p>1 year</p>
@@ -128,7 +128,7 @@
   <p>developer.yuuvis.com</p>
   </td>
   <td>
-  <p>Session cookie, stored for security purposes.</p>
+  <p>Session cookie that is stored for security purposes.</p>
   </td>
   <td>
   <p>Session</p>
