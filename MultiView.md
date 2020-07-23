@@ -1,5 +1,5 @@
 <h1 id="MultiView">Rendition services endpoints</h1>
-<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView"</a><br/>
+<p id="top">&rarr; "<a href="https://developer.yuuvis.com/Apis/Endpoints/dms-view-api">Try it out - API Component "MultiView"</a><br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a><br/>
 &rarr; Read about "<a href="./Rendition-requests">What are Rendition Requests?</a>"</p>
 <hr/>
