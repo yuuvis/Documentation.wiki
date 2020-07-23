@@ -1,5 +1,5 @@
 <h1>How to Delete Documents</h1>
-<p id="top">&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB"</a>"<br/>
+<p id="top">&rarr; "<a href="https://developer.yuuvis.com/Apis/Endpoints/dms-core-api">Try it out - API Component "YADB"</a>"<br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
 <hr/>
 <p>This "How to" describes how to delete documents using yuuvis<sup>®</sup> Ultimate. This action requires basic knowledge of <a href="./Import-and-store">import and store documents</a> using yuuvis<sup>®</sup> Ultimate.</p>
@@ -15,7 +15,7 @@
 </div>
 <hr/>
 <h2 id="DeletingDocumentsviaCoreAPI-DeleteaDocument">Deleting a Document <a href="#top">&uarr;</a></h2>
-<p>To delete a document from the system, you send a DELETE request to the URL <code>/dms-core/objects/{objectId}</code> using the corresponding <i>objectId</i> (<a href= "https://yuuvis.io/Apis/Endpoints/dms-core-api">"Delete document by ID"</a> endpoint). <br/> Your request will delete the metadata record and, if present, the content file itself.</p>
+<p>To delete a document from the system, you send a DELETE request to the URL <code>/dms-core/objects/{objectId}</code> using the corresponding <i>objectId</i> (<a href= "https://developer.yuuvis.com/Apis/Endpoints/dms-core-api">"Delete document by ID"</a> endpoint). <br/> Your request will delete the metadata record and, if present, the content file itself.</p>
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Deleting a Document</b></div>
    <div>
