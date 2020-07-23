@@ -3,7 +3,7 @@
 <p>The following information provides the foundation for you to work with yuuvis<sup>®</sup> Ultimate.</p>
 <h2>Getting started</h2>
 <ol>
-   <li><a href="https://yuuvis.io/Identity/Account/Login" target="_blank">How to Sign Up for the Dev Platform</a></li>
+   <li><a href="https://developer.yuuvis.com/Identity/Account/Login" target="_blank">How to Sign Up for the Dev Platform</a></li>
    <li><a href="./Quick-start" target="_blank">Quick Start: API Intro Guide</a></li>
 </ol>
 <h2>API Components</h2>
@@ -12,13 +12,13 @@
     <li> <a href="./MultiView">MultiView - Rendition services endpoints</a></li>
     <li> <a href="./YADB">YADB - Yet Another Database endpoints</a></li>
 </ol>
-&rarr; "<a href="https://yuuvis.io/apis/" target="_blank">Try it out</a>"
+&rarr; "<a href="https://developer.yuuvis.com/Apis" target="_blank">Try it out</a>"
 <h2>How to</h2>
 <p>The following descriptions provide an introduction to yuuvis<sup>®</sup> Ultimate. Learn how to upload documents (objects) into your centralized storage, retrieve and manage them. If you are new to content services and document management systems, please go through them in the order in which they are listed below. This order represents a logical progression in the knowledge of the product.</p>
 <p>Please note that we use Java code samples for our "How to" descriptions.</p>
 <ol>
    <li><a href="./Import-and-store"><b>Import and Store Documents</b></a> 
-      (<a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportaSingleDocument">single</a> / <a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportMultipleDocumentsinBatchMode">multiple</a> / <a href="./Compound-documents">compound document</a> / <a href="./Import-and-store#Retention">retention</a>)
+      (<a href="./Import-and-store#ImportingDocumentsviaCoreAPI-ImportaSingleDocument">single</a> / <a href="./Import-and-store#ImportingDocumentsviaCoreAPI-Imyuuvis.ioportMultipleDocumentsinBatchMode">multiple</a> / <a href="./Compound-documents">compound document</a> / <a href="./Import-and-store#Retention">retention</a>)
    </li>
    <li><a href="./Retrieve-documents"><b>Retrieve Documents</b></a> 
       (<a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaObjectID">via ObjectID</a> / <a href="./Retrieve-documents#RetrievingDocumentsviaCoreAPI-RetrievingDocumentsviaSearchEndpoint">search endpoint</a> using <a href="./Query-language">query language</a>)
