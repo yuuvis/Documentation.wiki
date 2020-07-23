@@ -10,7 +10,7 @@
             </ul>
         </div>
 <h2 id="SchemaDefinition-Endpoints">Endpoint Overview <a href="#top">&uarr;</a></h2>
-<p>&rarr; "<a href="https://yuuvis.io/Apis/Endpoints/admin-api">Try it out - API Component "Admin"</a><br/>
+<p>&rarr; "<a href="https://developer.yuuvis.com/Apis/Endpoints/admin-api">Try it out - API Component "Admin"</a><br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a></p>
         <div>
             <ul>
@@ -20,7 +20,7 @@
             </ul>
         </div>
         <h3 id="SchemaDefinition-RetrievingtheSchema">Retrieve your Schema <a href="#top">&uarr;</a></h3>
-        <p>You can retrieve your schema by sending a GET request to the URL <code>/admin/schema</code> (<a href="https://yuuvis.io/Apis/Endpoints/admin-api">"Get the raw tenant schema"</a> endpoint). This schema contains your tenant-specific, user-defined object types, properties, and so on. It does not contain any system types, meaning you can upload it as it is without the system behaving differently afterwards. Only the version number of the schema and the modification date would change. Underneath the tenant-specific schema lies a preconfigured global schema which can not be be altered. To retrieve a complete schema consisting of the global schema and the additions specific to the tenant of the user that requests it, use <code>/schema/native</code> (<a href="https://yuuvis.io/Apis/Endpoints/dms-core-api">"Get the applied tenant schema"</a> endpoint).</p>
+        <p>You can retrieve your schema by sending a GET request to the URL <code>/admin/schema</code> (<a href="https://developer.yuuvis.com/Apis/Endpoints/admin-api">"Get the raw tenant schema"</a> endpoint). This schema contains your tenant-specific, user-defined object types, properties, and so on. It does not contain any system types, meaning you can upload it as it is without the system behaving differently afterwards. Only the version number of the schema and the modification date would change. Underneath the tenant-specific schema lies a preconfigured global schema which can not be be altered. To retrieve a complete schema consisting of the global schema and the additions specific to the tenant of the user that requests it, use <code>/schema/native</code> (<a href="https://developer.yuuvis.com/Apis/Endpoints/dms-core-api">"Get the applied tenant schema"</a> endpoint).</p>
         <div style="border-width: 1px;">
             <div style="border-bottom-width: 1px;">
                 <b>Retrieving the Schema</b></div>
@@ -63,7 +63,7 @@
 </tr>
 </table>
         <h3 id="SchemaDefinition-ValidateSchema">Validate your Schema <a href="#top">&uarr;</a></h3>
-        <p>You use a POST request for the URL <code>/admin/schema/validate</code> to verify that your modified schema is valid (<a href="https://yuuvis.io/Apis/Endpoints/admin-api">"Validate a schema"</a> endpoint). This requires an XML schema; in the example, under the path <code>./schemaToValidate.xml</code>. The schema is sent as a multipart in the body of the request.</p>
+        <p>You use a POST request for the URL <code>/admin/schema/validate</code> to verify that your modified schema is valid (<a href="https://developer.yuuvis.com/Apis/Endpoints/admin-api">"Validate a schema"</a> endpoint). This requires an XML schema; in the example, under the path <code>./schemaToValidate.xml</code>. The schema is sent as a multipart in the body of the request.</p>
         <div style="border-width: 1px;">
             <div style="border-bottom-width: 1px;"><b>Validating a Schema</b></div>
             <div class="codeContent panelContent pdl">
@@ -112,7 +112,7 @@ System.out.println(validationResponseAsString);</pre>
             </div>
         </div>
         <h3 id="SchemaDefinition-UpdateSchema">Update your Schema <a href="#top">&uarr;</a></h3>
-        <p>To bring in your schema modifications update your tenant-specific schema using the <a href="https://yuuvis.io/Apis/Endpoints/admin-api"">"Update the tenant schema"</a> endpoint. This endpoint validates your new schema first, before it will completely overwrite the existing one.</p>
+        <p>To bring in your schema modifications update your tenant-specific schema using the <a href="https://developer.yuuvis.com/Apis/Endpoints/admin-api">"Update the tenant schema"</a> endpoint. This endpoint validates your new schema first, before it will completely overwrite the existing one.</p>
 <p><b>Responses</b></p>
 <table>
 <tr>
