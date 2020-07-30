@@ -7,7 +7,7 @@
             <tr>
               <td width=5%>GET</td>
               <td width=20%>Retrieve your Schema</td>
-              <td width=75%>... returns the raw schema of the tenant (XML) belonging to you as the logged on user<br/><code>.../admin/schema</code></td>
+              <td width=75%>... returns the raw schema of the tenant (XML) belonging to you as the logged on user<br/><code>.../admin/schema</code><br/>&rarr; <a href="https://github.com/yuuvis/Python-calls/tree/master/get-from-yuuvis%C2%AE/Get-Tenant-Schema-Raw">Python call</a> | <a href="https://github.com/yuuvis/JavaScript-calls/tree/master/Request/get-from-yuuvis%C2%AE/Get-Tenant-Schema-Raw">Java Script call</a> | <a href="https://github.com/yuuvis/Java-calls/tree/master/get-from-yuuvis%C2%AE/Get-Tenant-Schema-Raw">Java call</a></td>
             </tr>
             <tr>
               <td>POST</td>
