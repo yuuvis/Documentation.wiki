@@ -12,11 +12,11 @@
             <tr>
               <td>POST</td>
               <td>Validate your Schema</td>
-              <td>... validates a schema and returns a list of validation error messages, if any<br/><code>.../admin/schema/validate</code></td>
+              <td>... validates a schema and returns a list of validation error messages, if any<br/><code>.../admin/schema/validate</code><br/>&rarr; <a href="https://github.com/yuuvis/Python-calls/tree/master/post-to-yuuvis%C2%AE/Post-Schema-Validate">Python call</a> | <a href="https://github.com/yuuvis/JavaScript-calls/tree/master/Request/post-to-yuuvis%C2%AE/Post-Schema-Validate">Java Script call</a> | <a href="https://github.com/yuuvis/Java-calls/tree/master/post-to-yuuvis%C2%AE/Post-Schema-Validate">Java call</a></td>
             </tr>
             <tr>
               <td>POST</td>
               <td>Update your Schema</td>
-              <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place<br/><code>.../admin/schema</code></td>
+              <td>... validates your schema first, before it will completely overwrites the existing one. If the schema is not valid, no update takes place<br/><code>.../admin/schema</code><br/>&rarr; <a href="https://github.com/yuuvis/Python-calls/tree/master/post-to-yuuvis%C2%AE/Post-Schema-Update">Python call</a> | <a href="https://github.com/yuuvis/JavaScript-calls/tree/master/Request/post-to-yuuvis%C2%AE/Post-Schema-Update">Java Script call</a> | <a href="https://github.com/yuuvis/Java-calls/tree/master/post-to-yuuvis%C2%AE/Post-Schema-Update">Java call</a></td>
             </tr>
 </table>
