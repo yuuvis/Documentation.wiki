@@ -40,7 +40,7 @@
         <tr>
             <td>GET</td>
 			<td>Get document content <br/>by ID</td>
-            <td>... returns the original content file of the document (object) that matches the <i>objectId</i> parameter.<br/><code>.../dms-core/objects/{objectId}/contents/file</code><br/>&rarr; <a href="https://github.com/yuuvis/Python-calls/tree/master/get-from-yuuvis%C2%AE/Get-Object-Content">Python call</a> | <a href="https://github.com/yuuvis/JavaScript-calls/tree/master/JQuery/get-from-yuuvis%C2%AE">Java Script call</a> | <a href="https://github.com/yuuvis/Java-calls/tree/master/get-from-yuuvis%C2%AE/Get-Object-Content">Java call</a></td>
+            <td>... returns the original content file of the document (object) that matches the <i>objectId</i> parameter.<br/><code>.../dms-core/objects/{objectId}/contents/file</code><br/>&rarr; <a href="https://github.com/yuuvis/Python-calls/tree/master/get-from-yuuvis%C2%AE/Get-Object-Content">Python call</a> | <a href="https://github.com/yuuvis/JavaScript-calls/tree/master/JQuery/get-from-yuuvis%C2%AE/Get-Object-Content">Java Script call</a> | <a href="https://github.com/yuuvis/Java-calls/tree/master/get-from-yuuvis%C2%AE/Get-Object-Content">Java call</a></td>
         </tr>
         <tr>
             <td>POST</td>
