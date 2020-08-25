@@ -94,7 +94,7 @@
 <div style="border-width: 1px;">
    <div style="border-bottom-width: 1px;"><b>Select all invoices (invoice) where the supplier (lieferant) starts with 'ACM' and the index data field 'amount' is not NULL</b></div>
    <div>
-      <pre>SELECT * FROM invoice WHERE lieferant LIKE &#39;ACM%&#39; AND amount NOT NULL;</pre>
+      <pre>SELECT * FROM invoice WHERE lieferant LIKE &#39;ACM%&#39; AND amount IS NOT NULL;</pre>
    </div>
 </div>
 <h3 id="CMIS-BasedQueryLanguage-Full-TextSearchExamples">Full-Text Search <a href="#top">&uarr;</a></h3>
