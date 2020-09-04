@@ -533,7 +533,7 @@ System.out.println(validationResponseAsString);</pre>
                                 </td>
                             </tr>
                             <tr>
-                                <td>seconaryObjectTypeId</td>
+                                <td>secondaryObjectTypeId</td>
                                 <td>String</td>
                                 <td>no</td>
                                 <td>
@@ -541,20 +541,14 @@ System.out.println(validationResponseAsString);</pre>
                                     <p>In contrast to the CMIS specification, in which the secondary object types can be determined freely on each object instance, the schema specifies which secondary object types an object instance must have.</p>
                                 </td>
                             </tr>
-                            <tr>
-                                <td><code>fileable</code></td>
-                                <td>Boolean</td>
-                                <td>no</td>
-                                <td>Indicates whether objects of this type can have a parent object. Parent objects must be folders and are referenced in the document by the <code>parentId</code> property.</td>
-                            </tr>
-                        </tbody>
+                           </tbody>
                     </table>
                 </div>
                 <p>
                     <br/>
                 </p>
                 <h4 id="SchemaDefinition-FolderObjectTypeDefinitions">Folder Object Type Definitions</h4>
-                <p>Folder objects cannot have content. Fileable objects can be assigned to a folder object. Then the folder object is the parent of the fileable objects and the fileable objects are the children of the folder object. The properties of a folder can be marked to be <em>queryableOnChildren</em>. That means, you can use these properties in search queries on child objects. For more details take a look at the search documentation. The attribute <em>queryableOnChildren</em> is an attribute of property references, not of properties. If different folder types reference the same property, <em>queryableOnChildren</em> can have different values in each property reference. The default value of <em>queryableOnChildren</em> is <em>false</em>.</p>
+                <p>Folder objects cannot have content. Objects can be assigned to a folder object. Then the folder object is the parent of the objects and the objects become the children of the folder object.
                 <div style="border-width: 1px;">
                     <div style="border-bottom-width: 1px;">
                         <b>A schema containing folder object types</b>
@@ -586,20 +580,19 @@ System.out.println(validationResponseAsString);</pre>
             &lt;baseId&gt;system:document&lt;/baseId&gt;
             &lt;propertyReference&gt;str1&lt;/propertyReference&gt;
             &lt;contentStreamAllowed&gt;required&lt;/contentStreamAllowed&gt;
-	    &lt;fileable&gt;true&lt;/fileable&gt;
-        &lt;/typeDocumentDefinition&gt;
+            &lt;/typeDocumentDefinition&gt;
     	&lt;typeFolderDefinition&gt;
     	    &lt;id&gt;folderA&lt;/id&gt;
             &lt;baseId&gt;system:folder&lt;/baseId&gt;
        	    &lt;propertyReference&gt;str1&lt;/propertyReference&gt;
-            &lt;propertyReference queryableOnChildren="true"&gt;str2&lt;/propertyReference&gt;
+            &lt;propertyReference&gt;str2&lt;/propertyReference&gt;
     	&lt;/typeFolderDefinition&gt;
     	&lt;typeFolderDefinition&gt;
             &lt;id&gt;folderB&lt;/id&gt;
             &lt;baseId&gt;system:folder&lt;/baseId&gt;
-            &lt;propertyReference queryableOnChildren="true"&gt;str1&lt;/propertyReference&gt;
-            &lt;propertyReference queryableOnChildren="false"&gt;str2&lt;/propertyReference&gt;
-            &lt;propertyReference queryableOnChildren="true"&gt;str3&lt;/propertyReference&gt;
+            &lt;propertyReference&gt;str1&lt;/propertyReference&gt;
+            &lt;propertyReference&gt;str2&lt;/propertyReference&gt;
+            &lt;propertyReference&gt;str3&lt;/propertyReference&gt;
     	&lt;/typeFolderDefinition&gt;
 &lt;/schema&gt;</pre>
                     </div>
