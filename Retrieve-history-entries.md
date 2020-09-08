@@ -47,7 +47,7 @@
         &quot;referredObjectId&quot;: {
             &quot;value&quot;: &quot;d3241d76-0652-4ac8-ba6d-892d719a2a6d&quot;
         },
-        &quot;traceId&quot;: {
+        &quot;traceid&quot;: {
             &quot;value&quot;: &quot;b279402aa9a2073b&quot;
         },
         &quot;system:versionNumber&quot;: {
@@ -61,7 +61,7 @@
     <p>A history entry is structured like a map, i.e. the entry consists of key-value pairs, whereby a value can also be a key-value pair.</p>
     <p>Each history entry has an <code>objectId</code> and a <code>referredObjectId</code>. <br/> The <code>referredObjectId</code> is the object ID of the document (object) for which the entry was written and the <code>objectId</code> is the object ID of the entry itself.</p>
     <p>Furthermore there are <code>properties</code> like <code>createdBy</code>, <code>detail</code> or <code>versionNumber</code>, which indicate in what user context the entry was created, what happened and which version number the corresponding document has after the logged action.</p>
-    <p>The time of the action (<code>creationDate</code>) and the associated trace ID (<code>traceId</code>) are also saved to ensure traceability.</p>
+    <p>The time of the action (<code>creationDate</code>) and the associated trace ID (<code>traceid</code>) are also saved to ensure traceability.</p>
 </div>
 <h2 id="RetrievingtheHistoryEntriesofaDocument-RetrieveHistoryEntriesofaDocument">Retrieving History Entries of a Document <a href="#top">&uarr;</a></h2>
 <p>To retrieve the entire history of a stored document (object), you send a GET request to the URL <code>/dms-core/objects/{objectId}/history</code> with the <code>objectId</code> (<a href="https://developer.yuuvis.com/Apis/Endpoints/dms-core-api">"GET operation for a list of history entries by ID"</a>) endpoint).</p>
