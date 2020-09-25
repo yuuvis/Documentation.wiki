@@ -2,6 +2,9 @@
 <p>&rarr; "<a href="https://developer.yuuvis.com/Apis/Endpoints/admin-api">Try it out - API Component "Admin"</a><br/>
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a><br/>
 &rarr; Read about "<a href="./Schema-definition">Schema Definition</a>"</p>
+
+<hr/>
+<p>[<a href='#EndpointTag_Metrics'>Metrics</a>] | [<a href='#EndpointTag_Schema'>Schema</a>]
 <hr/>
 <h2 id="EndpointTag_Metrics">Metrics <a href="#top">&uarr;</a></h2>
 <table>
