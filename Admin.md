@@ -3,6 +3,15 @@
 &rarr; check GitHub <a href="https://github.com/yuuvis/Python-calls">Python calls</a> | <a href="https://github.com/yuuvis/JavaScript-calls">Java Script calls</a> | <a href="https://github.com/yuuvis/Java-calls">Java calls</a> | <a href="https://github.com/yuuvis/Postman">Postman collection</a><br/>
 &rarr; Read about "<a href="./Schema-definition">Schema Definition</a>"</p>
 <hr/>
+<h2 id="EndpointTag_Metrics">Metrics <a href="#top">&uarr;</a></h2>
+<table>
+            <tr>
+              <td width=5%>GET</td>
+              <td width=20%>Get metrics from your system</td>
+              <td width=75%>... returns the total number of documents (objects) in your tenant and their total size. These metrics are cached for 30 minutes after the first GET. The <i>analysisTime</i> return parameter provides the exact point in time of the metrics calculation.<br/><code>.../admin/metrics</code></td>
+            </tr>
+</table>
+<h2 id="EndpointTag_Schema">Schema <a href="#top">&uarr;</a></h2>
 <table>
             <tr>
               <td width=5%>GET</td>
