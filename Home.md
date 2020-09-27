@@ -8,7 +8,7 @@
 </ol>
 <h2>API Components</h2>
 <ol>
-    <li> <a href="./Admin">Admin - Schema administration endpoints</a></li>
+    <li> <a href="./Admin">Admin - Schema administration and system metrics endpoints</a></li>
     <li> <a href="./MultiView">MultiView - Rendition services endpoints</a></li>
     <li> <a href="./YADB">YADB - Yet Another Database endpoints</a></li>
 </ol>
