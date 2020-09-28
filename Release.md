@@ -9,4 +9,4 @@
 <p>&rarr; <a href="./Update-documents#UpdatingDocumentsviaCoreAPI-UpdateMetadata">How to Update Documents</a></p>
 <h2 id="Oct_2020"> New Endpoint (as of October 2020)</h2>
 <h3>Administration GET endpoint for system metrics</h3>
-<p>Using the new <a href='https://developer.yuuvis.com/Apis/Endpoints/admin-api'>"GET metrics from your system"</a> endpoint, you get information about how many documents (objects) are currently stored in your tenant in total including their total size. This data enables you to run quantitative assessments and e.g. compare or track performance or production.</p>
+<p>Using the new <a href='https://developer.yuuvis.com/Apis/Endpoints/admin-api'>"GET metrics from your system"</a> endpoint, you get information about how many documents (objects) are currently stored in your tenant in total including their total size. This data enables you to run quantitative assessments and, e.g., compare or track performance or production.</p>
