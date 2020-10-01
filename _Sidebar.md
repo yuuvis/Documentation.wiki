@@ -36,4 +36,4 @@
 </ul>
 <hr/>
 <p><a href="./Glossary">Glossary</a><br>
-<a href="./Portal-Cookies">Portal cookies</a></p>
+<a href="./Portal-Cookies">Portal Cookies</a></p>
