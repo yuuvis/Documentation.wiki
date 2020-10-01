@@ -1,4 +1,4 @@
-<h1>Portal cookies</h1>
+<h1>Portal Cookies</h1>
 <p>Most modern websites place small files called "cookies" on your computer which improve your browsing experience and enable the website to function effectively. The following list explains the cookies used by <a href="http://developer.yuuvis.com" target="_blank">developer.yuuvis.com.</a><p>
 <table>
  <tr>
