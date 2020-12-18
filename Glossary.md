@@ -71,6 +71,11 @@
         <div>Document conversion that allows you to carry out transformation processes of various document files into text, pdf, image and more. The PDF can be used, for example, for document previews or dispatching options.
 		<br/>>> <a href="https://developer.yuuvis.com/Apis/Endpoints/dms-view-api">"Endpoint | Get a PDF rendition"</a></div>
     </li>
+    <li>
+        <div><b>Retention</b></div>
+        <div>Retentions can be used to ensure that object or document contents are not deleted or changed by setting a proper expiration date. As soon as an object is under retention its content cannot be deleted or changed before the expiration date, even by users who have a write or delete permission. If an object is under retention, it is still possible to update its metadata. However, the expiration date cannot be removed or replaced by an earlier date.
+		<br/>>> <a href="https://developer.yuuvis.com/Documentation/Import-and-store#Retention">"Retention - Protect Your Documents from Being Deleted or Changed"</a></div>
+    </li>
 </ul>
 <hr/>
 <h2 id="S">S</h2>
